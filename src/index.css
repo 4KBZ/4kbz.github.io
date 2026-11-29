@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #000000;
+    color: #f5f5f7;
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #000000;
+  }
+}
+
+/* Kinetic Display Gradient Shimmer */
+@keyframes textAurora {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-aurora {
+  background: linear-gradient(115deg, #ffffff 12%, #dbe8ff 34%, #82cfff 52%, #ffb284 72%, #d2d4df 92%);
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textAurora 10s ease-in-out infinite;
+}
+
+/* Dual-Track Infinite Parallax Marquee */
+@keyframes marqueeLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marqueeLeft 46s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marqueeRight 52s linear infinite;
+}
+
+.marquee-wrap:hover .animate-marquee-left,
+.marquee-wrap:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+/* Apple Button Specular Shine */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 22%, rgba(255, 255, 255, 0.34) 50%, transparent 78%);
+  transform: translateX(-140%);
+  transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-shine:hover::after {
+  transform: translateX(140%);
+}
+
+/* Hide scrollbars on horizontal strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Bulletproof Container Query for Adaptive Xiaohongshu Wish Card */
+.wish-card-container {
+  container-type: inline-size;
+}
+.wish-card-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  height: 100%;
+}
+.wish-card-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+@container (min-width: 540px) {
+  .wish-card-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .wish-card-head {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

@@ -1,0 +1,365 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import Lenis from 'lenis'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { motion } from 'framer-motion'
+import { Copy, Download, Plus } from 'lucide-react'
+import {
+  DMG_URL,
+  MIRROR_URL,
+  XHS_URL,
+  getSolarPalette,
+  type CatalogData,
+  type SolarPalette,
+  type WallpaperItem
+} from './types'
+import { AuroraShaderCanvas } from './components/AuroraShaderCanvas'
+import { PinnedCinemaHero } from './components/PinnedCinemaHero'
+import { DayNightCurtain } from './components/DayNightCurtain'
+import { BentoShowcase } from './components/BentoShowcase'
+import { WallpaperGallery } from './components/WallpaperGallery'
+
+gsap.registerPlugin(ScrollTrigger)
+
+const FAQS = [
+  {
+    q: '设置完壁纸后，需要一直开着 4KBZ 吗？',
+    a: '不需要。4KBZ 默认将完整的 .heic 原生动态壁纸直接交给 macOS 系统墙纸引擎，设置完成后按 ⌘Q 退出应用，桌面仍会随每天的日升月落自动切换，零后台占用。'
+  },
+  {
+    q: '如果发现壁纸没有按时间自动变化怎么办？',
+    a: 'macOS 原生动态壁纸依据定位计算当地日出日落时刻，请确认「系统设置 → 隐私与安全性 → 定位服务」处于开启状态；如果你不希望开启定位，也可在 4KBZ 设置中切换为「App 时钟切换」模式。'
+  },
+  {
+    q: '后续会更新更多壁纸吗？需要重新下载软件吗？',
+    a: '会持续免费更新。新壁纸直接通过云端目录同步，你无需重新下载安装客户端，打开 4KBZ 即可自动看到最新一期。'
+  },
+  {
+    q: '壁纸左上角的白色四角星标志代表什么？',
+    a: '表示该套壁纸由 AI 原创渲染生成，并经过人工多时段光影一致性重绘与低饱和护眼柔光调校。'
+  }
+]
+
+export function App() {
+  const [wallpapers, setWallpapers] = useState<WallpaperItem[]>([])
+  const [activeWp, setActiveWp] = useState<WallpaperItem | null>(null)
+  const [palette, setPalette] = useState<SolarPalette>(() => getSolarPalette('00:00', '午夜极光'))
+  const [scrollPct, setScrollPct] = useState(0)
+  const [openFaq, setOpenFaq] = useState<number>(0)
+  const [toast, setToast] = useState<string | null>(null)
+  const [isCompactViewport, setIsCompactViewport] = useState<boolean>(() => window.innerWidth < 900)
+  const lenisRef = useRef<Lenis | null>(null)
+
+  const isMobile = useMemo(() => /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent), [])
+
+  useEffect(() => {
+    const onResize = () => setIsCompactViewport(isMobile || window.innerWidth < 900)
+    onResize()
+    window.addEventListener('resize', onResize)
+    return () => window.removeEventListener('resize', onResize)
+  }, [isMobile])
+
+  // Wire Lenis Inertial Smooth Scroll directly into GSAP ScrollTrigger
+  useEffect(() => {
+    const lenis = new Lenis({
+      duration: 1.15,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true
+    })
+    lenisRef.current = lenis
+
+    lenis.on('scroll', (e: { progress: number }) => {
+      ScrollTrigger.update()
+      setScrollPct(Math.max(0, Math.min(100, (e.progress || 0) * 100)))
+    })
+
+    const update = (time: number) => {
+      lenis.raf(time * 1000)
+    }
+    gsap.ticker.add(update)
+    gsap.ticker.lagSmoothing(0)
+
+    // Smoothly handle internal #anchor links through Lenis so pinned ScrollTrigger offsets stay accurate
+    const onAnchorClick = (e: MouseEvent) => {
+      const a = (e.target as HTMLElement | null)?.closest('a[href^="#"]') as HTMLAnchorElement | null
+      if (!a) return
+      const hash = a.getAttribute('href')
+      if (!hash || hash === '#') return
+      const target = document.querySelector(hash) as HTMLElement | null
+      if (!target) return
+      e.preventDefault()
+      lenis.scrollTo(target, { offset: -56, duration: 1.1 })
+    }
+    document.addEventListener('click', onAnchorClick)
+
+    return () => {
+      document.removeEventListener('click', onAnchorClick)
+      gsap.ticker.remove(update)
+      lenis.destroy()
+      lenisRef.current = null
+    }
+  }, [])
+
+  // Fetch catalog.json and resolve CloudBase 2560px CDN URLs
+  useEffect(() => {
+    fetch('./catalog.json')
+      .then((r) => r.json())
+      .then((data: CatalogData) => {
+        const base = data.baseURL ? (data.baseURL.endsWith('/') ? data.baseURL : data.baseURL + '/') : './'
+        const resolveUrl = (u: string) => (/^https?:\/\//i.test(u) ? u : base + u.replace(/^\.?\//, ''))
+        const items = data.wallpapers.map((wp) => ({
+          ...wp,
+          thumbURL: resolveUrl(wp.thumbURL),
+          heicURL: resolveUrl(wp.heicURL),
+          stages: wp.stages.map((s) => ({ ...s, previewURL: resolveUrl(s.previewURL) }))
+        }))
+        setWallpapers(items)
+        if (items.length > 0) setActiveWp(items[0])
+        requestAnimationFrame(() => ScrollTrigger.refresh())
+      })
+      .catch(() => {})
+  }, [])
+
+  const showToast = useCallback((msg: string) => {
+    setToast(msg)
+    window.clearTimeout((window as unknown as { __t?: number }).__t)
+    ;(window as unknown as { __t?: number }).__t = window.setTimeout(() => setToast(null), 2800)
+  }, [])
+
+  const copyText = useCallback(
+    (text: string, msg: string) => {
+      if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => showToast(msg))
+      } else {
+        const ta = document.createElement('textarea')
+        ta.value = text
+        document.body.appendChild(ta)
+        ta.select()
+        document.execCommand('copy')
+        document.body.removeChild(ta)
+        showToast(msg)
+      }
+    },
+    [showToast]
+  )
+
+  const copyPageLink = useCallback(() => {
+    copyText('https://4kbz.github.io', '已复制 https://4kbz.github.io — 发到 Mac 浏览器打开即可下载')
+  }, [copyText])
+
+  const copyXhsId = useCallback(() => {
+    copyText('6472745886', '已复制小红书号 6472745886，去小红书搜索即可关注')
+  }, [copyText])
+
+  const handleStageChange = useCallback((time: string, label: string) => {
+    setPalette(getSolarPalette(time, label))
+  }, [])
+
+  return (
+    <div className="relative min-h-screen w-full overflow-x-clip bg-black text-[#f5f5f7]">
+      {/* Real-time WebGL GLSL Aurora & Starlight Shader */}
+      <AuroraShaderCanvas palette={palette} />
+
+      {/* Apple Frosted 48px Sticky Nav */}
+      <header className="fixed inset-x-0 top-0 z-50 h-12 border-b border-white/[0.08] bg-black/65 backdrop-blur-xl">
+        <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 sm:px-10">
+          <a href="#cinema" className="group inline-flex items-center gap-2.5 text-[15.5px] font-semibold tracking-[-0.02em] text-white">
+            <img
+              src="./favicon.svg?v=2"
+              alt="4KBZ"
+              width={20}
+              height={20}
+              className="rounded-[6px] transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110"
+            />
+            <span>4KBZ</span>
+          </a>
+
+          <nav className="flex items-center gap-6 text-[12px] text-[#a1a1a6]">
+            <a href="#curtain" className="hidden transition hover:text-white sm:inline">
+              昼夜对比
+            </a>
+            <a href="#overview" className="hidden transition hover:text-white sm:inline">
+              原生设计
+            </a>
+            <a href="#gallery" className="hidden transition hover:text-white sm:inline">
+              壁纸库
+            </a>
+            <a href="#faq" className="hidden transition hover:text-white sm:inline">
+              常见问题
+            </a>
+            <a href={XHS_URL} target="_blank" rel="noopener noreferrer" className="hidden transition hover:text-white sm:inline">
+              小红书
+            </a>
+            {isMobile ? (
+              <button
+                type="button"
+                onClick={copyPageLink}
+                className="rounded-full bg-[#0071e3] px-3.5 py-1 text-[12px] font-medium text-white"
+              >
+                复制网址
+              </button>
+            ) : (
+              <a
+                href={DMG_URL}
+                className="rounded-full bg-[#0071e3] px-3.5 py-1 text-[12px] font-medium text-white transition hover:bg-[#0077ed]"
+              >
+                免费下载
+              </a>
+            )}
+          </nav>
+        </div>
+
+        {/* Hairline Solar Reading Progress Bar */}
+        <div
+          className="pointer-events-none absolute bottom-0 left-0 h-[1.5px] bg-gradient-to-r from-[#ff9e6d] via-[#8b7ef8] to-[#3cd4ff]"
+          style={{ width: `${scrollPct}%` }}
+        />
+      </header>
+
+      <main className="relative z-10">
+        {/* 1. Pinned Full-Bleed -> Space Black MacBook Pro -> 24h Solar Scrubbing Cinema */}
+        <PinnedCinemaHero
+          wallpapers={wallpapers}
+          activeWallpaper={activeWp}
+          onSelectWallpaper={setActiveWp}
+          onStageChange={handleStageChange}
+          isMobile={isMobile}
+          isCompactViewport={isCompactViewport}
+          onCopyLink={copyPageLink}
+        />
+
+        {/* 2. Interactive Day-to-Night Spatial Curtain Compare */}
+        <DayNightCurtain wallpapers={wallpapers} />
+
+        {/* 3. Apple 3D Tilt Spotlight Bento Grid */}
+        <BentoShowcase />
+
+        {/* 4. Dual-Track Parallax Marquee + 17-Set Hover-Daylight Gallery + Cinema Lightbox */}
+        <WallpaperGallery
+          wallpapers={wallpapers}
+          onSelectForStage={setActiveWp}
+          isMobile={isMobile}
+          onCopyLink={copyPageLink}
+          onCopyXhsId={copyXhsId}
+        />
+
+        {/* 5. Minimalist FAQ */}
+        <section id="faq" className="relative z-10 border-t border-white/[0.06] py-24 sm:py-28">
+          <div className="mx-auto max-w-[1440px] px-6 sm:px-10">
+            <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">常见问题</p>
+            <h2 className="mb-10 text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
+              你可能想了解的细节。
+            </h2>
+
+            <div className="border-t border-white/[0.09]">
+              {FAQS.map((item, idx) => {
+                const isOpen = openFaq === idx
+                return (
+                  <div key={item.q} className="border-b border-white/[0.09] py-5">
+                    <button
+                      type="button"
+                      onClick={() => setOpenFaq(isOpen ? -1 : idx)}
+                      className="flex w-full items-center justify-between gap-4 text-left text-[17px] font-semibold tracking-[-0.015em] text-[#f5f5f7] transition hover:text-white"
+                    >
+                      <span>{item.q}</span>
+                      <Plus
+                        className={`h-5 w-5 shrink-0 text-[#a1a1a6] transition-transform duration-300 ${
+                          isOpen ? 'rotate-45 text-white' : ''
+                        }`}
+                      />
+                    </button>
+                    {isOpen && (
+                      <motion.p
+                        initial={{ opacity: 0, y: -6 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.25 }}
+                        className="mt-3.5 max-w-[760px] text-[15px] leading-[1.68] text-[#a1a1a6]"
+                      >
+                        {item.a}
+                      </motion.p>
+                    )}
+                  </div>
+                )
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* 6. Closing CTA */}
+        <section className="relative z-10 overflow-hidden border-t border-white/[0.06] py-28 text-center sm:py-36">
+          <div className="pointer-events-none absolute -bottom-32 left-1/2 h-[340px] w-[720px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse,rgba(0,113,227,0.28),rgba(139,126,248,0.14)_45%,transparent_72%)] blur-3xl" />
+          <motion.div
+            initial={{ opacity: 0, y: 28 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
+            className="relative mx-auto max-w-[820px] px-5"
+          >
+            <h2 className="text-aurora mb-4 text-[34px] font-bold leading-[1.08] tracking-[-0.03em] sm:text-[54px]">
+              给你的 Mac，
+              <br />
+              换上一套有时间的风景。
+            </h2>
+            <p className="mb-8 text-[17px] text-[#a1a1a6]">完全免费，30 秒完成安装，云端持续解锁下一期光影。</p>
+            <div className="flex flex-wrap items-center justify-center gap-3.5">
+              {isMobile ? (
+                <button
+                  type="button"
+                  onClick={copyPageLink}
+                  className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)]"
+                >
+                  <Copy className="h-4 w-4" />
+                  复制 4kbz.github.io 去 Mac 下载
+                </button>
+              ) : (
+                <>
+                  <a
+                    href={DMG_URL}
+                    className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)] transition hover:-translate-y-0.5 hover:bg-[#0077ed]"
+                  >
+                    <Download className="h-4 w-4" />
+                    免费下载 macOS 版 (.dmg)
+                  </a>
+                  <a
+                    href={XHS_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/[0.04] px-6 py-3.5 text-[15px] font-medium text-white transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10"
+                  >
+                    前往小红书许愿新壁纸
+                  </a>
+                </>
+              )}
+            </div>
+          </motion.div>
+        </section>
+      </main>
+
+      <footer className="relative z-10 border-t border-white/[0.09] py-8 text-[12px] text-[#6e6e73]">
+        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 sm:px-10">
+          <div>Copyright © 2026 4KBZ 壁纸研究所. 保留所有权利。</div>
+          <div className="flex flex-wrap items-center gap-5 text-[#a1a1a6]">
+            <a href={XHS_URL} target="_blank" rel="noopener noreferrer" className="transition hover:text-white">
+              小红书 @4KBZ壁纸研究所
+            </a>
+            <button type="button" onClick={copyXhsId} className="transition hover:text-white">
+              复制小红书号 6472745886
+            </button>
+            <a href={MIRROR_URL} className="transition hover:text-white">
+              国内备用线路
+            </a>
+          </div>
+        </div>
+      </footer>
+
+      {/* Toast */}
+      {toast && (
+        <div className="fixed bottom-7 left-1/2 z-[120] -translate-x-1/2 rounded-full border border-white/15 bg-[#1d1d1f]/95 px-5 py-2.5 text-[13px] font-medium text-white shadow-2xl backdrop-blur-xl">
+          {toast}
+        </div>
+      )}
+    </div>
+  )
+}
+
+export default App

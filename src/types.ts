@@ -1,0 +1,91 @@
+export interface WallpaperStage {
+  index: number
+  time: string
+  hour: number
+  label: string
+  desc: string
+  previewURL: string
+}
+
+export interface WallpaperItem {
+  id: string
+  vol: string
+  title: string
+  subtitle: string
+  location: string
+  heroIndex: number
+  stageCount: number
+  fileSizeBytes: number
+  heicFileName: string
+  thumbURL: string
+  heicURL: string
+  stages: WallpaperStage[]
+}
+
+export interface CatalogData {
+  version: number
+  updatedAt: string
+  baseURL: string
+  latestAppVersion: string
+  downloadPageURL: string
+  wallpapers: WallpaperItem[]
+}
+
+export interface SolarPalette {
+  c1: [number, number, number]
+  c2: [number, number, number]
+  c3: [number, number, number]
+  accentHex: string
+}
+
+export const DMG_URL =
+  'https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/releases/4KBZ-v1.0.0.dmg'
+export const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834'
+export const MIRROR_URL =
+  'https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/index.html'
+
+export function getSolarPalette(timeStr: string, label: string): SolarPalette {
+  const hour = parseInt((timeStr || '12:00').split(':')[0], 10)
+  if ((label && label.includes('极光')) || hour >= 22 || hour < 4) {
+    return {
+      c1: [0.14, 0.86, 0.66],
+      c2: [0.22, 0.45, 0.98],
+      c3: [0.52, 0.32, 0.96],
+      accentHex: '#34d399'
+    }
+  }
+  if (hour >= 4 && hour < 9) {
+    return {
+      c1: [1.0, 0.62, 0.42],
+      c2: [0.95, 0.48, 0.68],
+      c3: [0.46, 0.62, 0.98],
+      accentHex: '#fb923c'
+    }
+  }
+  if (hour >= 9 && hour < 16) {
+    return {
+      c1: [0.22, 0.68, 1.0],
+      c2: [0.42, 0.85, 1.0],
+      c3: [0.34, 0.52, 0.96],
+      accentHex: '#38bdf8'
+    }
+  }
+  if (hour >= 16 && hour < 20) {
+    return {
+      c1: [1.0, 0.46, 0.36],
+      c2: [0.74, 0.36, 0.94],
+      c3: [0.98, 0.7, 0.4],
+      accentHex: '#f472b6'
+    }
+  }
+  return {
+    c1: [0.24, 0.44, 1.0],
+    c2: [0.54, 0.36, 0.98],
+    c3: [0.16, 0.72, 0.96],
+    accentHex: '#60a5fa'
+  }
+}
+
+export function formatMB(bytes: number): string {
+  return (bytes / (1024 * 1024)).toFixed(1) + ' MB'
+}

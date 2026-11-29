@@ -1,0 +1,466 @@
+import { useEffect, useRef, useState } from 'react'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { ArrowDown, Copy, Download, Sparkles } from 'lucide-react'
+import { DMG_URL, type WallpaperItem } from '../types'
+
+gsap.registerPlugin(ScrollTrigger)
+
+interface Props {
+  wallpapers: WallpaperItem[]
+  activeWallpaper: WallpaperItem | null
+  onSelectWallpaper: (wp: WallpaperItem) => void
+  onStageChange: (time: string, label: string) => void
+  isMobile: boolean
+  isCompactViewport: boolean
+  onCopyLink: () => void
+}
+
+export function PinnedCinemaHero({
+  wallpapers,
+  activeWallpaper,
+  onSelectWallpaper,
+  onStageChange,
+  isMobile,
+  isCompactViewport,
+  onCopyLink
+}: Props) {
+  const sectionRef = useRef<HTMLDivElement | null>(null)
+  const heroOverlayRef = useRef<HTMLDivElement | null>(null)
+  const hardwareFrameRef = useRef<HTMLDivElement | null>(null)
+  const bezelRef = useRef<HTMLDivElement | null>(null)
+  const baseRef = useRef<HTMLDivElement | null>(null)
+  const dockRef = useRef<HTMLDivElement | null>(null)
+  const hudRef = useRef<HTMLDivElement | null>(null)
+
+  const [scrollProgress, setScrollProgress] = useState(0)
+  const [manualStage, setManualStage] = useState<number | null>(null)
+  const [autoStage, setAutoStage] = useState(0)
+
+  const stages = activeWallpaper?.stages ?? []
+  const featured = wallpapers.slice(0, 5)
+
+  // Preload all 2560px stage frames for active wallpaper so scrubbing is 120fps instant
+  useEffect(() => {
+    stages.forEach((s) => {
+      const img = new Image()
+      img.src = s.previewURL
+    })
+  }, [activeWallpaper?.id])
+
+  // Gentle idle auto-cycle before user scrolls into scrub phase
+  useEffect(() => {
+    if (!stages.length) return
+    const timer = window.setInterval(() => {
+      if (scrollProgress < 0.2 && manualStage === null) {
+        setAutoStage((prev) => (prev + 1) % stages.length)
+      }
+    }, 4200)
+    return () => window.clearInterval(timer)
+  }, [stages.length, scrollProgress, manualStage])
+
+  // Compute continuous solar float index [0, stages.length - 1]
+  const solarPhase = scrollProgress >= 0.22 ? Math.min(1, (scrollProgress - 0.22) / 0.76) : null
+  const activeFloatIdx =
+    manualStage !== null
+      ? manualStage
+      : solarPhase !== null && stages.length > 1
+        ? solarPhase * (stages.length - 1)
+        : autoStage
+
+  const activeIntIdx = Math.min(Math.max(0, Math.round(activeFloatIdx)), Math.max(0, stages.length - 1))
+  const currentStage = stages[activeIntIdx]
+
+  useEffect(() => {
+    if (currentStage) {
+      onStageChange(currentStage.time, currentStage.label)
+    }
+  }, [currentStage?.time, currentStage?.label])
+
+  // GSAP Apple Keynote Pinned Scroll-Scrubbing Timeline (desktop >= 900px only; compact/mobile uses clean vertical stack)
+  useEffect(() => {
+    const el = sectionRef.current
+    if (!el || isCompactViewport) {
+      setScrollProgress(0)
+      return
+    }
+
+    const ctx = gsap.context(() => {
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: el,
+          start: 'top top',
+          end: '+=240%',
+          pin: true,
+          scrub: 0.75,
+          anticipatePin: 1,
+          onUpdate: (self) => {
+            setScrollProgress(self.progress)
+            if (self.progress > 0.24) {
+              setManualStage(null)
+            }
+          }
+        }
+      })
+
+      // Phase 1 (0 -> 0.26): Full-bleed 100vh wallpaper pulls back into Space Black MacBook Pro
+      tl.to(
+        heroOverlayRef.current,
+        {
+          opacity: 0,
+          y: -70,
+          scale: 0.94,
+          duration: 0.2,
+          ease: 'power2.inOut',
+          pointerEvents: 'none'
+        },
+        0
+      )
+      tl.fromTo(
+        hardwareFrameRef.current,
+        {
+          scale: 1.46,
+          y: 26,
+          rotateX: 0
+        },
+        {
+          scale: 1,
+          y: -14,
+          rotateX: 0,
+          duration: 0.26,
+          ease: 'power2.inOut'
+        },
+        0
+      )
+      tl.fromTo(
+        bezelRef.current,
+        { borderColor: 'rgba(255,255,255,0)', boxShadow: '0 0 0 rgba(0,0,0,0)' },
+        {
+          borderColor: 'rgba(130,136,155,0.42)',
+          boxShadow: '0 45px 120px rgba(0,0,0,0.92), inset 0 1px 0 rgba(255,255,255,0.22)',
+          duration: 0.24,
+          ease: 'power2.out'
+        },
+        0.04
+      )
+      tl.fromTo(
+        baseRef.current,
+        { opacity: 0, y: 18, scaleX: 0.92 },
+        { opacity: 1, y: 0, scaleX: 1, duration: 0.2, ease: 'power2.out' },
+        0.12
+      )
+      tl.fromTo(
+        dockRef.current,
+        { opacity: 0, y: 16 },
+        { opacity: 1, y: 0, duration: 0.16, ease: 'power2.out' },
+        0.16
+      )
+      tl.fromTo(
+        hudRef.current,
+        { opacity: 0, y: 26 },
+        { opacity: 1, y: 0, duration: 0.18, ease: 'power2.out' },
+        0.18
+      )
+      // Hold timeline to 1.0 so remaining 74% scroll scrubs the 24-hour Solar Arc seamlessly
+      tl.to({}, { duration: 0.74 }, 0.26)
+    }, sectionRef)
+
+    return () => ctx.revert()
+  }, [isCompactViewport])
+
+  // Compute Sun/Moon position along celestial arc
+  const arcRatio = stages.length > 1 ? activeFloatIdx / (stages.length - 1) : 0.5
+  const arcAngle = Math.PI * (1 - arcRatio) // PI (left dawn) -> 0 (right midnight)
+  const orbX = 160 + Math.cos(arcAngle) * 136
+  const orbY = 58 - Math.sin(arcAngle) * 44
+
+  return (
+    <section
+      ref={sectionRef}
+      id="cinema"
+      className={`relative z-10 flex w-full flex-col items-center overflow-hidden ${
+        isCompactViewport ? 'justify-start pb-14 pt-24' : 'min-h-screen justify-center pt-12'
+      }`}
+    >
+      {/* Opening Full-Bleed Hero Overlay: on compact/mobile renders cleanly ABOVE hardware; on desktop floats over full-bleed 100vh canvas */}
+      <div
+        ref={heroOverlayRef}
+        className={`${
+          isCompactViewport
+            ? 'relative z-20 mb-8 w-full max-w-[680px] px-5'
+            : 'pointer-events-auto absolute inset-0 z-30 flex flex-col items-center justify-center px-6'
+        } text-center`}
+      >
+        <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3.5 py-1.5 text-[12px] font-medium text-white/90 backdrop-blur-xl sm:mb-5 sm:px-4 sm:text-[13px]">
+          <Sparkles className="h-3.5 w-3.5 shrink-0 text-sky-400" />
+          <span>4KBZ 壁纸研究所 · 纯原生 macOS 客户端</span>
+        </div>
+
+        <h1 className="text-aurora mb-4 text-[38px] font-bold leading-[1.06] tracking-[-0.036em] drop-shadow-[0_12px_36px_rgba(0,0,0,0.65)] sm:mb-5 sm:text-[58px] md:text-[76px]">
+          你的桌面，
+          <br />
+          从此有昼夜。
+        </h1>
+
+        <p className="mx-auto mb-7 max-w-[560px] text-[15px] leading-[1.55] text-white/85 drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)] sm:mb-8 sm:text-[19px]">
+          为 Retina 与 5K 屏幕打造的 4K 随时间变幻动态壁纸。
+          <br className="hidden sm:inline" />
+          轻至 3.6&nbsp;MB，退出 App 依然随日升月落自然流转。
+        </p>
+
+        <div className="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-3.5">
+          {isMobile ? (
+            <button
+              type="button"
+              onClick={onCopyLink}
+              className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-6 py-3.5 text-[14.5px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:bg-[#0077ed] sm:w-auto"
+            >
+              <Copy className="h-4 w-4 shrink-0" />
+              复制官网链接，去 Mac 下载
+            </button>
+          ) : (
+            <a
+              href={DMG_URL}
+              className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
+            >
+              <Download className="h-4 w-4 shrink-0" />
+              免费下载 macOS 版 (.dmg)
+            </a>
+          )}
+          <a
+            href="#curtain"
+            className="inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:text-[15px]"
+          >
+            拉帘对比昼夜光影
+          </a>
+        </div>
+
+        <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
+          v1.0.0 · 兼容 Apple Silicon 与 Intel · 需 macOS 14+ · 完全免费
+        </p>
+
+        {!isCompactViewport && (
+          <div className="mt-10 flex flex-col items-center gap-1.5 text-[12px] font-medium text-white/70">
+            <span>向下滚动 · 亲手驱动 24 小时昼夜流转</span>
+            <ArrowDown className="h-4 w-4 animate-bounce text-sky-400" />
+          </div>
+        )}
+      </div>
+
+      {/* Space Black MacBook Pro Morphing Hardware Stage */}
+      <div
+        ref={hardwareFrameRef}
+        className="relative mx-auto w-[92vw] max-w-[1160px] px-1 will-change-transform sm:px-0"
+        style={{ perspective: '1600px' }}
+      >
+        <div
+          ref={bezelRef}
+          className="relative overflow-hidden rounded-[18px] rounded-b-[8px] border-[1.5px] border-white/15 bg-gradient-to-b from-[#1a1a20] to-[#0a0a0d] p-[7px] pb-[12px] sm:rounded-[26px] sm:rounded-b-[10px] sm:p-[13px] sm:pb-[19px]"
+        >
+          {/* MacBook 16:10 Screen — explicit clipPath + isolation prevents Chrome backdrop-filter corner bleed under scale/3D transform */}
+          <div
+            className="relative aspect-[16/10] w-full overflow-hidden rounded-[11px] rounded-b-[4px] bg-[#040507] sm:rounded-[13px]"
+            style={{
+              clipPath: 'inset(0 round 12px 12px 4px 4px)',
+              WebkitMaskImage: '-webkit-radial-gradient(white, black)',
+              isolation: 'isolate'
+            }}
+          >
+            {/* All 2560px stage frames pre-layered for 120fps continuous optical cross-dissolve */}
+            {stages.map((st, idx) => {
+              const dist = Math.abs(activeFloatIdx - idx)
+              const opacity = Math.max(0, Math.min(1, 1 - dist))
+              return (
+                <img
+                  key={`${activeWallpaper?.id}-${idx}`}
+                  src={st.previewURL}
+                  alt={`${activeWallpaper?.title} ${st.label}`}
+                  className="pointer-events-none absolute inset-0 h-full w-full object-cover will-change-[opacity,transform]"
+                  style={{
+                    opacity,
+                    transform: `scale(${1.0 + (1 - opacity) * 0.025})`,
+                    transition: manualStage !== null || solarPhase === null ? 'opacity 0.85s ease' : 'none'
+                  }}
+                />
+              )
+            })}
+
+            {/* Subtle top notch + authentic macOS menu bar (reveals as camera zooms out into MacBook Pro) */}
+            <div
+              className="pointer-events-none absolute inset-x-0 top-0 z-20 flex h-5 items-center justify-between rounded-t-[11px] bg-black/28 px-2.5 text-[9px] font-medium text-white/95 backdrop-blur-md transition-opacity duration-300 sm:h-6 sm:rounded-t-[13px] sm:px-3.5 sm:text-[10.5px]"
+              style={{ opacity: isCompactViewport ? 1 : Math.min(1, scrollProgress * 6) }}
+            >
+              <div className="flex items-center gap-2.5 sm:gap-3">
+                <span></span>
+                <span className="font-semibold">访达</span>
+                <span className="hidden sm:inline">文件</span>
+                <span className="hidden sm:inline">编辑</span>
+                <span className="hidden sm:inline">显示</span>
+              </div>
+              <div className="flex items-center gap-2 tabular-nums sm:gap-2.5">
+                <span className="text-white/75">4KBZ</span>
+                <span className="font-semibold">{currentStage?.time ?? '00:00'}</span>
+              </div>
+            </div>
+            <div
+              className="pointer-events-none absolute left-1/2 top-0 z-30 hidden h-[20px] w-[112px] -translate-x-1/2 place-items-center rounded-b-[9px] bg-[#0c0c0f] transition-opacity duration-300 sm:grid"
+              style={{ opacity: isCompactViewport ? 1 : Math.min(1, scrollProgress * 6) }}
+            >
+              <div className="h-1.5 w-1.5 rounded-full bg-[#1e3148] ring-1 ring-white/10" />
+            </div>
+
+            {/* Authentic macOS Glass Dock using real macOS system icons */}
+            <div
+              ref={dockRef}
+              className="pointer-events-none absolute bottom-2.5 left-1/2 z-20 hidden -translate-x-1/2 items-center gap-1.5 rounded-[16px] border border-white/22 bg-[#161820]/38 px-2.5 py-1.5 shadow-[0_12px_32px_rgba(0,0,0,0.48)] backdrop-blur-2xl sm:flex"
+            >
+              {(['finder', 'safari', 'messages', 'photos', 'music', 'terminal', 'settings'] as const).map((icon) => (
+                <img
+                  key={icon}
+                  src={`./dock/${icon}.png?v=256`}
+                  alt={icon}
+                  width={32}
+                  height={32}
+                  className="h-8 w-8 object-contain drop-shadow-[0_2px_5px_rgba(0,0,0,0.4)]"
+                />
+              ))}
+              <span className="mx-1 h-5 w-px bg-white/25" />
+              <span className="relative flex h-8 w-8 items-center justify-center">
+                <img
+                  src="./favicon.svg?v=2"
+                  alt="4KBZ"
+                  width={26}
+                  height={26}
+                  className="h-[26px] w-[26px] rounded-[6.5px] drop-shadow-[0_2px_8px_rgba(60,212,255,0.45)]"
+                />
+                <span className="absolute -bottom-[3px] left-1/2 h-[3px] w-[3px] -translate-x-1/2 rounded-full bg-white/95" />
+              </span>
+            </div>
+
+            {/* Opening Cinema Vignette (fades away as camera zooms out) */}
+            {!isCompactViewport && (
+              <div
+                className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-black/55 via-black/30 to-black/75 transition-opacity duration-300"
+                style={{ opacity: Math.max(0, 1 - scrollProgress * 4.5) }}
+              />
+            )}
+          </div>
+          <div
+            className="pointer-events-none absolute bottom-[2px] left-1/2 -translate-x-1/2 text-[8px] font-medium tracking-[0.14em] text-white/25 transition-opacity duration-300 sm:bottom-[3px] sm:text-[9px]"
+            style={{ opacity: isCompactViewport ? 1 : Math.min(1, scrollProgress * 5) }}
+          >
+            MacBook Pro
+          </div>
+        </div>
+
+        {/* Space Black Aluminum Base (contained cleanly inside stage width on mobile) */}
+        <div
+          ref={baseRef}
+          className="relative mx-auto h-[10px] w-[100%] rounded-b-[12px] rounded-t-[2px] bg-gradient-to-b from-[#45454d] via-[#232328] to-[#0f0f12] shadow-[0_20px_48px_rgba(0,0,0,0.92)] sm:-ml-[3%] sm:h-[15px] sm:w-[106%] sm:rounded-b-[14px]"
+        >
+          <div className="absolute left-1/2 top-0 h-[4px] w-[72px] -translate-x-1/2 rounded-b-[6px] bg-[#141418] sm:h-[5px] sm:w-[108px]" />
+        </div>
+      </div>
+
+      {/* Pinned Solar Arc HUD (appears once hardware zooms into frame) */}
+      <div
+        ref={hudRef}
+        className="relative z-20 mt-5 flex w-full max-w-[820px] flex-col items-center gap-3 px-4"
+      >
+        {/* Celestial 24-Hour Solar Arc SVG */}
+        <div className="relative flex w-full max-w-[340px] flex-col items-center">
+          <svg viewBox="0 0 320 68" className="h-[46px] w-full overflow-visible sm:h-[52px]">
+            <defs>
+              <linearGradient id="solarArcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#ff9e6d" />
+                <stop offset="35%" stopColor="#60c8ff" />
+                <stop offset="68%" stopColor="#a78bfa" />
+                <stop offset="100%" stopColor="#34d399" />
+              </linearGradient>
+              <filter id="orbGlow" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="4" result="b" />
+                <feMerge>
+                  <feMergeNode in="b" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <path
+              d="M 24 58 A 136 44 0 0 1 296 58"
+              fill="none"
+              stroke="rgba(255,255,255,0.12)"
+              strokeWidth="1.5"
+              strokeDasharray="3 4"
+            />
+            <path
+              d="M 24 58 A 136 44 0 0 1 296 58"
+              fill="none"
+              stroke="url(#solarArcGrad)"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+              strokeDasharray="320"
+              strokeDashoffset={Math.max(0, 320 * (1 - arcRatio))}
+            />
+            <circle cx={orbX} cy={orbY} r="7" fill="#ffffff" filter="url(#orbGlow)" />
+            <circle cx={orbX} cy={orbY} r="3.5" fill="#0071e3" />
+          </svg>
+          <div className="mt-1.5 text-center text-[13px] text-[#a1a1a6] sm:text-[13.5px]">
+            <strong className="mr-1.5 font-semibold text-white">{activeWallpaper?.title}</strong>
+            <span className="tabular-nums text-white/90">{currentStage?.time}</span>
+            <span className="mx-1.5 text-white/40">·</span>
+            <span>{currentStage?.label}</span>
+            <span className="hidden text-white/50 sm:inline"> — {currentStage?.desc}</span>
+          </div>
+        </div>
+
+        {/* Interactive Stage Switcher Pills */}
+        <div className="flex max-w-full flex-wrap items-center justify-center gap-1 rounded-2xl border border-white/10 bg-[#141418]/85 p-1 backdrop-blur-xl sm:gap-1.5 sm:rounded-full">
+          {stages.map((st, idx) => {
+            const isAct = idx === activeIntIdx
+            return (
+              <button
+                key={st.time + st.label}
+                type="button"
+                onClick={() => setManualStage(idx)}
+                className={`inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-[12px] font-medium transition-all duration-300 sm:gap-1.5 sm:px-3.5 sm:text-[12.5px] ${
+                  isAct
+                    ? 'bg-[#f5f5f7] text-black shadow-[0_2px_12px_rgba(255,255,255,0.28)]'
+                    : 'text-[#a1a1a6] hover:text-white'
+                }`}
+              >
+                <span className="tabular-nums opacity-70">{st.time}</span>
+                <span>{st.label}</span>
+              </button>
+            )
+          })}
+        </div>
+
+        {/* Quick Featured Theme Selector */}
+        {featured.length > 1 && (
+          <div className="flex max-w-full flex-wrap items-center justify-center gap-1.5 pt-0.5 text-[11.5px] sm:gap-2">
+            {featured.map((wp) => {
+              const selected = wp.id === activeWallpaper?.id
+              return (
+                <button
+                  key={wp.id}
+                  type="button"
+                  onClick={() => {
+                    onSelectWallpaper(wp)
+                    setManualStage(null)
+                  }}
+                  className={`rounded-full px-2.5 py-1 transition sm:px-3 ${
+                    selected
+                      ? 'border border-white/30 bg-white/12 text-white'
+                      : 'border border-transparent text-white/45 hover:text-white/85'
+                  }`}
+                >
+                  {wp.vol} {wp.title}
+                </button>
+              )
+            })}
+          </div>
+        )}
+      </div>
+    </section>
+  )
+}
