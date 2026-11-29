@@ -236,7 +236,7 @@ export function PinnedCinemaHero({
         </div>
 
         <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
-          v1.1.0 · 兼容 Apple Silicon 与 Intel · 需 macOS 14+ · 完全免费
+          v1.1.1 · 兼容 Apple Silicon 与 Intel · 需 macOS 14+ · 完全免费
         </p>
 
         {!isCompactViewport && (
