@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>隐私政策 · Privacy Policy — 4KBZ 壁纸研究所</title>
+    <meta name="description" content="4KBZ macOS 4K 动态壁纸客户端隐私政策与数据说明" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #05070b;
+        --card: rgba(255, 255, 255, 0.04);
+        --border: rgba(255, 255, 255, 0.1);
+        --text: #f5f5f7;
+        --muted: rgba(245, 245, 247, 0.68);
+        --accent: #34d399;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+        background: radial-gradient(circle at 20% 0%, rgba(52, 211, 153, 0.1), transparent 42%), var(--bg);
+        color: var(--text);
+        line-height: 1.72;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 56px 24px 88px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 36px;
+      }
+      .brand {
+        font-weight: 700;
+        font-size: 16px;
+        letter-spacing: 0.02em;
+        color: var(--text);
+        text-decoration: none;
+      }
+      .nav {
+        display: flex;
+        gap: 18px;
+        font-size: 14px;
+      }
+      .nav a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .nav a:hover { color: var(--text); }
+      h1 {
+        font-size: 32px;
+        line-height: 1.25;
+        margin: 0 0 8px;
+      }
+      .updated {
+        color: var(--muted);
+        font-size: 13.5px;
+        margin-bottom: 28px;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(52, 211, 153, 0.12);
+        border: 1px solid rgba(52, 211, 153, 0.35);
+        color: var(--accent);
+        font-size: 13.5px;
+        font-weight: 600;
+        margin-bottom: 28px;
+      }
+      section {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 22px 24px;
+        margin-bottom: 18px;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 0 0 10px;
+      }
+      p, li {
+        color: var(--muted);
+        font-size: 14.5px;
+        margin: 6px 0;
+      }
+      ul {
+        padding-left: 20px;
+        margin: 8px 0 0;
+      }
+      a { color: var(--accent); }
+      footer {
+        margin-top: 40px;
+        font-size: 13px;
+        color: rgba(245, 245, 247, 0.48);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <a class="brand" href="./">4KBZ 壁纸研究所</a>
+        <nav class="nav">
+          <a href="./">官网首页</a>
+          <a href="./support.html">技术支持</a>
+        </nav>
+      </header>
+
+      <h1>隐私政策 · Privacy Policy</h1>
+      <div class="updated">生效与更新日期：2026 年 11 月 29 日 · 适用于 4KBZ macOS 客户端（Bundle ID: com.fourkbz.wallpaper）</div>
+      <div class="badge">零数据收集 · 不含第三方广告与统计 SDK</div>
+
+      <section>
+        <h2>1. 我们不收集您的个人数据</h2>
+        <p>4KBZ 是一款专注提供 4K 动态桌面壁纸的纯本地 macOS 应用。我们高度重视您的隐私：</p>
+        <ul>
+          <li>无需注册或登录账号即可使用全部壁纸功能。</li>
+          <li>不收集您的姓名、邮箱、位置坐标、设备标识符、剪贴板内容或使用行为轨迹。</li>
+          <li>不集成任何第三方广告、数据分析、埋点或追踪 SDK。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. 网络连接与本地存储说明</h2>
+        <ul>
+          <li><strong>网络请求</strong>：应用仅向 4KBZ 官方静态资源服务器发起 HTTPS 只读请求，用于同步最新壁纸目录、加载缩略图及下载您主动选择的 4K 动态壁纸（<code>.heic</code>）。</li>
+          <li><strong>本地存储</strong>：您下载的壁纸缓存与偏好设置（如切换模式、多屏同步、开机启动开关）均仅保存在您 Mac 本机的应用沙盒目录与系统 <code>UserDefaults</code> 中，您可以随时在应用「偏好设置 → 本地缓存」中一键清理。</li>
+          <li><strong>系统权限</strong>：应用运行在 macOS App Sandbox 沙盒环境中，仅通过苹果公开的 <code>NSWorkspace</code> 与 <code>SMAppService</code> 接口设置桌面壁纸与管理登录启动项，不会读取您的个人文件或相册。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. 原创内容版权声明</h2>
+        <p>4KBZ 收录的全部 4K 动态壁纸均为开发者本人原创 AI 渲染与光影重绘作品，仅授权用户免费用于个人电脑桌面美化，未经许可请勿用于商业转售或二次分发。</p>
+      </section>
+
+      <section>
+        <h2>4. English Summary</h2>
+        <p>
+          <strong>4KBZ</strong> does not collect, store, track, or share any personal data. No account or sign-in is required,
+          and the app contains no third-party analytics or advertising SDKs. Network connections are strictly used to fetch
+          the public wallpaper catalog and download wallpaper files requested by the user. All preferences and cached wallpapers
+          remain strictly local inside your Mac's app sandbox and can be cleared at any time inside Preferences.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. 联系我们 · Contact</h2>
+        <p>如您对本隐私政策有任何疑问，请通过以下方式联系开发者：</p>
+        <ul>
+          <li>电子邮箱：<a href="mailto:imshijia@163.com">imshijia@163.com</a></li>
+          <li>技术支持页面：<a href="./support.html">https://4kbz.github.io/support.html</a></li>
+        </ul>
+      </section>
+
+      <footer>© 2026 4KBZ 壁纸研究所. All rights reserved.</footer>
+    </main>
+  </body>
+</html>

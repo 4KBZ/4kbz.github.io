@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>技术支持 · Support — 4KBZ 壁纸研究所</title>
+    <meta name="description" content="4KBZ macOS 4K 动态壁纸客户端常见问题与技术支持" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #05070b;
+        --card: rgba(255, 255, 255, 0.04);
+        --border: rgba(255, 255, 255, 0.1);
+        --text: #f5f5f7;
+        --muted: rgba(245, 245, 247, 0.68);
+        --accent: #34d399;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+        background: radial-gradient(circle at 80% 0%, rgba(56, 189, 248, 0.1), transparent 44%), var(--bg);
+        color: var(--text);
+        line-height: 1.72;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 56px 24px 88px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 36px;
+      }
+      .brand {
+        font-weight: 700;
+        font-size: 16px;
+        color: var(--text);
+        text-decoration: none;
+      }
+      .nav {
+        display: flex;
+        gap: 18px;
+        font-size: 14px;
+      }
+      .nav a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .nav a:hover { color: var(--text); }
+      h1 {
+        font-size: 32px;
+        line-height: 1.25;
+        margin: 0 0 8px;
+      }
+      .sub {
+        color: var(--muted);
+        font-size: 14.5px;
+        margin-bottom: 28px;
+      }
+      section {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 22px 24px;
+        margin-bottom: 18px;
+      }
+      h2 {
+        font-size: 17.5px;
+        margin: 0 0 10px;
+      }
+      h3 {
+        font-size: 15px;
+        margin: 14px 0 6px;
+        color: var(--text);
+      }
+      p, li {
+        color: var(--muted);
+        font-size: 14.5px;
+        margin: 6px 0;
+      }
+      ul {
+        padding-left: 20px;
+        margin: 8px 0 0;
+      }
+      a { color: var(--accent); }
+      footer {
+        margin-top: 40px;
+        font-size: 13px;
+        color: rgba(245, 245, 247, 0.48);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <a class="brand" href="./">4KBZ 壁纸研究所</a>
+        <nav class="nav">
+          <a href="./">官网首页</a>
+          <a href="./privacy.html">隐私政策</a>
+        </nav>
+      </header>
+
+      <h1>技术支持与常见问题 · Support</h1>
+      <p class="sub">适用于 macOS 14.0 及以上系统的 Apple Silicon / Intel Mac。</p>
+
+      <section>
+        <h2>常见问题（FAQ）</h2>
+
+        <h3>1. 为什么原生动态壁纸没有随时间自动切换？</h3>
+        <p>
+          macOS 原生动态壁纸（<code>.heic</code>）依赖系统的「定位服务 → 系统服务 → 设置时区」来计算当地日出日落高度角。
+          如果您的 Mac 关闭了系统定位，可在 4KBZ 的「偏好设置 → 动态切换引擎」中切换为 <strong>App 时钟切换</strong> 模式，无需定位即可按本机时间精准流转。
+        </p>
+
+        <h3>2. 退出 4KBZ 后动态壁纸还会继续变化吗？</h3>
+        <p>
+          在「macOS 原生动态壁纸」模式下，壁纸由 macOS 系统原生接管，即使完全退出 4KBZ 也会持续随昼夜自动变换，零后台占用。
+        </p>
+
+        <h3>3. 如何清理已下载的壁纸缓存？</h3>
+        <p>
+          点击右上角设置图标（⚙︎），在「本地缓存」中可查看占用空间、在访达中定位缓存目录，或点击「清理缓存」一键释放磁盘空间。
+        </p>
+
+        <h3>4. 如何许愿新的壁纸主题？</h3>
+        <p>
+          我们持续免费云端上新原创 4K 动态壁纸，无需重装 App 即可在画廊内刷新获取。欢迎通过邮件或小红书
+          <a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noreferrer">@4KBZ壁纸研究所</a>
+          留言告诉我们你想看的风景主题。
+        </p>
+      </section>
+
+      <section>
+        <h2>English Support</h2>
+        <p>
+          <strong>4KBZ</strong> provides original 4K solar-dynamic macOS wallpapers (<code>.heic</code>) that shift smoothly
+          from dawn to midnight. If native macOS dynamic shifting does not trigger because System Location Services are turned off,
+          open <em>Preferences → Switching Engine</em> and switch to <em>App Clock Mode</em>.
+        </p>
+      </section>
+
+      <section>
+        <h2>联系开发者 · Contact</h2>
+        <ul>
+          <li>问题反馈与版权咨询：<a href="mailto:imshijia@163.com">imshijia@163.com</a></li>
+          <li>小红书官方账号：<a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noreferrer">@4KBZ壁纸研究所（6472745886）</a></li>
+          <li>隐私政策：<a href="./privacy.html">查看完整隐私政策</a></li>
+        </ul>
+      </section>
+
+      <footer>© 2026 4KBZ 壁纸研究所. All rights reserved.</footer>
+    </main>
+  </body>
+</html>
