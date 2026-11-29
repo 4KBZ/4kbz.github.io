@@ -39,7 +39,7 @@ export interface SolarPalette {
 }
 
 export const DMG_URL =
-  'https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/releases/4KBZ-v1.0.1.dmg'
+  'https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/releases/4KBZ-v1.0.2.dmg'
 export const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834'
 export const MIRROR_URL =
   'https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/index.html'
