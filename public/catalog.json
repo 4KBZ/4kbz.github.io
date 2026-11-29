@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T17:09:35+08:00",
+  "updatedAt": "2026-11-29T17:21:35+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.1.1",
   "downloadPageURL": "https://4kbz.github.io",
@@ -228,8 +228,8 @@
     {
       "id": "vol05_fuji",
       "vol": "Vol.05",
-      "title": "富士山逆富士",
-      "subtitle": "5 时段随时间变幻 · 从晨雾赤富士到星夜倒影",
+      "title": "富士山倒影",
+      "subtitle": "5 时段随时间变幻 · 从晨雾朝霞到星夜倒影",
       "location": "日本 · 河口湖",
       "heroIndex": 2,
       "stageCount": 5,
@@ -242,7 +242,7 @@
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "赤富士晨曦",
+          "label": "粉金晨曦",
           "desc": "第一缕粉金朝霞轻吻雪顶 · 晨雾氤氲湖面",
           "previewURL": "wallpapers/vol05_fuji/preview_1.jpg?v=2560"
         },
@@ -258,7 +258,7 @@
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
-          "label": "晚霞逆富士",
+          "label": "晚霞倒影",
           "desc": "绯红火烧云铺满云海 · 湖面完整复刻剪影",
           "previewURL": "wallpapers/vol05_fuji/preview_3.jpg?v=2560"
         },
