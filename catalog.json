@@ -1,0 +1,816 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-29T13:53:21+08:00",
+  "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
+  "latestAppVersion": "1.0.0",
+  "downloadPageURL": "https://4kbz.github.io",
+  "wallpapers": [
+    {
+      "id": "vol01_lofoten",
+      "vol": "Vol.01",
+      "title": "挪威罗弗敦峡湾",
+      "subtitle": "5 时段随时间变幻 · 从雪山日出到午夜极光",
+      "location": "挪威 · 罗弗敦群岛",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 18170092,
+      "heicFileName": "Lofoten_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol01_lofoten/thumb.jpg",
+      "heicURL": "wallpapers/vol01_lofoten/Lofoten_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "desc": "粉蓝朝霞映雪峰 · 低饱和护眼",
+          "previewURL": "wallpapers/vol01_lofoten/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "desc": "冰蓝海面镜面雪山 · 通透清爽",
+          "previewURL": "wallpapers/vol01_lofoten/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "desc": "粉橙火烧云倒映峡湾 · 温柔治愈",
+          "previewURL": "wallpapers/vol01_lofoten/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "深蓝暮色 · 渔村木屋暖灯点亮",
+          "previewURL": "wallpapers/vol01_lofoten/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜极光",
+          "desc": "漫天绿极光与峡湾星辉倒影",
+          "previewURL": "wallpapers/vol01_lofoten/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol02_tekapo",
+      "vol": "Vol.02",
+      "title": "特卡波湖教堂",
+      "subtitle": "5 时段随时间变幻 · 从晨曦雪峰到南半球银河",
+      "location": "新西兰 · 南岛",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 18464759,
+      "heicFileName": "Tekapo_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol02_tekapo/thumb.jpg",
+      "heicURL": "wallpapers/vol02_tekapo/Tekapo_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "desc": "粉紫朝霞映雪峰 · 石墙教堂沐浴晨曦",
+          "previewURL": "wallpapers/vol02_tekapo/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "desc": "冰蓝湖水配洁白雪山 · 通透清爽护眼",
+          "previewURL": "wallpapers/vol02_tekapo/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "玫瑰晚霞",
+          "desc": "粉橙霞光晕染湖面 · 温柔治愈暮色",
+          "previewURL": "wallpapers/vol02_tekapo/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "静谧宝蓝夜色 · 教堂窗棂点亮暖光",
+          "previewURL": "wallpapers/vol02_tekapo/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "银河星空",
+          "desc": "璀璨南半球银河横跨教堂 · 星辉落湖",
+          "previewURL": "wallpapers/vol02_tekapo/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol03_uyuni",
+      "vol": "Vol.03",
+      "title": "乌尤尼天空之镜",
+      "subtitle": "5 时段随时间变幻 · 从粉雾盐湖到宇宙级银河",
+      "location": "玻利维亚 · 乌尤尼盐沼",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 13100238,
+      "heicFileName": "Uyuni_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol03_uyuni/thumb.jpg",
+      "heicURL": "wallpapers/vol03_uyuni/Uyuni_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "粉雾清晨",
+          "desc": "低饱和粉蓝朝霞 · 盐沼六边形肌理柔光",
+          "previewURL": "wallpapers/vol03_uyuni/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "镜面正午",
+          "desc": "湛蓝晴空与云海倒映 · 通透治愈无压迫",
+          "previewURL": "wallpapers/vol03_uyuni/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "熔金晚霞",
+          "desc": "炽热火烧云上下对称 · 天地如镜面画卷",
+          "previewURL": "wallpapers/vol03_uyuni/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "静谧蓝调",
+          "desc": "深蓝渐层水天一线 · 极简克制护眼",
+          "previewURL": "wallpapers/vol03_uyuni/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "镜像银河",
+          "desc": "漫天银河倒映盐湖 · 宛如置身星海中心",
+          "previewURL": "wallpapers/vol03_uyuni/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol04_iceland",
+      "vol": "Vol.04",
+      "title": "冰岛海上孤岛",
+      "subtitle": "5 时段随时间变幻 · 世界上最孤独的白屋昼夜",
+      "location": "冰岛 · 北大西洋",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 17848610,
+      "heicFileName": "Iceland_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol04_iceland/thumb.jpg",
+      "heicURL": "wallpapers/vol04_iceland/Iceland_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "晨曦微光",
+          "desc": "柔粉朝霞洒向绿草孤岛 · 白屋静静苏醒",
+          "previewURL": "wallpapers/vol04_iceland/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "碧海正午",
+          "desc": "深蓝北大西洋托起翡翠孤岛 · 清新耐看",
+          "previewURL": "wallpapers/vol04_iceland/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "落日熔金",
+          "desc": "粉橙余晖染红海面 · 暖光勾勒悬崖草坡",
+          "previewURL": "wallpapers/vol04_iceland/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "冰蓝暮色",
+          "desc": "海雾与暮色交融 · 远离喧嚣的孤独美学",
+          "previewURL": "wallpapers/vol04_iceland/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "极光孤岛",
+          "desc": "翡翠绿极光划破孤岛夜空 · 氛围感拉满",
+          "previewURL": "wallpapers/vol04_iceland/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol05_fuji",
+      "vol": "Vol.05",
+      "title": "富士山逆富士",
+      "subtitle": "5 时段随时间变幻 · 从晨雾赤富士到星夜倒影",
+      "location": "日本 · 河口湖",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 12168332,
+      "heicFileName": "Fuji_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol05_fuji/thumb.jpg",
+      "heicURL": "wallpapers/vol05_fuji/Fuji_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "赤富士晨曦",
+          "desc": "第一缕粉金朝霞轻吻雪顶 · 晨雾氤氲湖面",
+          "previewURL": "wallpapers/vol05_fuji/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "晴空正午",
+          "desc": "湛蓝天空与对称雪峰倒影 · 清爽通透",
+          "previewURL": "wallpapers/vol05_fuji/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "晚霞逆富士",
+          "desc": "绯红火烧云铺满云海 · 湖面完整复刻剪影",
+          "previewURL": "wallpapers/vol05_fuji/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "静谧蓝调",
+          "desc": "低饱和靛蓝暮色笼罩湖面 · 克制且护眼",
+          "previewURL": "wallpapers/vol05_fuji/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "星夜雪峰",
+          "desc": "微光星河与静谧暗夜倒影 · 深夜专注首选",
+          "previewURL": "wallpapers/vol05_fuji/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol06_matterhorn",
+      "vol": "Vol.06",
+      "title": "马特洪峰",
+      "subtitle": "5 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "瑞士 · 采尔马特",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 14778198,
+      "heicFileName": "Matterhorn_Dynamic_4K.heic",
+      "thumbURL": "wallpapers/vol06_matterhorn/thumb.jpg",
+      "heicURL": "wallpapers/vol06_matterhorn/Matterhorn_Dynamic_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "desc": "低饱和晨曦微光 · 柔和护眼",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "desc": "通透明亮光影 · 清爽耐看",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "desc": "暖调火烧云余晖 · 温柔治愈",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "静谧深蓝暮色 · 克制高级",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "暗夜微光氛围 · 深夜专注",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol07_monument",
+      "vol": "Vol.07",
+      "title": "纪念碑谷",
+      "subtitle": "5 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "美国 · 科罗拉多高原",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 18467244,
+      "heicFileName": "Monument_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol07_monument/thumb.jpg",
+      "heicURL": "wallpapers/vol07_monument/Monument_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "desc": "低饱和晨曦微光 · 柔和护眼",
+          "previewURL": "wallpapers/vol07_monument/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "desc": "通透明亮光影 · 清爽耐看",
+          "previewURL": "wallpapers/vol07_monument/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "desc": "暖调火烧云余晖 · 温柔治愈",
+          "previewURL": "wallpapers/vol07_monument/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "静谧深蓝暮色 · 克制高级",
+          "previewURL": "wallpapers/vol07_monument/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "暗夜微光氛围 · 深夜专注",
+          "previewURL": "wallpapers/vol07_monument/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol08_faroe",
+      "vol": "Vol.08",
+      "title": "法罗群岛灯塔",
+      "subtitle": "5 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "丹麦 · 法罗群岛",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 18130929,
+      "heicFileName": "Faroe_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol08_faroe/thumb.jpg",
+      "heicURL": "wallpapers/vol08_faroe/Faroe_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "desc": "低饱和晨曦微光 · 柔和护眼",
+          "previewURL": "wallpapers/vol08_faroe/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "desc": "通透明亮光影 · 清爽耐看",
+          "previewURL": "wallpapers/vol08_faroe/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "desc": "暖调火烧云余晖 · 温柔治愈",
+          "previewURL": "wallpapers/vol08_faroe/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "静谧深蓝暮色 · 克制高级",
+          "previewURL": "wallpapers/vol08_faroe/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "暗夜微光氛围 · 深夜专注",
+          "previewURL": "wallpapers/vol08_faroe/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol09_snowlake",
+      "vol": "Vol.09",
+      "title": "雪山冰湖",
+      "subtitle": "5 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "阿尔卑斯 · 高山冰湖",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 17961297,
+      "heicFileName": "SnowLake_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol09_snowlake/thumb.jpg",
+      "heicURL": "wallpapers/vol09_snowlake/SnowLake_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "desc": "低饱和晨曦微光 · 柔和护眼",
+          "previewURL": "wallpapers/vol09_snowlake/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "desc": "通透明亮光影 · 清爽耐看",
+          "previewURL": "wallpapers/vol09_snowlake/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "desc": "暖调火烧云余晖 · 温柔治愈",
+          "previewURL": "wallpapers/vol09_snowlake/preview_3.jpg"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "静谧深蓝暮色 · 克制高级",
+          "previewURL": "wallpapers/vol09_snowlake/preview_4.jpg"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "暗夜微光氛围 · 深夜专注",
+          "previewURL": "wallpapers/vol09_snowlake/preview_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol10_changbai",
+      "vol": "Vol.10",
+      "title": "长白山天池雪景",
+      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "中国 · 吉林长白山",
+      "heroIndex": 1,
+      "stageCount": 3,
+      "fileSizeBytes": 10549044,
+      "heicFileName": "ChangbaiTianchi_3Stage_4K.heic",
+      "thumbURL": "wallpapers/vol10_changbai/thumb.jpg",
+      "heicURL": "wallpapers/vol10_changbai/ChangbaiTianchi_3Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "09:00",
+          "hour": 9.0,
+          "label": "柔光白天",
+          "desc": "低饱和通透日景 · 久看不累",
+          "previewURL": "wallpapers/vol10_changbai/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "18:00",
+          "hour": 18.0,
+          "label": "傍晚晚霞",
+          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
+          "previewURL": "wallpapers/vol10_changbai/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "22:30",
+          "hour": 22.5,
+          "label": "写实暗夜",
+          "desc": "静谧夜色与柔和星光 · 护眼深色",
+          "previewURL": "wallpapers/vol10_changbai/preview_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol11_guilin",
+      "vol": "Vol.11",
+      "title": "桂林漓江烟雨",
+      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "中国 · 广西桂林",
+      "heroIndex": 1,
+      "stageCount": 3,
+      "fileSizeBytes": 11285198,
+      "heicFileName": "GuilinLiRiver_3Stage_4K.heic",
+      "thumbURL": "wallpapers/vol11_guilin/thumb.jpg",
+      "heicURL": "wallpapers/vol11_guilin/GuilinLiRiver_3Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "09:00",
+          "hour": 9.0,
+          "label": "柔光白天",
+          "desc": "低饱和通透日景 · 久看不累",
+          "previewURL": "wallpapers/vol11_guilin/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "18:00",
+          "hour": 18.0,
+          "label": "傍晚晚霞",
+          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
+          "previewURL": "wallpapers/vol11_guilin/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "22:30",
+          "hour": 22.5,
+          "label": "写实暗夜",
+          "desc": "静谧夜色与柔和星光 · 护眼深色",
+          "previewURL": "wallpapers/vol11_guilin/preview_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol12_yosemite",
+      "vol": "Vol.12",
+      "title": "优胜美地山谷",
+      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "美国 · 加利福尼亚",
+      "heroIndex": 1,
+      "stageCount": 3,
+      "fileSizeBytes": 10424433,
+      "heicFileName": "YosemiteValley_3Stage_4K.heic",
+      "thumbURL": "wallpapers/vol12_yosemite/thumb.jpg",
+      "heicURL": "wallpapers/vol12_yosemite/YosemiteValley_3Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "09:00",
+          "hour": 9.0,
+          "label": "柔光白天",
+          "desc": "低饱和通透日景 · 久看不累",
+          "previewURL": "wallpapers/vol12_yosemite/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "18:00",
+          "hour": 18.0,
+          "label": "傍晚晚霞",
+          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
+          "previewURL": "wallpapers/vol12_yosemite/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "22:30",
+          "hour": 22.5,
+          "label": "写实暗夜",
+          "desc": "静谧夜色与柔和星光 · 护眼深色",
+          "previewURL": "wallpapers/vol12_yosemite/preview_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol13_funes",
+      "vol": "Vol.13",
+      "title": "多洛米蒂富内斯",
+      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "意大利 · 南蒂罗尔",
+      "heroIndex": 1,
+      "stageCount": 3,
+      "fileSizeBytes": 11649569,
+      "heicFileName": "DolomitesFunes_3Stage_4K.heic",
+      "thumbURL": "wallpapers/vol13_funes/thumb.jpg",
+      "heicURL": "wallpapers/vol13_funes/DolomitesFunes_3Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "09:00",
+          "hour": 9.0,
+          "label": "柔光白天",
+          "desc": "低饱和通透日景 · 久看不累",
+          "previewURL": "wallpapers/vol13_funes/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "18:00",
+          "hour": 18.0,
+          "label": "傍晚晚霞",
+          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
+          "previewURL": "wallpapers/vol13_funes/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "22:30",
+          "hour": 22.5,
+          "label": "写实暗夜",
+          "desc": "静谧夜色与柔和星光 · 护眼深色",
+          "previewURL": "wallpapers/vol13_funes/preview_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol14_seceda",
+      "vol": "Vol.14",
+      "title": "多洛米蒂刀锋山",
+      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "意大利 · 多洛米蒂",
+      "heroIndex": 1,
+      "stageCount": 3,
+      "fileSizeBytes": 11762120,
+      "heicFileName": "DolomitesSeceda_3Stage_4K.heic",
+      "thumbURL": "wallpapers/vol14_seceda/thumb.jpg",
+      "heicURL": "wallpapers/vol14_seceda/DolomitesSeceda_3Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "09:00",
+          "hour": 9.0,
+          "label": "柔光白天",
+          "desc": "低饱和通透日景 · 久看不累",
+          "previewURL": "wallpapers/vol14_seceda/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "18:00",
+          "hour": 18.0,
+          "label": "傍晚晚霞",
+          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
+          "previewURL": "wallpapers/vol14_seceda/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "22:30",
+          "hour": 22.5,
+          "label": "写实暗夜",
+          "desc": "静谧夜色与柔和星光 · 护眼深色",
+          "previewURL": "wallpapers/vol14_seceda/preview_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol15_baikal",
+      "vol": "Vol.15",
+      "title": "贝加尔湖蓝冰",
+      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "俄罗斯 · 西伯利亚",
+      "heroIndex": 0,
+      "stageCount": 3,
+      "fileSizeBytes": 8127103,
+      "heicFileName": "BaikalBlueIce_3Stage_4K.heic",
+      "thumbURL": "wallpapers/vol15_baikal/thumb.jpg",
+      "heicURL": "wallpapers/vol15_baikal/BaikalBlueIce_3Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "09:00",
+          "hour": 9.0,
+          "label": "柔光白天",
+          "desc": "低饱和通透日景 · 久看不累",
+          "previewURL": "wallpapers/vol15_baikal/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "18:00",
+          "hour": 18.0,
+          "label": "傍晚晚霞",
+          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
+          "previewURL": "wallpapers/vol15_baikal/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "22:30",
+          "hour": 22.5,
+          "label": "写实暗夜",
+          "desc": "静谧夜色与柔和星光 · 护眼深色",
+          "previewURL": "wallpapers/vol15_baikal/preview_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol16_freycinet",
+      "vol": "Vol.16",
+      "title": "菲欣纳海岸",
+      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "澳大利亚 · 塔斯马尼亚",
+      "heroIndex": 1,
+      "stageCount": 3,
+      "fileSizeBytes": 9199180,
+      "heicFileName": "FreycinetCoast_3Stage_4K.heic",
+      "thumbURL": "wallpapers/vol16_freycinet/thumb.jpg",
+      "heicURL": "wallpapers/vol16_freycinet/FreycinetCoast_3Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "09:00",
+          "hour": 9.0,
+          "label": "柔光白天",
+          "desc": "低饱和通透日景 · 久看不累",
+          "previewURL": "wallpapers/vol16_freycinet/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "18:00",
+          "hour": 18.0,
+          "label": "傍晚晚霞",
+          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
+          "previewURL": "wallpapers/vol16_freycinet/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "22:30",
+          "hour": 22.5,
+          "label": "写实暗夜",
+          "desc": "静谧夜色与柔和星光 · 护眼深色",
+          "previewURL": "wallpapers/vol16_freycinet/preview_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vol17_bromo",
+      "vol": "Vol.17",
+      "title": "布罗莫火山",
+      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "location": "印度尼西亚 · 东爪哇",
+      "heroIndex": 1,
+      "stageCount": 3,
+      "fileSizeBytes": 8528875,
+      "heicFileName": "MountBromo_3Stage_4K.heic",
+      "thumbURL": "wallpapers/vol17_bromo/thumb.jpg",
+      "heicURL": "wallpapers/vol17_bromo/MountBromo_3Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "09:00",
+          "hour": 9.0,
+          "label": "柔光白天",
+          "desc": "低饱和通透日景 · 久看不累",
+          "previewURL": "wallpapers/vol17_bromo/preview_1.jpg"
+        },
+        {
+          "index": 1,
+          "time": "18:00",
+          "hour": 18.0,
+          "label": "傍晚晚霞",
+          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
+          "previewURL": "wallpapers/vol17_bromo/preview_2.jpg"
+        },
+        {
+          "index": 2,
+          "time": "22:30",
+          "hour": 22.5,
+          "label": "写实暗夜",
+          "desc": "静谧夜色与柔和星光 · 护眼深色",
+          "previewURL": "wallpapers/vol17_bromo/preview_3.jpg"
+        }
+      ]
+    }
+  ]
+}

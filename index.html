@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>4KBZ 壁纸研究所 · Mac 4K 随时间变幻原生动态壁纸</title>
+<meta name="description" content="轻至 3MB 的原生 macOS SwiftUI 动态壁纸客户端。17 套原创 4K 昼夜光影壁纸，一键桌面预览无损还原，退出 App 也随日升月落自动切换。" />
+<style>
+  :root {
+    --bg: #06080d;
+    --bg-elev: rgba(255, 255, 255, 0.045);
+    --bg-elev-hover: rgba(255, 255, 255, 0.075);
+    --border: rgba(255, 255, 255, 0.10);
+    --border-hi: rgba(94, 242, 198, 0.45);
+    --text: #f8fafc;
+    --muted: rgba(226, 232, 240, 0.64);
+    --muted-2: rgba(226, 232, 240, 0.42);
+    --accent: #5ef2c6;
+    --accent2: #38bdf8;
+    --radius-lg: 22px;
+    --radius-md: 15px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Display", "Helvetica Neue", sans-serif;
+    background:
+      radial-gradient(900px 540px at 50% -8%, rgba(56, 189, 248, 0.16), transparent 65%),
+      radial-gradient(700px 420px at 15% 18%, rgba(94, 242, 198, 0.09), transparent 60%),
+      var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 20px 88px; }
+
+  /* Navbar */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 42px;
+    gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+  .logo-ring {
+    width: 30px; height: 30px; border-radius: 50%;
+    background: conic-gradient(from 140deg, #38bdf8, #5ef2c6, #f59e0b, #ec4899, #8b5cf6, #38bdf8);
+    padding: 2.2px;
+    display: grid; place-items: center;
+    box-shadow: 0 0 18px rgba(94, 242, 198, 0.28);
+  }
+  .logo-inner {
+    width: 100%; height: 100%; border-radius: 50%; background: #070a10;
+    display: grid; place-items: center; font-size: 9.5px; font-weight: 800; color: #fff;
+  }
+  .nav-links { display: flex; align-items: center; gap: 22px; font-size: 13.5px; color: var(--muted); }
+  .nav-links a { color: inherit; text-decoration: none; transition: color .15s; }
+  .nav-links a:hover { color: #fff; }
+  .nav-pill {
+    padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+    background: rgba(255,255,255,0.08); border: 1px solid var(--border); color: #fff !important;
+  }
+
+  /* Hero */
+  .hero { text-align: center; max-width: 760px; margin: 0 auto 38px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 5px 14px; border-radius: 999px;
+    font-size: 12px; font-weight: 500; color: var(--accent);
+    background: rgba(94, 242, 198, 0.10);
+    border: 1px solid rgba(94, 242, 198, 0.28);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: clamp(32px, 5.4vw, 56px);
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  .grad-text {
+    background: linear-gradient(95deg, #ffffff 10%, #a7f3d0 55%, #7dd3fc 95%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-size: clamp(15px, 2vw, 17.5px);
+    max-width: 600px;
+    margin: 0 auto 28px;
+  }
+
+  .cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; align-items: center; }
+  .btn-primary {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 26px; border-radius: 13px; border: none; cursor: pointer;
+    font-weight: 650; font-size: 15px; color: #05080d; text-decoration: none;
+    background: linear-gradient(95deg, var(--accent), var(--accent2));
+    box-shadow: 0 12px 32px rgba(56, 189, 248, 0.26);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-primary:hover { transform: translateY(-1.5px); box-shadow: 0 16px 38px rgba(56, 189, 248, 0.34); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    padding: 13px 20px; border-radius: 13px; cursor: pointer;
+    font-weight: 500; font-size: 14px; color: var(--text); text-decoration: none;
+    background: var(--bg-elev); border: 1px solid var(--border);
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .btn-secondary:hover { background: var(--bg-elev-hover); border-color: rgba(255,255,255,0.22); }
+
+  .mobile-tip {
+    display: none;
+    margin: 14px auto 0;
+    max-width: 440px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: rgba(56, 189, 248, 0.10);
+    border: 1px solid rgba(56, 189, 248, 0.26);
+    font-size: 12.5px;
+    color: rgba(224, 242, 254, 0.9);
+    line-height: 1.5;
+  }
+  .trust-row {
+    margin-top: 16px;
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 18px;
+    font-size: 12px; color: var(--muted-2);
+  }
+  .trust-row span { display: inline-flex; align-items: center; gap: 5px; }
+
+  /* Interactive MacBook Stage Showcase */
+  .showcase-shell {
+    position: relative;
+    background: linear-gradient(180deg, rgba(255,255,255,0.065), rgba(255,255,255,0.025));
+    border: 1px solid var(--border);
+    border-radius: 26px;
+    padding: 16px;
+    margin-bottom: 64px;
+    box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55);
+  }
+  .screen-frame {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    background: #0b1019;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .screen-img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; display: block;
+    transition: opacity 0.72s ease-in-out;
+  }
+  .mac-menubar {
+    position: absolute; top: 0; left: 0; right: 0; height: 28px;
+    padding: 0 14px;
+    background: rgba(10, 12, 18, 0.34);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 11px; font-weight: 500; color: rgba(255, 255, 255, 0.92);
+    z-index: 4;
+  }
+  .mac-menubar-left { display: flex; align-items: center; gap: 14px; }
+  .mac-menubar-right { display: flex; align-items: center; gap: 10px; font-variant-numeric: tabular-nums; }
+  .screen-scrim {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 42%;
+    background: linear-gradient(180deg, transparent, rgba(5, 8, 14, 0.82));
+    z-index: 3; pointer-events: none;
+  }
+  .screen-meta {
+    position: absolute; left: 20px; right: 20px; bottom: 18px;
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 16px;
+    z-index: 4;
+  }
+  .screen-title { font-size: clamp(18px, 2.6vw, 26px); font-weight: 700; line-height: 1.2; }
+  .screen-desc { font-size: 13px; color: rgba(226, 232, 240, 0.85); margin-top: 4px; }
+  .screen-desc b { color: var(--accent); font-weight: 600; margin-right: 6px; }
+  .ai-badge-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 5px 11px; border-radius: 999px;
+    background: rgba(8, 10, 16, 0.56); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    font-size: 11.5px; color: rgba(255,255,255,0.9);
+    white-space: nowrap;
+  }
+
+  .stages-bar {
+    display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; justify-content: center;
+  }
+  .stage-btn {
+    padding: 8px 14px; border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--muted);
+    cursor: pointer; font-size: 12.5px;
+    transition: all .16s ease;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .stage-btn:hover { color: #fff; border-color: rgba(255,255,255,0.22); }
+  .stage-btn.active {
+    background: rgba(94, 242, 198, 0.16);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .stage-time { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; opacity: 0.8; }
+
+  /* Features Grid */
+  .section { margin-bottom: 68px; }
+  .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; }
+  .sec-title { font-size: clamp(22px, 3vw, 28px); font-weight: 700; letter-spacing: -0.02em; }
+  .sec-sub { font-size: 14px; color: var(--muted); margin-top: 4px; }
+
+  .feat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .feat-card {
+    background: var(--bg-elev); border: 1px solid var(--border);
+    border-radius: 18px; padding: 20px 18px;
+  }
+  .feat-icon {
+    width: 38px; height: 38px; border-radius: 11px;
+    background: rgba(94, 242, 198, 0.12);
+    border: 1px solid rgba(94, 242, 198, 0.25);
+    display: grid; place-items: center;
+    font-size: 18px; margin-bottom: 14px;
+  }
+  .feat-card h3 { font-size: 15px; font-weight: 650; margin-bottom: 6px; }
+  .feat-card p { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+  /* Gallery Grid */
+  .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+  .filter-pill {
+    padding: 6px 13px; border-radius: 999px; font-size: 12.5px; cursor: pointer;
+    background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: var(--muted);
+    transition: all .15s;
+  }
+  .filter-pill.active { background: rgba(255,255,255,0.16); color: #fff; border-color: rgba(255,255,255,0.28); }
+
+  .wp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 16px; }
+  .wp-card {
+    background: var(--bg-elev); border: 1px solid var(--border);
+    border-radius: 16px; overflow: hidden; cursor: pointer;
+    transition: transform .16s ease, border-color .16s ease, background .16s ease;
+  }
+  .wp-card:hover { transform: translateY(-2px); border-color: var(--border-hi); background: var(--bg-elev-hover); }
+  .wp-card.active { border-color: var(--accent); box-shadow: 0 0 0 1px rgba(94,242,198,0.35); }
+  .wp-thumb-wrap { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0e131e; }
+  .wp-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+  .wp-card:hover .wp-thumb-wrap img { transform: scale(1.03); }
+  .wp-star {
+    position: absolute; top: 9px; left: 9px; width: 15px; height: 15px;
+    filter: drop-shadow(0 1px 2.5px rgba(0,0,0,0.65));
+  }
+  .wp-stage-tag {
+    position: absolute; top: 8px; right: 8px;
+    padding: 3px 8px; border-radius: 999px;
+    background: rgba(6, 8, 13, 0.58); backdrop-filter: blur(8px);
+    font-size: 10.5px; color: rgba(255,255,255,0.88);
+    border: 1px solid rgba(255,255,255,0.14);
+  }
+  .wp-body { padding: 11px 13px 13px; }
+  .wp-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .wp-title { font-size: 14.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .wp-vol { font-size: 11px; color: var(--accent); font-family: ui-monospace, monospace; flex-shrink: 0; }
+  .wp-loc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  /* Steps + FAQ */
+  .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .step-card {
+    background: var(--bg-elev); border: 1px solid var(--border);
+    border-radius: 18px; padding: 20px;
+  }
+  .step-num {
+    display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
+    background: rgba(94,242,198,0.16); color: var(--accent);
+    font-size: 12.5px; font-weight: 700; margin-bottom: 10px;
+  }
+  .step-card h3 { font-size: 15px; margin-bottom: 6px; }
+  .step-card p { font-size: 13px; color: var(--muted); }
+
+  .faq-list { display: grid; gap: 10px; }
+  details.faq {
+    background: var(--bg-elev); border: 1px solid var(--border);
+    border-radius: 14px; padding: 15px 18px;
+  }
+  details.faq summary {
+    cursor: pointer; font-weight: 600; font-size: 14.5px; list-style: none;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after { content: "+"; font-size: 18px; color: var(--muted); transition: transform .15s; }
+  details.faq[open] summary::after { content: "−"; color: var(--accent); }
+  details.faq p { margin-top: 10px; font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding-top: 28px;
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    font-size: 12.5px; color: var(--muted-2);
+  }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(20px);
+    background: rgba(15, 23, 42, 0.92); backdrop-filter: blur(14px);
+    border: 1px solid rgba(94, 242, 198, 0.45);
+    color: #fff; padding: 11px 18px; border-radius: 999px;
+    font-size: 13px; font-weight: 500; box-shadow: 0 16px 40px rgba(0,0,0,0.5);
+    opacity: 0; pointer-events: none; transition: opacity .22s, transform .22s;
+    z-index: 100; max-width: calc(100vw - 32px); text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  @media (max-width: 900px) {
+    .feat-grid { grid-template-columns: repeat(2, 1fr); }
+    .steps-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .wrap { padding: 16px 16px 72px; }
+    header { padding: 4px 0 28px; }
+    .nav-links a:not(.nav-pill) { display: none; }
+    .feat-grid { grid-template-columns: 1fr; }
+    .showcase-shell { padding: 10px; border-radius: 18px; margin-bottom: 46px; }
+    .mac-menubar { height: 22px; font-size: 9.5px; padding: 0 10px; }
+    .mac-menubar-left span:nth-child(n+3) { display: none; }
+    .screen-meta { left: 12px; right: 12px; bottom: 10px; }
+    .ai-badge-pill { display: none; }
+    .btn-primary, .btn-secondary { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo-ring"><div class="logo-inner">4K</div></div>
+      <span>4KBZ 壁纸研究所</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#features">特性</a>
+      <a href="#gallery">壁纸库</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-pill" href="https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/releases/4KBZ-v1.0.0.dmg" id="navDownload">下载客户端</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0 Q12 12 24 12 Q12 12 12 24 Q12 12 0 12 Q12 12 12 0Z"/></svg>
+      <span>macOS 原生 SwiftUI 客户端 · v1.0.0 免费直装</span>
+    </div>
+    <h1>让 Mac 桌面随日升月落<br/><span class="grad-text">自然流转 4K 光影</span></h1>
+    <p class="hero-sub">轻至 3MB 的极简菜单栏客户端。收录全系列原创 4K 动态壁纸，支持一键满血原画桌面预览、无损恢复原壁纸，退出 App 依然自动切换。</p>
+
+    <div class="cta-group" id="ctaDesktop">
+      <a class="btn-primary" href="https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/releases/4KBZ-v1.0.0.dmg" id="primaryDownloadBtn">
+        <span>下载 macOS 客户端 (.dmg)</span>
+      </a>
+      <button class="btn-secondary" type="button" onclick="copyPageLink()">复制网址到 Mac 打开</button>
+    </div>
+
+    <div class="cta-group" id="ctaMobile" style="display:none">
+      <button class="btn-primary" type="button" onclick="copyPageLink()">
+        <span>一键复制链接（去 Mac 下载）</span>
+      </button>
+      <a class="btn-secondary" href="#gallery">先在手机预览全部壁纸 ↓</a>
+    </div>
+
+    <div class="mobile-tip" id="mobileTip">
+      检测到你正在使用手机浏览：点击上方按钮复制网址，发到 <b>微信文件传输助手</b> 或 <b>隔空投送</b> 到 Mac 浏览器打开即可一键安装。
+    </div>
+
+    <div class="trust-row">
+      <span>● 仅 3.1 MB 原生应用</span>
+      <span>● 支持 macOS 14 及以上</span>
+      <span>● 退出 App 零后台耗电</span>
+      <span>● 云端免费持续上新</span>
+    </div>
+  </section>
+
+  <!-- Interactive MacBook Daylight Showcase -->
+  <section class="showcase-shell" id="demo">
+    <div class="screen-frame" id="screenFrame">
+      <img class="screen-img" id="heroImgA" alt="4KBZ 动态壁纸预览" style="opacity:1" />
+      <img class="screen-img" id="heroImgB" alt="" style="opacity:0" />
+
+      <div class="mac-menubar">
+        <div class="mac-menubar-left">
+          <span></span>
+          <span style="font-weight:700">访达</span>
+          <span>文件</span>
+          <span>编辑</span>
+          <span>显示</span>
+          <span>前往</span>
+        </div>
+        <div class="mac-menubar-right">
+          <span>4KBZ</span>
+          <span id="macClock">00:00</span>
+        </div>
+      </div>
+
+      <div class="screen-scrim"></div>
+      <div class="screen-meta">
+        <div>
+          <div class="screen-title" id="heroTitle">挪威罗弗敦峡湾</div>
+          <div class="screen-desc" id="heroDesc"><b>00:00 午夜极光</b>加载中...</div>
+        </div>
+        <div class="ai-badge-pill">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M12 0 Q12 12 24 12 Q12 12 12 24 Q12 12 0 12 Q12 12 12 0Z"/></svg>
+          <span id="heroVolBadge">Vol.01 · 5 时段动态</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stages-bar" id="stagesBar"></div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">为什么值得装在你的 Mac 上？</div>
+        <div class="sec-sub">克制、原生、不打扰，把每一张 4K 风景原原本本交给你的 Retina 屏幕。</div>
+      </div>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card">
+        <div class="feat-icon">⚡️</div>
+        <h3>3MB 原生 SwiftUI</h3>
+        <p>纯原生 macOS 编写，无 Electron 臃肿外壳。内置轻量缩略图，打开即刻秒出图。</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">🌅</div>
+        <h3>退出也随时间切换</h3>
+        <p>直接写入 macOS 原生 .heic 太阳轨迹动态壁纸，设完按 ⌘Q 退出也能全天自动流转光影。</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">👁️</div>
+        <h3>桌面预览 · 无损还原</h3>
+        <p>一键把满血 4K 原画铺上真桌面试看，不满意点「结束预览」瞬间恢复你原来的壁纸。</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">☁️</div>
+        <h3>云端免费持续上新</h3>
+        <p>告别网盘限速与繁琐配置。后续新期壁纸上线后，客户端内自动刷新同步，无需重装。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">已收录动态壁纸库（<span id="wpCount">17</span> 套）</div>
+        <div class="sec-sub">点击任意一套即可在上方 Mac 屏幕里实时切换预览全天光影。</div>
+      </div>
+      <div class="filter-pills">
+        <button class="filter-pill active" data-filter="all">全部</button>
+        <button class="filter-pill" data-filter="5">5 时段昼夜</button>
+        <button class="filter-pill" data-filter="3">3 时段精选</button>
+      </div>
+    </div>
+    <div class="wp-grid" id="wpGrid"></div>
+  </section>
+
+  <!-- 3-Step Install -->
+  <section class="section">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">3 步开启随时间变幻的桌面</div>
+        <div class="sec-sub">无需任何系统设置折腾，30 秒搞定。</div>
+      </div>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>下载并拖入应用程序</h3>
+        <p>在 Mac 上下载 4KBZ-v1.0.0.dmg，双击打开并将 4KBZ 图标拖进 Applications 文件夹。</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>悬停看动效 · 桌面实时预览</h3>
+        <p>打开 4KBZ，鼠标移到卡片即可自动查看昼夜流转，点「桌面预览」直接上屏试看 4K 原画。</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>一键设为原生动态壁纸</h3>
+        <p>满意后点击「设置为壁纸」，自动适配外接屏与桌面空间；之后关掉 App 也会随日升月落自动切换。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">常见问题</div>
+      </div>
+    </div>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>设好壁纸后，需要一直开着 4KBZ 才能随时间变化吗？</summary>
+        <p>不需要！4KBZ 默认直接调用 macOS 原生 .heic 动态壁纸引擎，设置完成后按 ⌘Q 彻底退出 App，系统也会照常随当地日出日落自动切换，零后台内存占用、不耗电。</p>
+      </details>
+      <details class="faq">
+        <summary>如果发现壁纸没有按时间自动切换怎么办？</summary>
+        <p>macOS 原生动态壁纸需要通过定位判断当地日出日落时间，请确认「系统设置 → 隐私与安全性 → 定位服务」已开启；如果不想开启定位，也可以在 4KBZ 偏好设置里切换为「App 时钟切换」模式，按本地时钟准点自动切换。</p>
+      </details>
+      <details class="faq">
+        <summary>支持哪些 Mac 机型、系统与多显示器？</summary>
+        <p>支持 macOS 14 Sonoma 及以上系统，完美适配 MacBook Air / Pro、iMac、Mac Studio 及 4K / 5K 外接显示器。每一张壁纸均提供 5.5K 超清无压缩母片，并支持多屏与多桌面空间同步。</p>
+      </details>
+      <details class="faq">
+        <summary>壁纸卡片左上角的白色四角星标是什么意思？</summary>
+        <p>代表该套壁纸为 AI 原创渲染创作，并经过手工多时段光影一致性重绘与护眼低饱和柔光调校。</p>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <div>© 4KBZ 壁纸研究所 · 原创 4K Mac 动态壁纸</div>
+    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+      <a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener" style="color:#ff4d63;text-decoration:none;font-weight:600">小红书 @4KBZ壁纸研究所 →</a>
+      <button type="button" onclick="copyXhsId()" style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);color:rgba(226,232,240,0.85);padding:4px 10px;border-radius:999px;font-size:12px;cursor:pointer">复制小红书号 6472745886</button>
+    </div>
+  </footer>
+</div>
+
+<div class="toast" id="toast">已复制网址</div>
+
+<script>
+const isMobile = /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent);
+if (isMobile) {
+  document.getElementById('ctaDesktop').style.display = 'none';
+  document.getElementById('ctaMobile').style.display = 'flex';
+  document.getElementById('mobileTip').style.display = 'block';
+  const navBtn = document.getElementById('navDownload');
+  navBtn.textContent = '复制网址';
+  navBtn.removeAttribute('href');
+  navBtn.onclick = (e) => { e.preventDefault(); copyPageLink(); };
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+function copyPageLink() {
+  const url = window.location.href.split('#')[0];
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(() => {
+      showToast('已复制网址！发到微信文件传输助手或隔空投送至 Mac 打开即可下载');
+    }).catch(() => fallbackCopy(url));
+  } else {
+    fallbackCopy(url);
+  }
+}
+
+function copyXhsId() {
+  const id = '6472745886';
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(id).then(() => showToast('已复制小红书号 6472745886，去小红书搜索即可关注'));
+  } else {
+    fallbackCopy(id);
+  }
+}
+
+function fallbackCopy(text) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  document.execCommand('copy');
+  document.body.removeChild(ta);
+  showToast('已复制网址！去 Mac 浏览器粘贴打开即可下载');
+}
+
+// Double-buffered optical crossfade for hero showcase
+let catalog = null;
+let currentWp = null;
+let currentStageIdx = 0;
+let autoTimer = null;
+let frontIsA = true;
+let isHoverDemo = false;
+
+const imgA = document.getElementById('heroImgA');
+const imgB = document.getElementById('heroImgB');
+const frameEl = document.getElementById('screenFrame');
+frameEl.addEventListener('mouseenter', () => { isHoverDemo = true; });
+frameEl.addEventListener('mouseleave', () => { isHoverDemo = false; });
+
+function crossfadeHero(url) {
+  const loader = new Image();
+  loader.onload = () => {
+    if (frontIsA) {
+      imgB.src = url;
+      imgB.style.opacity = '1';
+      imgA.style.opacity = '0';
+    } else {
+      imgA.src = url;
+      imgA.style.opacity = '1';
+      imgB.style.opacity = '0';
+    }
+    frontIsA = !frontIsA;
+  };
+  loader.src = url;
+}
+
+function selectStage(idx, resetTimer = false) {
+  if (!currentWp) return;
+  currentStageIdx = idx % currentWp.stages.length;
+  const st = currentWp.stages[currentStageIdx];
+  crossfadeHero(st.previewURL);
+  document.getElementById('heroTitle').textContent = currentWp.title;
+  document.getElementById('heroDesc').innerHTML = `<b>${st.time} ${st.label}</b>${st.desc}`;
+  document.getElementById('macClock').textContent = st.time;
+  document.getElementById('heroVolBadge').textContent = `${currentWp.vol} · ${currentWp.stageCount} 时段动态`;
+
+  const btns = document.querySelectorAll('#stagesBar .stage-btn');
+  btns.forEach((b, i) => b.classList.toggle('active', i === currentStageIdx));
+  if (resetTimer) startAutoCycle();
+}
+
+function startAutoCycle() {
+  clearInterval(autoTimer);
+  autoTimer = setInterval(() => {
+    if (!isHoverDemo && currentWp && currentWp.stages.length > 1) {
+      selectStage((currentStageIdx + 1) % currentWp.stages.length, false);
+    }
+  }, 3200);
+}
+
+function showWallpaper(wp, scroll = false) {
+  currentWp = wp;
+  // Prefetch all stage previews for silky transitions
+  wp.stages.forEach(s => { const im = new Image(); im.src = s.previewURL; });
+
+  const bar = document.getElementById('stagesBar');
+  bar.innerHTML = '';
+  wp.stages.forEach((st, idx) => {
+    const btn = document.createElement('button');
+    btn.className = 'stage-btn';
+    btn.innerHTML = `<span class="stage-time">${st.time}</span><span>${st.label}</span>`;
+    btn.onclick = () => selectStage(idx, true);
+    bar.appendChild(btn);
+  });
+
+  document.querySelectorAll('.wp-card').forEach(c => {
+    c.classList.toggle('active', c.dataset.id === wp.id);
+  });
+
+  selectStage(Math.min(wp.heroIndex || 0, wp.stages.length - 1), true);
+  if (scroll) {
+    document.getElementById('demo').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+
+let activeFilter = 'all';
+function renderGrid() {
+  if (!catalog) return;
+  const grid = document.getElementById('wpGrid');
+  grid.innerHTML = '';
+  const list = catalog.wallpapers.filter(wp => {
+    if (activeFilter === '5') return wp.stageCount >= 5;
+    if (activeFilter === '3') return wp.stageCount <= 4;
+    return true;
+  });
+  list.forEach(wp => {
+    const card = document.createElement('div');
+    card.className = 'wp-card' + (currentWp && currentWp.id === wp.id ? ' active' : '');
+    card.dataset.id = wp.id;
+    card.innerHTML = `
+      <div class="wp-thumb-wrap">
+        <img src="${wp.thumbURL}" alt="${wp.title}" loading="lazy" />
+        <svg class="wp-star" viewBox="0 0 24 24" fill="rgba(255,255,255,0.92)" aria-label="AI 原创"><path d="M12 0 Q12 12 24 12 Q12 12 12 24 Q12 12 0 12 Q12 12 12 0Z"/></svg>
+        <div class="wp-stage-tag">${wp.stageCount} 时段动态</div>
+      </div>
+      <div class="wp-body">
+        <div class="wp-row">
+          <div class="wp-title">${wp.title}</div>
+          <div class="wp-vol">${wp.vol}</div>
+        </div>
+        <div class="wp-loc">${wp.location}</div>
+      </div>`;
+    card.onclick = () => showWallpaper(wp, true);
+    grid.appendChild(card);
+  });
+}
+
+document.querySelectorAll('.filter-pill').forEach(pill => {
+  pill.onclick = () => {
+    activeFilter = pill.dataset.filter;
+    document.querySelectorAll('.filter-pill').forEach(p => p.classList.toggle('active', p === pill));
+    renderGrid();
+  };
+});
+
+fetch('./catalog.json').then(r => r.json()).then(data => {
+  const base = data.baseURL ? (data.baseURL.endsWith('/') ? data.baseURL : data.baseURL + '/') : './';
+  const resolveUrl = (u) => /^https?:\/\//i.test(u) ? u : base + u.replace(/^\.?\//, '');
+  data.wallpapers = data.wallpapers.map(wp => ({
+    ...wp,
+    thumbURL: resolveUrl(wp.thumbURL),
+    heicURL: resolveUrl(wp.heicURL),
+    stages: wp.stages.map(s => ({ ...s, previewURL: resolveUrl(s.previewURL) }))
+  }));
+  catalog = data;
+  document.getElementById('wpCount').textContent = data.wallpapers.length;
+  renderGrid();
+  if (data.wallpapers.length > 0) {
+    showWallpaper(data.wallpapers[0], false);
+  }
+});
+</script>
+</body>
+</html>
