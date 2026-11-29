@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:53:21+08:00",
-  "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
+  "updatedAt": "2026-11-29T14:26:27+08:00",
+  "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz",
   "latestAppVersion": "1.0.0",
   "downloadPageURL": "https://4kbz.github.io",
   "wallpapers": [
@@ -15,7 +15,7 @@
       "stageCount": 5,
       "fileSizeBytes": 18170092,
       "heicFileName": "Lofoten_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol01_lofoten/thumb.jpg",
+      "thumbURL": "wallpapers/vol01_lofoten/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol01_lofoten/Lofoten_5Stage_4K.heic",
       "stages": [
         {
@@ -24,7 +24,7 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "粉蓝朝霞映雪峰 · 低饱和护眼",
-          "previewURL": "wallpapers/vol01_lofoten/preview_1.jpg"
+          "previewURL": "wallpapers/vol01_lofoten/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -32,7 +32,7 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "冰蓝海面镜面雪山 · 通透清爽",
-          "previewURL": "wallpapers/vol01_lofoten/preview_2.jpg"
+          "previewURL": "wallpapers/vol01_lofoten/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -40,7 +40,7 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "粉橙火烧云倒映峡湾 · 温柔治愈",
-          "previewURL": "wallpapers/vol01_lofoten/preview_3.jpg"
+          "previewURL": "wallpapers/vol01_lofoten/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -48,7 +48,7 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "深蓝暮色 · 渔村木屋暖灯点亮",
-          "previewURL": "wallpapers/vol01_lofoten/preview_4.jpg"
+          "previewURL": "wallpapers/vol01_lofoten/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -56,7 +56,7 @@
           "hour": 0.0,
           "label": "午夜极光",
           "desc": "漫天绿极光与峡湾星辉倒影",
-          "previewURL": "wallpapers/vol01_lofoten/preview_5.jpg"
+          "previewURL": "wallpapers/vol01_lofoten/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -70,7 +70,7 @@
       "stageCount": 5,
       "fileSizeBytes": 18464759,
       "heicFileName": "Tekapo_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol02_tekapo/thumb.jpg",
+      "thumbURL": "wallpapers/vol02_tekapo/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol02_tekapo/Tekapo_5Stage_4K.heic",
       "stages": [
         {
@@ -79,7 +79,7 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "粉紫朝霞映雪峰 · 石墙教堂沐浴晨曦",
-          "previewURL": "wallpapers/vol02_tekapo/preview_1.jpg"
+          "previewURL": "wallpapers/vol02_tekapo/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -87,7 +87,7 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "冰蓝湖水配洁白雪山 · 通透清爽护眼",
-          "previewURL": "wallpapers/vol02_tekapo/preview_2.jpg"
+          "previewURL": "wallpapers/vol02_tekapo/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -95,7 +95,7 @@
           "hour": 18.5,
           "label": "玫瑰晚霞",
           "desc": "粉橙霞光晕染湖面 · 温柔治愈暮色",
-          "previewURL": "wallpapers/vol02_tekapo/preview_3.jpg"
+          "previewURL": "wallpapers/vol02_tekapo/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -103,7 +103,7 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧宝蓝夜色 · 教堂窗棂点亮暖光",
-          "previewURL": "wallpapers/vol02_tekapo/preview_4.jpg"
+          "previewURL": "wallpapers/vol02_tekapo/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -111,7 +111,7 @@
           "hour": 0.0,
           "label": "银河星空",
           "desc": "璀璨南半球银河横跨教堂 · 星辉落湖",
-          "previewURL": "wallpapers/vol02_tekapo/preview_5.jpg"
+          "previewURL": "wallpapers/vol02_tekapo/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -125,7 +125,7 @@
       "stageCount": 5,
       "fileSizeBytes": 13100238,
       "heicFileName": "Uyuni_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol03_uyuni/thumb.jpg",
+      "thumbURL": "wallpapers/vol03_uyuni/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol03_uyuni/Uyuni_5Stage_4K.heic",
       "stages": [
         {
@@ -134,7 +134,7 @@
           "hour": 6.5,
           "label": "粉雾清晨",
           "desc": "低饱和粉蓝朝霞 · 盐沼六边形肌理柔光",
-          "previewURL": "wallpapers/vol03_uyuni/preview_1.jpg"
+          "previewURL": "wallpapers/vol03_uyuni/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -142,7 +142,7 @@
           "hour": 12.0,
           "label": "镜面正午",
           "desc": "湛蓝晴空与云海倒映 · 通透治愈无压迫",
-          "previewURL": "wallpapers/vol03_uyuni/preview_2.jpg"
+          "previewURL": "wallpapers/vol03_uyuni/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -150,7 +150,7 @@
           "hour": 18.5,
           "label": "熔金晚霞",
           "desc": "炽热火烧云上下对称 · 天地如镜面画卷",
-          "previewURL": "wallpapers/vol03_uyuni/preview_3.jpg"
+          "previewURL": "wallpapers/vol03_uyuni/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -158,7 +158,7 @@
           "hour": 20.5,
           "label": "静谧蓝调",
           "desc": "深蓝渐层水天一线 · 极简克制护眼",
-          "previewURL": "wallpapers/vol03_uyuni/preview_4.jpg"
+          "previewURL": "wallpapers/vol03_uyuni/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -166,7 +166,7 @@
           "hour": 0.0,
           "label": "镜像银河",
           "desc": "漫天银河倒映盐湖 · 宛如置身星海中心",
-          "previewURL": "wallpapers/vol03_uyuni/preview_5.jpg"
+          "previewURL": "wallpapers/vol03_uyuni/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -180,7 +180,7 @@
       "stageCount": 5,
       "fileSizeBytes": 17848610,
       "heicFileName": "Iceland_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol04_iceland/thumb.jpg",
+      "thumbURL": "wallpapers/vol04_iceland/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol04_iceland/Iceland_5Stage_4K.heic",
       "stages": [
         {
@@ -189,7 +189,7 @@
           "hour": 6.5,
           "label": "晨曦微光",
           "desc": "柔粉朝霞洒向绿草孤岛 · 白屋静静苏醒",
-          "previewURL": "wallpapers/vol04_iceland/preview_1.jpg"
+          "previewURL": "wallpapers/vol04_iceland/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -197,7 +197,7 @@
           "hour": 12.0,
           "label": "碧海正午",
           "desc": "深蓝北大西洋托起翡翠孤岛 · 清新耐看",
-          "previewURL": "wallpapers/vol04_iceland/preview_2.jpg"
+          "previewURL": "wallpapers/vol04_iceland/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -205,7 +205,7 @@
           "hour": 18.5,
           "label": "落日熔金",
           "desc": "粉橙余晖染红海面 · 暖光勾勒悬崖草坡",
-          "previewURL": "wallpapers/vol04_iceland/preview_3.jpg"
+          "previewURL": "wallpapers/vol04_iceland/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -213,7 +213,7 @@
           "hour": 20.5,
           "label": "冰蓝暮色",
           "desc": "海雾与暮色交融 · 远离喧嚣的孤独美学",
-          "previewURL": "wallpapers/vol04_iceland/preview_4.jpg"
+          "previewURL": "wallpapers/vol04_iceland/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -221,7 +221,7 @@
           "hour": 0.0,
           "label": "极光孤岛",
           "desc": "翡翠绿极光划破孤岛夜空 · 氛围感拉满",
-          "previewURL": "wallpapers/vol04_iceland/preview_5.jpg"
+          "previewURL": "wallpapers/vol04_iceland/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -235,7 +235,7 @@
       "stageCount": 5,
       "fileSizeBytes": 12168332,
       "heicFileName": "Fuji_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol05_fuji/thumb.jpg",
+      "thumbURL": "wallpapers/vol05_fuji/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol05_fuji/Fuji_5Stage_4K.heic",
       "stages": [
         {
@@ -244,7 +244,7 @@
           "hour": 6.5,
           "label": "赤富士晨曦",
           "desc": "第一缕粉金朝霞轻吻雪顶 · 晨雾氤氲湖面",
-          "previewURL": "wallpapers/vol05_fuji/preview_1.jpg"
+          "previewURL": "wallpapers/vol05_fuji/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -252,7 +252,7 @@
           "hour": 12.0,
           "label": "晴空正午",
           "desc": "湛蓝天空与对称雪峰倒影 · 清爽通透",
-          "previewURL": "wallpapers/vol05_fuji/preview_2.jpg"
+          "previewURL": "wallpapers/vol05_fuji/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -260,7 +260,7 @@
           "hour": 18.5,
           "label": "晚霞逆富士",
           "desc": "绯红火烧云铺满云海 · 湖面完整复刻剪影",
-          "previewURL": "wallpapers/vol05_fuji/preview_3.jpg"
+          "previewURL": "wallpapers/vol05_fuji/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -268,7 +268,7 @@
           "hour": 20.5,
           "label": "静谧蓝调",
           "desc": "低饱和靛蓝暮色笼罩湖面 · 克制且护眼",
-          "previewURL": "wallpapers/vol05_fuji/preview_4.jpg"
+          "previewURL": "wallpapers/vol05_fuji/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -276,7 +276,7 @@
           "hour": 0.0,
           "label": "星夜雪峰",
           "desc": "微光星河与静谧暗夜倒影 · 深夜专注首选",
-          "previewURL": "wallpapers/vol05_fuji/preview_5.jpg"
+          "previewURL": "wallpapers/vol05_fuji/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -290,7 +290,7 @@
       "stageCount": 5,
       "fileSizeBytes": 14778198,
       "heicFileName": "Matterhorn_Dynamic_4K.heic",
-      "thumbURL": "wallpapers/vol06_matterhorn/thumb.jpg",
+      "thumbURL": "wallpapers/vol06_matterhorn/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol06_matterhorn/Matterhorn_Dynamic_4K.heic",
       "stages": [
         {
@@ -299,7 +299,7 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "低饱和晨曦微光 · 柔和护眼",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_1.jpg"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -307,7 +307,7 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "通透明亮光影 · 清爽耐看",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_2.jpg"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -315,7 +315,7 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "暖调火烧云余晖 · 温柔治愈",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_3.jpg"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -323,7 +323,7 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧深蓝暮色 · 克制高级",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_4.jpg"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -331,7 +331,7 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜微光氛围 · 深夜专注",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_5.jpg"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -345,7 +345,7 @@
       "stageCount": 5,
       "fileSizeBytes": 18467244,
       "heicFileName": "Monument_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol07_monument/thumb.jpg",
+      "thumbURL": "wallpapers/vol07_monument/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol07_monument/Monument_5Stage_4K.heic",
       "stages": [
         {
@@ -354,7 +354,7 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "低饱和晨曦微光 · 柔和护眼",
-          "previewURL": "wallpapers/vol07_monument/preview_1.jpg"
+          "previewURL": "wallpapers/vol07_monument/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -362,7 +362,7 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "通透明亮光影 · 清爽耐看",
-          "previewURL": "wallpapers/vol07_monument/preview_2.jpg"
+          "previewURL": "wallpapers/vol07_monument/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -370,7 +370,7 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "暖调火烧云余晖 · 温柔治愈",
-          "previewURL": "wallpapers/vol07_monument/preview_3.jpg"
+          "previewURL": "wallpapers/vol07_monument/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -378,7 +378,7 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧深蓝暮色 · 克制高级",
-          "previewURL": "wallpapers/vol07_monument/preview_4.jpg"
+          "previewURL": "wallpapers/vol07_monument/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -386,7 +386,7 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜微光氛围 · 深夜专注",
-          "previewURL": "wallpapers/vol07_monument/preview_5.jpg"
+          "previewURL": "wallpapers/vol07_monument/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -400,7 +400,7 @@
       "stageCount": 5,
       "fileSizeBytes": 18130929,
       "heicFileName": "Faroe_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol08_faroe/thumb.jpg",
+      "thumbURL": "wallpapers/vol08_faroe/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol08_faroe/Faroe_5Stage_4K.heic",
       "stages": [
         {
@@ -409,7 +409,7 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "低饱和晨曦微光 · 柔和护眼",
-          "previewURL": "wallpapers/vol08_faroe/preview_1.jpg"
+          "previewURL": "wallpapers/vol08_faroe/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -417,7 +417,7 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "通透明亮光影 · 清爽耐看",
-          "previewURL": "wallpapers/vol08_faroe/preview_2.jpg"
+          "previewURL": "wallpapers/vol08_faroe/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -425,7 +425,7 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "暖调火烧云余晖 · 温柔治愈",
-          "previewURL": "wallpapers/vol08_faroe/preview_3.jpg"
+          "previewURL": "wallpapers/vol08_faroe/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -433,7 +433,7 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧深蓝暮色 · 克制高级",
-          "previewURL": "wallpapers/vol08_faroe/preview_4.jpg"
+          "previewURL": "wallpapers/vol08_faroe/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -441,7 +441,7 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜微光氛围 · 深夜专注",
-          "previewURL": "wallpapers/vol08_faroe/preview_5.jpg"
+          "previewURL": "wallpapers/vol08_faroe/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -455,7 +455,7 @@
       "stageCount": 5,
       "fileSizeBytes": 17961297,
       "heicFileName": "SnowLake_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol09_snowlake/thumb.jpg",
+      "thumbURL": "wallpapers/vol09_snowlake/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol09_snowlake/SnowLake_5Stage_4K.heic",
       "stages": [
         {
@@ -464,7 +464,7 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "低饱和晨曦微光 · 柔和护眼",
-          "previewURL": "wallpapers/vol09_snowlake/preview_1.jpg"
+          "previewURL": "wallpapers/vol09_snowlake/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -472,7 +472,7 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "通透明亮光影 · 清爽耐看",
-          "previewURL": "wallpapers/vol09_snowlake/preview_2.jpg"
+          "previewURL": "wallpapers/vol09_snowlake/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -480,7 +480,7 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "暖调火烧云余晖 · 温柔治愈",
-          "previewURL": "wallpapers/vol09_snowlake/preview_3.jpg"
+          "previewURL": "wallpapers/vol09_snowlake/preview_3.jpg?v=2560"
         },
         {
           "index": 3,
@@ -488,7 +488,7 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧深蓝暮色 · 克制高级",
-          "previewURL": "wallpapers/vol09_snowlake/preview_4.jpg"
+          "previewURL": "wallpapers/vol09_snowlake/preview_4.jpg?v=2560"
         },
         {
           "index": 4,
@@ -496,7 +496,7 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜微光氛围 · 深夜专注",
-          "previewURL": "wallpapers/vol09_snowlake/preview_5.jpg"
+          "previewURL": "wallpapers/vol09_snowlake/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -510,7 +510,7 @@
       "stageCount": 3,
       "fileSizeBytes": 10549044,
       "heicFileName": "ChangbaiTianchi_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol10_changbai/thumb.jpg",
+      "thumbURL": "wallpapers/vol10_changbai/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol10_changbai/ChangbaiTianchi_3Stage_4K.heic",
       "stages": [
         {
@@ -519,7 +519,7 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol10_changbai/preview_1.jpg"
+          "previewURL": "wallpapers/vol10_changbai/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -527,7 +527,7 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol10_changbai/preview_2.jpg"
+          "previewURL": "wallpapers/vol10_changbai/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -535,7 +535,7 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol10_changbai/preview_3.jpg"
+          "previewURL": "wallpapers/vol10_changbai/preview_3.jpg?v=2560"
         }
       ]
     },
@@ -549,7 +549,7 @@
       "stageCount": 3,
       "fileSizeBytes": 11285198,
       "heicFileName": "GuilinLiRiver_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol11_guilin/thumb.jpg",
+      "thumbURL": "wallpapers/vol11_guilin/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol11_guilin/GuilinLiRiver_3Stage_4K.heic",
       "stages": [
         {
@@ -558,7 +558,7 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol11_guilin/preview_1.jpg"
+          "previewURL": "wallpapers/vol11_guilin/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -566,7 +566,7 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol11_guilin/preview_2.jpg"
+          "previewURL": "wallpapers/vol11_guilin/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -574,7 +574,7 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol11_guilin/preview_3.jpg"
+          "previewURL": "wallpapers/vol11_guilin/preview_3.jpg?v=2560"
         }
       ]
     },
@@ -588,7 +588,7 @@
       "stageCount": 3,
       "fileSizeBytes": 10424433,
       "heicFileName": "YosemiteValley_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol12_yosemite/thumb.jpg",
+      "thumbURL": "wallpapers/vol12_yosemite/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol12_yosemite/YosemiteValley_3Stage_4K.heic",
       "stages": [
         {
@@ -597,7 +597,7 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol12_yosemite/preview_1.jpg"
+          "previewURL": "wallpapers/vol12_yosemite/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -605,7 +605,7 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol12_yosemite/preview_2.jpg"
+          "previewURL": "wallpapers/vol12_yosemite/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -613,7 +613,7 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol12_yosemite/preview_3.jpg"
+          "previewURL": "wallpapers/vol12_yosemite/preview_3.jpg?v=2560"
         }
       ]
     },
@@ -627,7 +627,7 @@
       "stageCount": 3,
       "fileSizeBytes": 11649569,
       "heicFileName": "DolomitesFunes_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol13_funes/thumb.jpg",
+      "thumbURL": "wallpapers/vol13_funes/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol13_funes/DolomitesFunes_3Stage_4K.heic",
       "stages": [
         {
@@ -636,7 +636,7 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol13_funes/preview_1.jpg"
+          "previewURL": "wallpapers/vol13_funes/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -644,7 +644,7 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol13_funes/preview_2.jpg"
+          "previewURL": "wallpapers/vol13_funes/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -652,7 +652,7 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol13_funes/preview_3.jpg"
+          "previewURL": "wallpapers/vol13_funes/preview_3.jpg?v=2560"
         }
       ]
     },
@@ -666,7 +666,7 @@
       "stageCount": 3,
       "fileSizeBytes": 11762120,
       "heicFileName": "DolomitesSeceda_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol14_seceda/thumb.jpg",
+      "thumbURL": "wallpapers/vol14_seceda/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol14_seceda/DolomitesSeceda_3Stage_4K.heic",
       "stages": [
         {
@@ -675,7 +675,7 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol14_seceda/preview_1.jpg"
+          "previewURL": "wallpapers/vol14_seceda/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -683,7 +683,7 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol14_seceda/preview_2.jpg"
+          "previewURL": "wallpapers/vol14_seceda/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -691,7 +691,7 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol14_seceda/preview_3.jpg"
+          "previewURL": "wallpapers/vol14_seceda/preview_3.jpg?v=2560"
         }
       ]
     },
@@ -705,7 +705,7 @@
       "stageCount": 3,
       "fileSizeBytes": 8127103,
       "heicFileName": "BaikalBlueIce_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol15_baikal/thumb.jpg",
+      "thumbURL": "wallpapers/vol15_baikal/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol15_baikal/BaikalBlueIce_3Stage_4K.heic",
       "stages": [
         {
@@ -714,7 +714,7 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol15_baikal/preview_1.jpg"
+          "previewURL": "wallpapers/vol15_baikal/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -722,7 +722,7 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol15_baikal/preview_2.jpg"
+          "previewURL": "wallpapers/vol15_baikal/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -730,7 +730,7 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol15_baikal/preview_3.jpg"
+          "previewURL": "wallpapers/vol15_baikal/preview_3.jpg?v=2560"
         }
       ]
     },
@@ -744,7 +744,7 @@
       "stageCount": 3,
       "fileSizeBytes": 9199180,
       "heicFileName": "FreycinetCoast_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol16_freycinet/thumb.jpg",
+      "thumbURL": "wallpapers/vol16_freycinet/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol16_freycinet/FreycinetCoast_3Stage_4K.heic",
       "stages": [
         {
@@ -753,7 +753,7 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol16_freycinet/preview_1.jpg"
+          "previewURL": "wallpapers/vol16_freycinet/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -761,7 +761,7 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol16_freycinet/preview_2.jpg"
+          "previewURL": "wallpapers/vol16_freycinet/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -769,7 +769,7 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol16_freycinet/preview_3.jpg"
+          "previewURL": "wallpapers/vol16_freycinet/preview_3.jpg?v=2560"
         }
       ]
     },
@@ -783,7 +783,7 @@
       "stageCount": 3,
       "fileSizeBytes": 8528875,
       "heicFileName": "MountBromo_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol17_bromo/thumb.jpg",
+      "thumbURL": "wallpapers/vol17_bromo/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol17_bromo/MountBromo_3Stage_4K.heic",
       "stages": [
         {
@@ -792,7 +792,7 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol17_bromo/preview_1.jpg"
+          "previewURL": "wallpapers/vol17_bromo/preview_1.jpg?v=2560"
         },
         {
           "index": 1,
@@ -800,7 +800,7 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol17_bromo/preview_2.jpg"
+          "previewURL": "wallpapers/vol17_bromo/preview_2.jpg?v=2560"
         },
         {
           "index": 2,
@@ -808,7 +808,7 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol17_bromo/preview_3.jpg"
+          "previewURL": "wallpapers/vol17_bromo/preview_3.jpg?v=2560"
         }
       ]
     }
