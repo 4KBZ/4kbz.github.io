@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { ArrowDown, Copy, Download, Sparkles } from 'lucide-react'
-import { DMG_URL, type WallpaperItem } from '../types'
+import { APP_VERSION, DMG_FILENAME, DMG_URL, type WallpaperItem } from '../types'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -104,6 +104,8 @@ export function PinnedCinemaHero({
       })
 
       // Phase 1 (0 -> 0.26): Full-bleed 100vh wallpaper pulls back into Space Black MacBook Pro
+      // Note: Do NOT animate discrete `pointerEvents` in GSAP — GSAP applies non-numeric
+      // properties as inline styles immediately at progress 0, breaking initial hero CTA clicks.
       tl.to(
         heroOverlayRef.current,
         {
@@ -111,8 +113,7 @@ export function PinnedCinemaHero({
           y: -70,
           scale: 0.94,
           duration: 0.2,
-          ease: 'power2.inOut',
-          pointerEvents: 'none'
+          ease: 'power2.inOut'
         },
         0
       )
@@ -174,6 +175,8 @@ export function PinnedCinemaHero({
   const orbX = 160 + Math.cos(arcAngle) * 136
   const orbY = 58 - Math.sin(arcAngle) * 44
 
+  const isHeroInteractive = isCompactViewport || scrollProgress < 0.14
+
   return (
     <section
       ref={sectionRef}
@@ -185,10 +188,11 @@ export function PinnedCinemaHero({
       {/* Opening Full-Bleed Hero Overlay: on compact/mobile renders cleanly ABOVE hardware; on desktop floats over full-bleed 100vh canvas */}
       <div
         ref={heroOverlayRef}
+        aria-hidden={!isHeroInteractive}
         className={`${
           isCompactViewport
             ? 'relative z-20 mb-8 w-full max-w-[680px] px-5'
-            : 'pointer-events-auto absolute inset-0 z-30 flex flex-col items-center justify-center px-6'
+            : `${isHeroInteractive ? 'pointer-events-auto' : 'pointer-events-none'} absolute inset-0 z-30 flex flex-col items-center justify-center px-6`
         } text-center`}
       >
         <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3.5 py-1.5 text-[12px] font-medium text-white/90 backdrop-blur-xl sm:mb-5 sm:px-4 sm:text-[13px]">
@@ -221,6 +225,7 @@ export function PinnedCinemaHero({
           ) : (
             <a
               href={DMG_URL}
+              download={DMG_FILENAME}
               className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
             >
               <Download className="h-4 w-4 shrink-0" />
@@ -236,7 +241,7 @@ export function PinnedCinemaHero({
         </div>
 
         <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
-          v1.1.3 · 兼容 Apple Silicon 与 Intel · 需 macOS 14+ · 完全免费
+          v{APP_VERSION} · 兼容 Apple Silicon 与 Intel · 需 macOS 14+ · 完全免费
         </p>
 
         {!isCompactViewport && (

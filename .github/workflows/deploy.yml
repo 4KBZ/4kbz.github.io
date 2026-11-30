@@ -3,6 +3,8 @@ name: Deploy 4KBZ Official Site
 on:
   push:
     branches: ['main']
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -29,6 +31,13 @@ jobs:
         run: npm ci
       - name: Build production bundle
         run: npm run build
+      - name: Bundle latest DMG into Pages artifact
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist/releases
+          gh release download --repo "${{ github.repository }}" --pattern "*.dmg" --dir dist/releases --clobber
+          ls -lh dist/releases
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

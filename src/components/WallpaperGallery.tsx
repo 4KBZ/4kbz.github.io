@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, Copy, Download, X } from 'lucide-react'
-import { DMG_URL, XHS_URL, formatMB, type WallpaperItem } from '../types'
+import { DMG_FILENAME, DMG_URL, XHS_URL, formatMB, type WallpaperItem } from '../types'
 
 interface Props {
   wallpapers: WallpaperItem[]
@@ -370,6 +370,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                   ) : (
                     <a
                       href={DMG_URL}
+                      download={DMG_FILENAME}
                       className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-4 py-2 text-[12.5px] font-medium text-white transition hover:bg-[#0077ed]"
                     >
                       <Download className="h-3.5 w-3.5" />

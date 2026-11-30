@@ -38,11 +38,11 @@ export interface SolarPalette {
   accentHex: string
 }
 
-export const DMG_URL =
-  'https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/releases/4KBZ-v1.1.3.dmg'
+export const APP_VERSION = '1.1.3'
+export const DMG_FILENAME = `4KBZ-v${APP_VERSION}.dmg`
+export const DMG_URL = `https://4kbz.github.io/releases/${DMG_FILENAME}`
 export const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834'
-export const MIRROR_URL =
-  'https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/index.html'
+export const RELEASES_URL = 'https://github.com/4KBZ/4kbz.github.io/releases/latest'
 
 export function getSolarPalette(timeStr: string, label: string): SolarPalette {
   const hour = parseInt((timeStr || '12:00').split(':')[0], 10)

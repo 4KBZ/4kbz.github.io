@@ -5,8 +5,9 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { motion } from 'framer-motion'
 import { Copy, Download, Plus } from 'lucide-react'
 import {
+  DMG_FILENAME,
   DMG_URL,
-  MIRROR_URL,
+  RELEASES_URL,
   XHS_URL,
   getSolarPalette,
   type CatalogData,
@@ -201,6 +202,7 @@ export function App() {
             ) : (
               <a
                 href={DMG_URL}
+                download={DMG_FILENAME}
                 className="rounded-full bg-[#0071e3] px-3.5 py-1 text-[12px] font-medium text-white transition hover:bg-[#0077ed]"
               >
                 免费下载
@@ -315,6 +317,7 @@ export function App() {
                 <>
                   <a
                     href={DMG_URL}
+                    download={DMG_FILENAME}
                     className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)] transition hover:-translate-y-0.5 hover:bg-[#0077ed]"
                   >
                     <Download className="h-4 w-4" />
@@ -345,8 +348,13 @@ export function App() {
             <button type="button" onClick={copyXhsId} className="transition hover:text-white">
               复制小红书号 6472745886
             </button>
-            <a href={MIRROR_URL} className="transition hover:text-white">
-              国内备用线路
+            <a
+              href={RELEASES_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition hover:text-white"
+            >
+              GitHub Releases 备用下载
             </a>
           </div>
         </div>
