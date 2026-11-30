@@ -170,7 +170,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
           <div>
             <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">云端持续免费上新</p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              精选 {wallpapers.length || 17} 套昼夜光影。
+              精选 {wallpapers.length || 20} 套昼夜光影。
             </h2>
             <p className="mt-3 text-[16px] text-[#a1a1a6]">
               悬停卡片即时预览昼夜流转，点击进入 2.5K 全屏剧场沉浸体验。
