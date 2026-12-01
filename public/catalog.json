@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T19:15:32+08:00",
+  "updatedAt": "2026-12-01T20:21:37+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1123,6 +1123,61 @@
           "label": "午夜星河",
           "desc": "繁星银河悬于夜空 · 火山剪影静卧",
           "previewURL": "wallpapers/vol23_omuro_fuji/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol26_hakone_ashi_fuji",
+      "vol": "Vol.26",
+      "title": "箱根芦之湖",
+      "subtitle": "5 时段湖山光影流转 · 从清晨湖雾到午夜星河",
+      "location": "日本 · 神奈川箱根",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 10706955,
+      "heicFileName": "HakoneAshiFuji_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol26_hakone_ashi_fuji/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol26_hakone_ashi_fuji/HakoneAshiFuji_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨湖雾",
+          "desc": "湖面薄雾轻笼 · 晨曦微染雪峰与鸟居",
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴光",
+          "desc": "晴空澄澈通透 · 湖面清晰映出富士山",
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "desc": "橘粉晚霞漫天 · 暮光轻染红富士倒影",
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调暮色",
+          "desc": "深蓝暮色渐沉 · 杉林微灯映照静谧湖岸",
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "银河繁星低垂 · 午夜雪峰静映镜面湖水",
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_5.jpg?v=2560"
         }
       ]
     }
