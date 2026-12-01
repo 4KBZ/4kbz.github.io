@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T16:37:01+08:00",
+  "updatedAt": "2026-12-01T16:47:50+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1013,6 +1013,61 @@
           "label": "静谧极光",
           "desc": "球场熄灯入静 · 极光星影落入深海",
           "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol22_el_capitan",
+      "vol": "Vol.22",
+      "title": "优胜美地酋长岩",
+      "subtitle": "5 时段花岗岩绝壁光影 · 从黎明微光到午夜银河",
+      "location": "美国 · 优胜美地国家公园",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 14743392,
+      "heicFileName": "ElCapitan_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol22_el_capitan/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol22_el_capitan/ElCapitan_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨曦照",
+          "desc": "东侧黎明壁初染金辉 · 河谷薄雾轻笼松林",
+          "previewURL": "wallpapers/vol22_el_capitan/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴壁",
+          "desc": "垂直岩面纹理锐利 · 默塞德河澄澈倒映绝壁",
+          "previewURL": "wallpapers/vol22_el_capitan/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落红岩",
+          "desc": "火烧云漫染花岗岩顶 · 西壁赤金东侧深蓝",
+          "previewURL": "wallpapers/vol22_el_capitan/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "暮色渐沉深邃钴蓝 · 巨壁剪影静卧幽谷",
+          "previewURL": "wallpapers/vol22_el_capitan/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜银河",
+          "desc": "灿烂银河横跨岩巅 · 静谧星辉落入墨色河面",
+          "previewURL": "wallpapers/vol22_el_capitan/preview_5.jpg?v=2560"
         }
       ]
     }
