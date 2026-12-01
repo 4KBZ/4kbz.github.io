@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T20:57:56+08:00",
+  "updatedAt": "2026-12-01T16:37:01+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
-  "latestAppVersion": "1.1.3",
+  "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
   "wallpapers": [
     {
@@ -958,6 +958,61 @@
           "label": "午夜星海",
           "desc": "静谧暗夜微光银河 · 守望海边暖灯",
           "previewURL": "wallpapers/vol20_aranya/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol21_henningsvaer_stadion",
+      "vol": "Vol.21",
+      "title": "亨宁斯韦尔球场",
+      "subtitle": "5 时段海上球场光影 · 从海雾晨曦到极光夜色",
+      "location": "挪威 · 罗弗敦群岛",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 14616018,
+      "heicFileName": "HenningsvaerStadion_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol21_henningsvaer_stadion/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol21_henningsvaer_stadion/HenningsvaerStadion_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "海雾晨曦",
+          "desc": "海雾轻漫礁石 · 浅粉晨光抚过绿茵",
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "晴空正午",
+          "desc": "清朗正午日光 · 翠绿孤岛映衬雪峰",
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "金辉暮色",
+          "desc": "落日染金雪岭 · 四角泛光灯初亮",
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "泛光蓝调",
+          "desc": "钴蓝海天暮色 · 泛光映亮海上绿茵",
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "静谧极光",
+          "desc": "球场熄灯入静 · 极光星影落入深海",
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_5.jpg?v=2560"
         }
       ]
     }
