@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T18:44:27+08:00",
+  "updatedAt": "2026-12-02T19:19:20+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1453,6 +1453,61 @@
           "label": "午夜星河",
           "desc": "苍穹银河横跨长河 · 广袤草原入梦",
           "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol30_reine_lofoten_bay",
+      "vol": "Vol.30",
+      "title": "罗弗敦雷讷渔村",
+      "subtitle": "5 时段北极圈渔村光影 · 从清晨薄雾到午夜星河",
+      "location": "挪威 · 罗弗敦群岛雷讷",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 13094521,
+      "heicFileName": "ReineLofotenBay_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol30_reine_lofoten_bay/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol30_reine_lofoten_bay/ReineLofotenBay_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨晨雾",
+          "desc": "薄雾贴水浮起 · 雪峰红屋初醒",
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴空",
+          "desc": "日光澄澈通透 · 蓝海木屋分明",
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落暖霞",
+          "desc": "斜阳轻染雪脊 · 红屋岸线镀暖",
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "暮蓝笼罩海湾 · 渔舍微灯初亮",
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "微弱星河垂空 · 渔村静卧暗湾",
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_5.jpg?v=2560"
         }
       ]
     }
