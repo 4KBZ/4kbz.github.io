@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T20:21:37+08:00",
+  "updatedAt": "2026-12-02T10:34:54+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1178,6 +1178,61 @@
           "label": "午夜星河",
           "desc": "银河繁星低垂 · 午夜雪峰静映镜面湖水",
           "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol24_mont_saint_michel",
+      "vol": "Vol.24",
+      "title": "圣米歇尔山",
+      "subtitle": "5 时段潮汐孤岛光影 · 从冬晨薄雾到午夜星河",
+      "location": "法国 · 诺曼底",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 9438348,
+      "heicFileName": "MontSaintMichel_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol24_mont_saint_michel/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol24_mont_saint_michel/MontSaintMichel_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "冬晨薄雾",
+          "desc": "淡金晨曦轻吻石墙 · 潮水静面泛起薄雾",
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴澜",
+          "desc": "冬阳澄澈照亮孤岛 · 浅潮平缓倒映塔尖",
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "暮色余晖",
+          "desc": "西斜暖阳轻染古城 · 暮色云影铺展潮湾",
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调华灯",
+          "desc": "深蓝暮色笼罩海湾 · 古堡暖光倒映静水",
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "冬夜繁星轻悬塔尖 · 幽静海湾微光守夜",
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_5.jpg?v=2560"
         }
       ]
     }
