@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T17:25:29+08:00",
+  "updatedAt": "2026-12-02T18:44:27+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1398,6 +1398,61 @@
           "label": "午夜星河",
           "desc": "微弱银河悬于深空 · 村落与海面剪影静卧",
           "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol29_morigele_river_steppe",
+      "vol": "Vol.29",
+      "title": "莫日格勒河草原",
+      "subtitle": "5 时段草原光影流转 · 从晨雾曲水到午夜星河",
+      "location": "中国 · 内蒙古呼伦贝尔",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 11523548,
+      "heicFileName": "MorigeleRiverSteppe_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol29_morigele_river_steppe/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol29_morigele_river_steppe/MorigeleRiverSteppe_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨晨雾",
+          "desc": "薄雾漫过壮阔曲水 · 远山轮廓初醒",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴空",
+          "desc": "万里绿原铺展天际 · 曲水巨龙蜿蜒",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落暖霞",
+          "desc": "长河落日圆悬天际 · 万顷草浪染金",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "深蓝暮色吞没原野 · 银蓝曲水贯苍穹",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "苍穹银河横跨长河 · 广袤草原入梦",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_5.jpg?v=2560"
         }
       ]
     }
