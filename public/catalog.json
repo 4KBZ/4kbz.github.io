@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T19:19:20+08:00",
+  "updatedAt": "2026-12-02T20:49:00+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1508,6 +1508,61 @@
           "label": "午夜星河",
           "desc": "微弱星河垂空 · 渔村静卧暗湾",
           "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol31_dali_erhai_pastoral",
+      "vol": "Vol.31",
+      "title": "大理洱海田园",
+      "subtitle": "5 时段高空俯瞰苍洱田园 · 从晨雾湖岸到静谧星夜",
+      "location": "中国 · 云南大理",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 10973426,
+      "heicFileName": "DaliErhaiPastoral_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol31_dali_erhai_pastoral/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol31_dali_erhai_pastoral/DaliErhaiPastoral_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨薄雾",
+          "desc": "薄雾漫过湖岸田野 · 苍山轮廓初醒",
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴空",
+          "desc": "开阔湖岸稻田景 · 苍山流云自然",
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落暖霞",
+          "desc": "低斜暖阳照田野 · 远山暮云渐散",
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "暮蓝笼罩苍洱岸 · 远村微灯初亮",
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "暗夜田野沉寂眠 · 清净星空微映湖",
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_5.jpg?v=2560"
         }
       ]
     }
