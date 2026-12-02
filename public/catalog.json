@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T11:14:17+08:00",
+  "updatedAt": "2026-12-02T16:15:02+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1288,6 +1288,61 @@
           "label": "午夜星河",
           "desc": "繁星银河悬于夜空 · 湖山剪影静卧",
           "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol27_jiuzhaigou_five_flower_lake",
+      "vol": "Vol.27",
+      "title": "九寨沟五花海",
+      "subtitle": "5 时段五花海光影流转 · 从清晨薄雾到午夜星河",
+      "location": "中国 · 四川阿坝",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 15778522,
+      "heicFileName": "JiuzhaigouFiveFlowerLake_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/JiuzhaigouFiveFlowerLake_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨晨雾",
+          "desc": "薄雾轻贴湖面 · 林梢远峰初醒",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴空",
+          "desc": "日光穿透碧水 · 钙化沉木毕现",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落暖霞",
+          "desc": "暖霞染亮秋林 · 雪峰镀上金边",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "暮蓝笼罩湖林 · 栈道微灯初亮",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "星河悬于夜空 · 湖林剪影静卧",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_5.jpg?v=2560"
         }
       ]
     }
