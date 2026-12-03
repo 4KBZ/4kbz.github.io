@@ -3,7 +3,7 @@ import Lenis from 'lenis'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { motion } from 'framer-motion'
-import { Copy, Download, Plus } from 'lucide-react'
+import { Copy, Download, Globe, Plus } from 'lucide-react'
 import {
   DMG_FILENAME,
   DMG_URL,
@@ -14,6 +14,7 @@ import {
   type SolarPalette,
   type WallpaperItem
 } from './types'
+import { useI18n } from './i18n'
 import { AuroraShaderCanvas } from './components/AuroraShaderCanvas'
 import { PinnedCinemaHero } from './components/PinnedCinemaHero'
 import { DayNightCurtain } from './components/DayNightCurtain'
@@ -24,24 +25,33 @@ gsap.registerPlugin(ScrollTrigger)
 
 const FAQS = [
   {
-    q: '设置完壁纸后，需要一直开着 4KBZ 吗？',
-    a: '不需要。4KBZ 默认将完整的 .heic 原生动态壁纸直接交给 macOS 系统墙纸引擎，设置完成后按 ⌘Q 退出应用，桌面仍会随每天的日升月落自动切换，零后台占用。'
+    qZh: '设置完壁纸后，需要一直开着 4KBZ 吗？',
+    aZh: '不需要。4KBZ 默认将完整的 .heic 原生动态壁纸直接交给 macOS 系统墙纸引擎，设置完成后按 ⌘Q 退出应用，桌面仍会随每天的日升月落自动切换，零后台占用。',
+    qEn: 'Do I need to keep 4KBZ running in the background?',
+    aEn: 'No. By default, 4KBZ hands the native solar .heic wallpaper directly to macOS. You can quit with ⌘Q right after applying — your desktop keeps shifting from dawn to midnight with zero background CPU or memory usage.'
   },
   {
-    q: '如果发现壁纸没有按时间自动变化怎么办？',
-    a: 'macOS 原生动态壁纸依据定位计算当地日出日落时刻，请确认「系统设置 → 隐私与安全性 → 定位服务」处于开启状态；如果你不希望开启定位，也可在 4KBZ 设置中切换为「App 时钟切换」模式。'
+    qZh: '如果发现壁纸没有按时间自动变化怎么办？',
+    aZh: 'macOS 原生动态壁纸依据定位计算当地日出日落时刻，请确认「系统设置 → 隐私与安全性 → 定位服务」处于开启状态；如果你不希望开启定位，也可在 4KBZ 设置中切换为「App 时钟切换」模式。',
+    qEn: "What if my wallpaper isn't shifting automatically?",
+    aEn: 'Native macOS dynamic wallpapers calculate local sunrise and sunset via System Settings → Privacy & Security → Location Services. If you prefer keeping Location Services off, switch to "App Clock Mode" inside 4KBZ Preferences.'
   },
   {
-    q: '后续会更新更多壁纸吗？需要重新下载软件吗？',
-    a: '会持续免费更新。新壁纸直接通过云端目录同步，你无需重新下载安装客户端，打开 4KBZ 即可自动看到最新一期。'
+    qZh: '后续会更新更多壁纸吗？需要重新下载软件吗？',
+    aZh: '会持续免费更新。新壁纸直接通过云端目录同步，你无需重新下载安装客户端，打开 4KBZ 即可自动看到最新一期。',
+    qEn: 'Will more wallpapers be added? Do I need to reinstall?',
+    aEn: 'Yes — new 4K dynamic wallpapers are added free over the cloud. Simply open 4KBZ to sync the latest releases with no reinstall required.'
   },
   {
-    q: '壁纸左上角的白色四角星标志代表什么？',
-    a: '表示该套壁纸由 AI 原创渲染生成，并经过人工多时段光影一致性重绘与低饱和护眼柔光调校。'
+    qZh: '壁纸左上角的白色四角星标志代表什么？',
+    aZh: '表示该套壁纸由 AI 原创渲染生成，并经过人工多时段光影一致性重绘与低饱和护眼柔光调校。',
+    qEn: 'What does the four-point star badge in the top-left corner mean?',
+    aEn: 'It marks original AI-rendered 4K artwork that has been manually aligned across every lighting stage and color-graded with a low-glare, eye-comfort palette.'
   }
 ]
 
 export function App() {
+  const { isEn, toggleLang, t } = useI18n()
   const [wallpapers, setWallpapers] = useState<WallpaperItem[]>([])
   const [activeWp, setActiveWp] = useState<WallpaperItem | null>(null)
   const [palette, setPalette] = useState<SolarPalette>(() => getSolarPalette('00:00', '午夜极光'))
@@ -145,12 +155,21 @@ export function App() {
   )
 
   const copyPageLink = useCallback(() => {
-    copyText('https://4kbz.github.io', '已复制 https://4kbz.github.io — 发到 Mac 浏览器打开即可下载')
-  }, [copyText])
+    copyText(
+      isEn ? 'https://4kbz.github.io/?lang=en' : 'https://4kbz.github.io',
+      t(
+        '已复制 https://4kbz.github.io — 发到 Mac 浏览器打开即可下载',
+        'Copied https://4kbz.github.io — open on your Mac to download'
+      )
+    )
+  }, [copyText, isEn, t])
 
   const copyXhsId = useCallback(() => {
-    copyText('6472745886', '已复制小红书号 6472745886，去小红书搜索即可关注')
-  }, [copyText])
+    copyText(
+      '6472745886',
+      t('已复制小红书号 6472745886，去小红书搜索即可关注', 'Copied RedNote ID 6472745886 — search in app to follow')
+    )
+  }, [copyText, t])
 
   const handleStageChange = useCallback((time: string, label: string) => {
     setPalette(getSolarPalette(time, label))
@@ -175,29 +194,38 @@ export function App() {
             <span>4KBZ</span>
           </a>
 
-          <nav className="flex items-center gap-6 text-[12px] text-[#a1a1a6]">
+          <nav className="flex items-center gap-4 text-[12px] text-[#a1a1a6] sm:gap-6">
             <a href="#curtain" className="hidden transition hover:text-white sm:inline">
-              昼夜对比
+              {t('昼夜对比', 'Day & Night')}
             </a>
             <a href="#overview" className="hidden transition hover:text-white sm:inline">
-              原生设计
+              {t('原生设计', 'Native Design')}
             </a>
             <a href="#gallery" className="hidden transition hover:text-white sm:inline">
-              壁纸库
+              {t('壁纸库', 'Gallery')}
             </a>
             <a href="#faq" className="hidden transition hover:text-white sm:inline">
-              常见问题
+              {t('常见问题', 'FAQ')}
             </a>
             <a href={XHS_URL} target="_blank" rel="noopener noreferrer" className="hidden transition hover:text-white sm:inline">
-              小红书
+              {t('小红书', 'RedNote')}
             </a>
+            <button
+              type="button"
+              onClick={toggleLang}
+              aria-label={t('Switch to English', '切换为中文')}
+              className="inline-flex items-center gap-1 rounded-full border border-white/15 bg-white/[0.06] px-2.5 py-1 text-[11.5px] font-medium text-white/85 transition hover:border-white/30 hover:bg-white/12 hover:text-white"
+            >
+              <Globe className="h-3 w-3 opacity-80" />
+              <span>{isEn ? '中文' : 'EN'}</span>
+            </button>
             {isMobile ? (
               <button
                 type="button"
                 onClick={copyPageLink}
                 className="rounded-full bg-[#0071e3] px-3.5 py-1 text-[12px] font-medium text-white"
               >
-                复制网址
+                {t('复制网址', 'Copy Link')}
               </button>
             ) : (
               <a
@@ -205,7 +233,7 @@ export function App() {
                 download={DMG_FILENAME}
                 className="rounded-full bg-[#0071e3] px-3.5 py-1 text-[12px] font-medium text-white transition hover:bg-[#0077ed]"
               >
-                免费下载
+                {t('免费下载', 'Download')}
               </a>
             )}
           </nav>
@@ -248,22 +276,24 @@ export function App() {
         {/* 5. Minimalist FAQ */}
         <section id="faq" className="relative z-10 border-t border-white/[0.06] py-24 sm:py-28">
           <div className="mx-auto max-w-[1440px] px-6 sm:px-10">
-            <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">常见问题</p>
+            <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">{t('常见问题', 'FAQ')}</p>
             <h2 className="mb-10 text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              你可能想了解的细节。
+              {t('你可能想了解的细节。', 'Questions, answered.')}
             </h2>
 
             <div className="border-t border-white/[0.09]">
               {FAQS.map((item, idx) => {
                 const isOpen = openFaq === idx
+                const q = isEn ? item.qEn : item.qZh
+                const a = isEn ? item.aEn : item.aZh
                 return (
-                  <div key={item.q} className="border-b border-white/[0.09] py-5">
+                  <div key={item.qZh} className="border-b border-white/[0.09] py-5">
                     <button
                       type="button"
                       onClick={() => setOpenFaq(isOpen ? -1 : idx)}
                       className="flex w-full items-center justify-between gap-4 text-left text-[17px] font-semibold tracking-[-0.015em] text-[#f5f5f7] transition hover:text-white"
                     >
-                      <span>{item.q}</span>
+                      <span>{q}</span>
                       <Plus
                         className={`h-5 w-5 shrink-0 text-[#a1a1a6] transition-transform duration-300 ${
                           isOpen ? 'rotate-45 text-white' : ''
@@ -277,7 +307,7 @@ export function App() {
                         transition={{ duration: 0.25 }}
                         className="mt-3.5 max-w-[760px] text-[15px] leading-[1.68] text-[#a1a1a6]"
                       >
-                        {item.a}
+                        {a}
                       </motion.p>
                     )}
                   </div>
@@ -298,11 +328,26 @@ export function App() {
             className="relative mx-auto max-w-[820px] px-5"
           >
             <h2 className="text-aurora mb-4 text-[34px] font-bold leading-[1.08] tracking-[-0.03em] sm:text-[54px]">
-              给你的 Mac，
-              <br />
-              换上一套有时间的风景。
+              {isEn ? (
+                <>
+                  Give your Mac a view
+                  <br />
+                  that moves with time.
+                </>
+              ) : (
+                <>
+                  给你的 Mac，
+                  <br />
+                  换上一套有时间的风景。
+                </>
+              )}
             </h2>
-            <p className="mb-8 text-[17px] text-[#a1a1a6]">完全免费，30 秒完成安装，云端持续解锁下一期光影。</p>
+            <p className="mb-8 text-[17px] text-[#a1a1a6]">
+              {t(
+                '完全免费，30 秒完成安装，云端持续解锁下一期光影。',
+                'Completely free. Installs in 30 seconds, with new 4K scenes arriving over the cloud.'
+              )}
+            </p>
             <div className="flex flex-wrap items-center justify-center gap-3.5">
               {isMobile ? (
                 <button
@@ -311,7 +356,7 @@ export function App() {
                   className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)]"
                 >
                   <Copy className="h-4 w-4" />
-                  复制 4kbz.github.io 去 Mac 下载
+                  {t('复制 4kbz.github.io 去 Mac 下载', 'Copy 4kbz.github.io for your Mac')}
                 </button>
               ) : (
                 <>
@@ -321,7 +366,7 @@ export function App() {
                     className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)] transition hover:-translate-y-0.5 hover:bg-[#0077ed]"
                   >
                     <Download className="h-4 w-4" />
-                    免费下载 macOS 版 (.dmg)
+                    {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
                   </a>
                   <a
                     href={XHS_URL}
@@ -329,7 +374,7 @@ export function App() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/[0.04] px-6 py-3.5 text-[15px] font-medium text-white transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10"
                   >
-                    前往小红书许愿新壁纸
+                    {t('前往小红书许愿新壁纸', 'Request Wallpapers on RedNote')}
                   </a>
                 </>
               )}
@@ -340,21 +385,32 @@ export function App() {
 
       <footer className="relative z-10 border-t border-white/[0.09] py-8 text-[12px] text-[#6e6e73]">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 sm:px-10">
-          <div>Copyright © 2026 4KBZ 壁纸研究所. 保留所有权利。</div>
+          <div>
+            {t(
+              'Copyright © 2026 4KBZ 壁纸研究所. 保留所有权利。',
+              'Copyright © 2026 4KBZ Wallpaper Lab. All rights reserved.'
+            )}
+          </div>
           <div className="flex flex-wrap items-center gap-5 text-[#a1a1a6]">
             <a href={XHS_URL} target="_blank" rel="noopener noreferrer" className="transition hover:text-white">
-              小红书 @4KBZ壁纸研究所
+              {t('小红书 @4KBZ壁纸研究所', 'RedNote @4KBZ')}
             </a>
             <button type="button" onClick={copyXhsId} className="transition hover:text-white">
-              复制小红书号 6472745886
+              {t('复制小红书号 6472745886', 'Copy ID: 6472745886')}
             </button>
+            <a href="./privacy.html" className="transition hover:text-white">
+              {t('隐私政策', 'Privacy')}
+            </a>
+            <a href="./support.html" className="transition hover:text-white">
+              {t('技术支持', 'Support')}
+            </a>
             <a
               href={RELEASES_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="transition hover:text-white"
             >
-              GitHub Releases 备用下载
+              {t('GitHub Releases 备用下载', 'GitHub Releases')}
             </a>
           </div>
         </div>

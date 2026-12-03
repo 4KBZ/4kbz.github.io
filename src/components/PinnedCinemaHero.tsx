@@ -3,6 +3,12 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { ArrowDown, Copy, Download, Sparkles } from 'lucide-react'
 import { APP_VERSION, DMG_FILENAME, DMG_URL, type WallpaperItem } from '../types'
+import {
+  getLocalizedStageDesc,
+  getLocalizedStageLabel,
+  getLocalizedTitle,
+  useI18n
+} from '../i18n'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -25,6 +31,7 @@ export function PinnedCinemaHero({
   isCompactViewport,
   onCopyLink
 }: Props) {
+  const { lang, isEn, t } = useI18n()
   const sectionRef = useRef<HTMLDivElement | null>(null)
   const heroOverlayRef = useRef<HTMLDivElement | null>(null)
   const hardwareFrameRef = useRef<HTMLDivElement | null>(null)
@@ -197,19 +204,39 @@ export function PinnedCinemaHero({
       >
         <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3.5 py-1.5 text-[12px] font-medium text-white/90 backdrop-blur-xl sm:mb-5 sm:px-4 sm:text-[13px]">
           <Sparkles className="h-3.5 w-3.5 shrink-0 text-sky-400" />
-          <span>4KBZ 壁纸研究所 · 纯原生 macOS 客户端</span>
+          <span>{t('4KBZ 壁纸研究所 · 纯原生 macOS 客户端', '4KBZ Wallpaper Lab · Native macOS App')}</span>
         </div>
 
         <h1 className="text-aurora mb-4 text-[38px] font-bold leading-[1.06] tracking-[-0.036em] drop-shadow-[0_12px_36px_rgba(0,0,0,0.65)] sm:mb-5 sm:text-[58px] md:text-[76px]">
-          你的桌面，
-          <br />
-          从此有昼夜。
+          {isEn ? (
+            <>
+              Your Mac Desktop,
+              <br />
+              Alive with Time.
+            </>
+          ) : (
+            <>
+              你的桌面，
+              <br />
+              从此有昼夜。
+            </>
+          )}
         </h1>
 
-        <p className="mx-auto mb-7 max-w-[560px] text-[15px] leading-[1.55] text-white/85 drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)] sm:mb-8 sm:text-[19px]">
-          为 Retina 与 5K 屏幕打造的 4K 随时间变幻动态壁纸。
-          <br className="hidden sm:inline" />
-          轻至 3.6&nbsp;MB，退出 App 依然随日升月落自然流转。
+        <p className="mx-auto mb-7 max-w-[580px] text-[15px] leading-[1.55] text-white/85 drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)] sm:mb-8 sm:text-[19px]">
+          {isEn ? (
+            <>
+              4K solar-dynamic wallpapers crafted for Retina &amp; 5K displays.
+              <br className="hidden sm:inline" />
+              Just 3.6&nbsp;MB — keeps shifting from dawn to midnight even after you quit.
+            </>
+          ) : (
+            <>
+              为 Retina 与 5K 屏幕打造的 4K 随时间变幻动态壁纸。
+              <br className="hidden sm:inline" />
+              轻至 3.6&nbsp;MB，退出 App 依然随日升月落自然流转。
+            </>
+          )}
         </p>
 
         <div className="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-3.5">
@@ -220,7 +247,7 @@ export function PinnedCinemaHero({
               className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-6 py-3.5 text-[14.5px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:bg-[#0077ed] sm:w-auto"
             >
               <Copy className="h-4 w-4 shrink-0" />
-              复制官网链接，去 Mac 下载
+              {t('复制官网链接，去 Mac 下载', 'Copy Link to Download on Mac')}
             </button>
           ) : (
             <a
@@ -229,24 +256,27 @@ export function PinnedCinemaHero({
               className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
             >
               <Download className="h-4 w-4 shrink-0" />
-              免费下载 macOS 版 (.dmg)
+              {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
             </a>
           )}
           <a
             href="#curtain"
             className="inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:text-[15px]"
           >
-            拉帘对比昼夜光影
+            {t('拉帘对比昼夜光影', 'Compare Day & Night')}
           </a>
         </div>
 
         <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
-          v{APP_VERSION} · 兼容 Apple Silicon 与 Intel · 需 macOS 14+ · 完全免费
+          {t(
+            `v${APP_VERSION} · 兼容 Apple Silicon 与 Intel · 需 macOS 14+ · 完全免费`,
+            `v${APP_VERSION} · Apple Silicon & Intel · macOS 14+ · Completely Free`
+          )}
         </p>
 
         {!isCompactViewport && (
           <div className="mt-10 flex flex-col items-center gap-1.5 text-[12px] font-medium text-white/70">
-            <span>向下滚动 · 亲手驱动 24 小时昼夜流转</span>
+            <span>{t('向下滚动 · 亲手驱动 24 小时昼夜流转', 'Scroll down · Scrub through 24 hours of light')}</span>
             <ArrowDown className="h-4 w-4 animate-bounce text-sky-400" />
           </div>
         )}
@@ -297,10 +327,10 @@ export function PinnedCinemaHero({
             >
               <div className="flex items-center gap-2.5 sm:gap-3">
                 <span></span>
-                <span className="font-semibold">访达</span>
-                <span className="hidden sm:inline">文件</span>
-                <span className="hidden sm:inline">编辑</span>
-                <span className="hidden sm:inline">显示</span>
+                <span className="font-semibold">{t('访达', 'Finder')}</span>
+                <span className="hidden sm:inline">{t('文件', 'File')}</span>
+                <span className="hidden sm:inline">{t('编辑', 'Edit')}</span>
+                <span className="hidden sm:inline">{t('显示', 'View')}</span>
               </div>
               <div className="flex items-center gap-2 tabular-nums sm:gap-2.5">
                 <span className="text-white/75">4KBZ</span>
@@ -410,11 +440,15 @@ export function PinnedCinemaHero({
             <circle cx={orbX} cy={orbY} r="3.5" fill="#0071e3" />
           </svg>
           <div className="mt-1.5 text-center text-[13px] text-[#a1a1a6] sm:text-[13.5px]">
-            <strong className="mr-1.5 font-semibold text-white">{activeWallpaper?.title}</strong>
+            <strong className="mr-1.5 font-semibold text-white">
+              {activeWallpaper ? getLocalizedTitle(activeWallpaper, lang) : ''}
+            </strong>
             <span className="tabular-nums text-white/90">{currentStage?.time}</span>
             <span className="mx-1.5 text-white/40">·</span>
-            <span>{currentStage?.label}</span>
-            <span className="hidden text-white/50 sm:inline"> — {currentStage?.desc}</span>
+            <span>{currentStage ? getLocalizedStageLabel(currentStage, lang) : ''}</span>
+            <span className="hidden text-white/50 sm:inline">
+              {currentStage ? ` — ${getLocalizedStageDesc(currentStage, lang)}` : ''}
+            </span>
           </div>
         </div>
 
@@ -434,7 +468,7 @@ export function PinnedCinemaHero({
                 }`}
               >
                 <span className="tabular-nums opacity-70">{st.time}</span>
-                <span>{st.label}</span>
+                <span>{getLocalizedStageLabel(st, lang)}</span>
               </button>
             )
           })}
@@ -459,7 +493,7 @@ export function PinnedCinemaHero({
                       : 'border border-transparent text-white/45 hover:text-white/85'
                   }`}
                 >
-                  {wp.vol} {wp.title}
+                  {wp.vol} {getLocalizedTitle(wp, lang)}
                 </button>
               )
             })}

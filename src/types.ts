@@ -4,6 +4,8 @@ export interface WallpaperStage {
   hour: number
   label: string
   desc: string
+  labelEn?: string
+  descEn?: string
   previewURL: string
 }
 
@@ -13,6 +15,9 @@ export interface WallpaperItem {
   title: string
   subtitle: string
   location: string
+  titleEn?: string
+  subtitleEn?: string
+  locationEn?: string
   heroIndex: number
   stageCount: number
   fileSizeBytes: number
@@ -46,7 +51,7 @@ export const RELEASES_URL = 'https://github.com/4KBZ/4kbz.github.io/releases/lat
 
 export function getSolarPalette(timeStr: string, label: string): SolarPalette {
   const hour = parseInt((timeStr || '12:00').split(':')[0], 10)
-  if ((label && label.includes('极光')) || hour >= 22 || hour < 4) {
+  if ((label && (label.includes('极光') || label.toLowerCase().includes('aurora'))) || hour >= 22 || hour < 4) {
     return {
       c1: [0.14, 0.86, 0.66],
       c2: [0.22, 0.45, 0.98],

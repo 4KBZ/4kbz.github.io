@@ -2,12 +2,14 @@ import { useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
 import { MoveHorizontal } from 'lucide-react'
 import type { WallpaperItem } from '../types'
+import { getLocalizedLocation, getLocalizedStageLabel, getLocalizedTitle, useI18n } from '../i18n'
 
 interface Props {
   wallpapers: WallpaperItem[]
 }
 
 export function DayNightCurtain({ wallpapers }: Props) {
+  const { lang, isEn, t } = useI18n()
   const featured = wallpapers.slice(0, 5)
   const [idx, setIdx] = useState(0)
   const [split, setSplit] = useState(50)
@@ -54,11 +56,23 @@ export function DayNightCurtain({ wallpapers }: Props) {
           className="mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-end"
         >
           <div>
-            <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">同一片风景 · 两种时空</p>
+            <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">
+              {t('同一片风景 · 两种时空', 'Same Landscape · Two Worlds')}
+            </p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              划开屏幕，
-              <br />
-              一眼看懂白昼与极夜。
+              {isEn ? (
+                <>
+                  Slide across the screen.
+                  <br />
+                  Watch day turn to night.
+                </>
+              ) : (
+                <>
+                  划开屏幕，
+                  <br />
+                  一眼看懂白昼与极夜。
+                </>
+              )}
             </h2>
           </div>
 
@@ -74,7 +88,7 @@ export function DayNightCurtain({ wallpapers }: Props) {
                     : 'border border-white/10 bg-[#141418] text-[#a1a1a6] hover:border-white/25 hover:text-white'
                 }`}
               >
-                {wp.title}
+                {getLocalizedTitle(wp, lang)}
               </button>
             ))}
           </div>
@@ -128,13 +142,13 @@ export function DayNightCurtain({ wallpapers }: Props) {
           <div className="pointer-events-none absolute left-5 top-5 z-20 inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/45 px-3.5 py-1.5 text-[12px] font-medium text-white backdrop-blur-xl">
             <span className="h-2 w-2 rounded-full bg-amber-300 shadow-[0_0_8px_#fcd34d]" />
             <span className="tabular-nums">{dayStage.time}</span>
-            <span>{dayStage.label}</span>
+            <span>{getLocalizedStageLabel(dayStage, lang)}</span>
           </div>
 
           <div className="pointer-events-none absolute right-5 top-5 z-20 inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/45 px-3.5 py-1.5 text-[12px] font-medium text-white backdrop-blur-xl">
             <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
             <span className="tabular-nums">{nightStage.time}</span>
-            <span>{nightStage.label}</span>
+            <span>{getLocalizedStageLabel(nightStage, lang)}</span>
           </div>
 
           {/* Glowing Laser Divider + Handle */}
@@ -150,11 +164,13 @@ export function DayNightCurtain({ wallpapers }: Props) {
           {/* Bottom Caption Bar */}
           <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 flex items-center justify-between bg-gradient-to-t from-black/75 via-black/30 to-transparent px-6 pb-5 pt-14 text-[13px] text-white/85">
             <div>
-              <span className="mr-2 font-semibold text-white">{item.vol} · {item.title}</span>
-              <span className="hidden text-white/65 sm:inline">{item.location}</span>
+              <span className="mr-2 font-semibold text-white">
+                {item.vol} · {getLocalizedTitle(item, lang)}
+              </span>
+              <span className="hidden text-white/65 sm:inline">{getLocalizedLocation(item, lang)}</span>
             </div>
             <span className="rounded-full border border-white/15 bg-black/40 px-3 py-1 text-[11.5px] text-white/75 backdrop-blur-md">
-              移动鼠标或左右拖动光幕
+              {t('移动鼠标或左右拖动光幕', 'Move cursor or drag to reveal')}
             </span>
           </div>
         </motion.div>

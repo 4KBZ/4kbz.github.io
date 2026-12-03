@@ -2,6 +2,13 @@ import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, Copy, Download, X } from 'lucide-react'
 import { DMG_FILENAME, DMG_URL, XHS_URL, formatMB, type WallpaperItem } from '../types'
+import {
+  getLocalizedLocation,
+  getLocalizedStageDesc,
+  getLocalizedStageLabel,
+  getLocalizedTitle,
+  useI18n
+} from '../i18n'
 
 interface Props {
   wallpapers: WallpaperItem[]
@@ -20,6 +27,7 @@ function WallpaperCard({
   index: number
   onOpen: (wp: WallpaperItem) => void
 }) {
+  const { lang, t } = useI18n()
   const [hoverIdx, setHoverIdx] = useState<number | null>(null)
 
   useEffect(() => {
@@ -50,7 +58,7 @@ function WallpaperCard({
       <div className="relative aspect-[16/10] overflow-hidden rounded-[18px] border border-white/[0.09] bg-[#111113] transition-all duration-500 ease-out group-hover:-translate-y-1.5 group-hover:border-white/25 group-hover:shadow-[0_26px_54px_rgba(0,0,0,0.65)]">
         <img
           src={activeStage ? activeStage.previewURL : wp.thumbURL}
-          alt={wp.title}
+          alt={getLocalizedTitle(wp, lang)}
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         />
@@ -59,7 +67,7 @@ function WallpaperCard({
           className="pointer-events-none absolute left-3 top-3 h-3.5 w-3.5 drop-shadow-[0_1px_4px_rgba(0,0,0,0.75)]"
           viewBox="0 0 24 24"
           fill="rgba(255,255,255,0.92)"
-          aria-label="AI 原创"
+          aria-label={t('AI 原创', 'AI Original')}
         >
           <path d="M12 0 Q12 12 24 12 Q12 12 12 24 Q12 12 0 12 Q12 12 12 0Z" />
         </svg>
@@ -70,22 +78,25 @@ function WallpaperCard({
             activeStage ? 'translate-y-0 opacity-100' : 'translate-y-2 opacity-0'
           }`}
         >
-          {activeStage ? `${activeStage.time} ${activeStage.label}` : ''}
+          {activeStage ? `${activeStage.time} ${getLocalizedStageLabel(activeStage, lang)}` : ''}
         </div>
       </div>
 
       <div className="mt-3 flex items-baseline justify-between gap-2 px-1">
-        <h3 className="text-[15px] font-semibold tracking-[-0.015em] text-[#f5f5f7]">{wp.title}</h3>
+        <h3 className="text-[15px] font-semibold tracking-[-0.015em] text-[#f5f5f7]">
+          {getLocalizedTitle(wp, lang)}
+        </h3>
         <span className="shrink-0 text-[11.5px] tabular-nums text-[#6e6e73]">
-          {wp.vol} · {wp.stageCount} 时段
+          {wp.vol} · {t(`${wp.stageCount} 时段`, `${wp.stageCount} stages`)}
         </span>
       </div>
-      <p className="mt-0.5 px-1 text-[12.5px] text-[#6e6e73]">{wp.location}</p>
+      <p className="mt-0.5 px-1 text-[12.5px] text-[#6e6e73]">{getLocalizedLocation(wp, lang)}</p>
     </motion.article>
   )
 }
 
 export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCopyLink, onCopyXhsId }: Props) {
+  const { lang, isEn, t } = useI18n()
   const [filter, setFilter] = useState<'all' | '5' | '3'>('all')
   const [lightboxWp, setLightboxWp] = useState<WallpaperItem | null>(null)
   const [lbStage, setLbStage] = useState(0)
@@ -135,7 +146,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
                 <span className="absolute bottom-2 left-2.5 rounded-full bg-black/55 px-2.5 py-0.5 text-[11px] font-medium text-white/95 backdrop-blur-md">
-                  {wp.vol} · {wp.title}
+                  {wp.vol} · {getLocalizedTitle(wp, lang)}
                 </span>
               </button>
             ))}
@@ -156,7 +167,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
                 <span className="absolute bottom-2 left-2.5 rounded-full bg-black/55 px-2.5 py-0.5 text-[11px] font-medium text-white/95 backdrop-blur-md">
-                  {wp.vol} · {wp.title}
+                  {wp.vol} · {getLocalizedTitle(wp, lang)}
                 </span>
               </button>
             ))}
@@ -168,21 +179,26 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
       <div className="mx-auto max-w-[1440px] px-6 sm:px-10">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-5">
           <div>
-            <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">云端持续免费上新</p>
+            <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">
+              {t('云端持续免费上新', 'Free Cloud Updates')}
+            </p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              精选 {wallpapers.length || 20} 套昼夜光影。
+              {t(`精选 ${wallpapers.length || 32} 套昼夜光影。`, `${wallpapers.length || 32} Solar-Dynamic Scenes.`)}
             </h2>
             <p className="mt-3 text-[16px] text-[#a1a1a6]">
-              悬停卡片即时预览昼夜流转，点击进入 2.5K 全屏剧场沉浸体验。
+              {t(
+                '悬停卡片即时预览昼夜流转，点击进入 2.5K 全屏剧场沉浸体验。',
+                'Hover any card to watch daylight unfold, or click for a full-screen 2.5K interactive preview.'
+              )}
             </p>
           </div>
 
           <div className="inline-flex gap-1 rounded-full border border-white/10 bg-[#161618] p-1">
             {(
               [
-                ['all', '全部'],
-                ['5', '5 时段昼夜'],
-                ['3', '3 时段精选']
+                ['all', t('全部', 'All')],
+                ['5', t('5 时段昼夜', '5-Stage Solar')],
+                ['3', t('3 时段精选', '3-Stage Curated')]
               ] as const
             ).map(([val, label]) => (
               <button
@@ -240,13 +256,21 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                     />
                     <div className="min-w-0">
                       <div className="mb-1 text-[11.5px] font-medium text-[#ff4d63]">
-                        每周一 · 三 · 五 20:30 持续上新
+                        {t('每周一 · 三 · 五 持续上新', 'New Releases Every Mon · Wed · Fri')}
                       </div>
                       <h3 className="text-[17px] font-semibold leading-snug tracking-[-0.02em] text-white sm:text-[19px]">
-                        下一期想看哪片风景？来小红书许愿
+                        {t('下一期想看哪片风景？来小红书许愿', 'Want a specific place next? Request it on RedNote')}
                       </h3>
                       <p className="mt-1.5 max-w-[460px] text-[13px] leading-[1.58] text-[#a1a1a6]">
-                        关注 <strong className="font-medium text-white/90">@4KBZ壁纸研究所</strong>（号：6472745886），评论区留言灵感，高赞风景直接做成下一期 5.5K 动态壁纸。
+                        {isEn ? (
+                          <>
+                            Follow <strong className="font-medium text-white/90">@4KBZ壁纸研究所</strong> (ID: 6472745886) and drop your favorite landmark in the comments — top picks become the next 4K solar wallpaper.
+                          </>
+                        ) : (
+                          <>
+                            关注 <strong className="font-medium text-white/90">@4KBZ壁纸研究所</strong>（号：6472745886），评论区留言灵感，高赞风景直接做成下一期 4K 动态壁纸。
+                          </>
+                        )}
                       </p>
                     </div>
                   </div>
@@ -258,7 +282,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                       rel="noopener noreferrer"
                       className="btn-shine inline-flex items-center gap-1.5 rounded-full bg-[#ff2442] px-4 py-2 text-[12.5px] font-semibold text-white shadow-[0_8px_24px_rgba(255,36,66,0.35)] transition hover:-translate-y-0.5 hover:bg-[#ff3652]"
                     >
-                      <span>去小红书许愿</span>
+                      <span>{t('去小红书许愿', 'Open RedNote')}</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
                     <button
@@ -267,7 +291,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                       className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-2 text-[12.5px] font-medium text-white/90 transition hover:border-white/30 hover:bg-white/12"
                     >
                       <Copy className="h-3.5 w-3.5" />
-                      <span>复制账号</span>
+                      <span>{t('复制账号', 'Copy ID')}</span>
                     </button>
                   </div>
                 </div>
@@ -300,7 +324,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                 type="button"
                 onClick={() => setLightboxWp(null)}
                 className="absolute right-4 top-4 z-30 grid h-9 w-9 place-items-center rounded-full border border-white/20 bg-black/55 text-white backdrop-blur-md transition hover:bg-white/20"
-                aria-label="关闭"
+                aria-label={t('关闭', 'Close')}
               >
                 <X className="h-4 w-4" />
               </button>
@@ -320,30 +344,36 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                   <img
                     key={st.previewURL}
                     src={st.previewURL}
-                    alt={`${lightboxWp.title} ${st.label}`}
+                    alt={`${getLocalizedTitle(lightboxWp, lang)} ${getLocalizedStageLabel(st, lang)}`}
                     className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-opacity duration-500"
                     style={{ opacity: idx === lbStage ? 1 : 0 }}
                   />
                 ))}
                 <div className="pointer-events-none absolute left-4 top-4 rounded-full border border-white/15 bg-black/55 px-3.5 py-1 text-[12px] text-white/90 backdrop-blur-md">
-                  左右滑动画面 · 实时切换 {lightboxWp.stageCount} 个时段
+                  {t(
+                    `左右滑动画面 · 实时切换 ${lightboxWp.stageCount} 个时段`,
+                    `Move cursor horizontally · Scrub ${lightboxWp.stageCount} lighting stages`
+                  )}
                 </div>
               </div>
 
               <div className="flex flex-col justify-between gap-4 p-5 sm:flex-row sm:items-center sm:px-7 sm:py-5">
                 <div>
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex flex-wrap items-center gap-2.5">
                     <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-semibold text-sky-400">
                       {lightboxWp.vol}
                     </span>
-                    <h3 className="text-[19px] font-semibold text-white">{lightboxWp.title}</h3>
+                    <h3 className="text-[19px] font-semibold text-white">
+                      {getLocalizedTitle(lightboxWp, lang)}
+                    </h3>
                     <span className="text-[12.5px] text-[#86868b]">
-                      {lightboxWp.location} · {formatMB(lightboxWp.fileSizeBytes)}
+                      {getLocalizedLocation(lightboxWp, lang)} · {formatMB(lightboxWp.fileSizeBytes)}
                     </span>
                   </div>
                   <p className="mt-1 text-[13px] text-[#a1a1a6]">
-                    {lightboxWp.stages[lbStage]?.time} {lightboxWp.stages[lbStage]?.label} ·{' '}
-                    {lightboxWp.stages[lbStage]?.desc}
+                    {lightboxWp.stages[lbStage]?.time}{' '}
+                    {lightboxWp.stages[lbStage] ? getLocalizedStageLabel(lightboxWp.stages[lbStage], lang) : ''} ·{' '}
+                    {lightboxWp.stages[lbStage] ? getLocalizedStageDesc(lightboxWp.stages[lbStage], lang) : ''}
                   </p>
                 </div>
 
@@ -357,7 +387,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                     }}
                     className="rounded-full border border-white/20 px-4 py-2 text-[12.5px] font-medium text-white transition hover:bg-white/10"
                   >
-                    放入首页 MacBook 体验
+                    {t('放入首页 MacBook 体验', 'Preview on Hero MacBook')}
                   </button>
                   {isMobile ? (
                     <button
@@ -365,7 +395,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                       onClick={onCopyLink}
                       className="rounded-full bg-[#0071e3] px-4 py-2 text-[12.5px] font-medium text-white"
                     >
-                      复制链接去 Mac 下载
+                      {t('复制链接去 Mac 下载', 'Copy Link for Mac')}
                     </button>
                   ) : (
                     <a
@@ -374,7 +404,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                       className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-4 py-2 text-[12.5px] font-medium text-white transition hover:bg-[#0077ed]"
                     >
                       <Download className="h-3.5 w-3.5" />
-                      在客户端免费一键设置
+                      {t('在客户端免费一键设置', 'Apply Free in macOS App')}
                     </a>
                   )}
                 </div>
@@ -394,7 +424,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                     }`}
                   >
                     <span className="mr-1.5 tabular-nums opacity-70">{st.time}</span>
-                    {st.label}
+                    {getLocalizedStageLabel(st, lang)}
                   </button>
                 ))}
               </div>
