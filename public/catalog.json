@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T20:49:00+08:00",
+  "updatedAt": "2026-12-03T09:26:34+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1563,6 +1563,61 @@
           "label": "午夜星河",
           "desc": "暗夜田野沉寂眠 · 清净星空微映湖",
           "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol32_grindelwald_alpine_pasture",
+      "vol": "Vol.32",
+      "title": "格林德瓦高山牧场",
+      "subtitle": "5 时段阿尔卑斯牧场光影 · 从晨雾草甸到午夜星河",
+      "location": "瑞士 · 伯尔尼高地",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 14974269,
+      "heicFileName": "GrindelwaldAlpinePasture_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol32_grindelwald_alpine_pasture/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol32_grindelwald_alpine_pasture/GrindelwaldAlpinePasture_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨薄雾",
+          "desc": "草坡林带浮起薄雾 · 晨光轻染远景雪峰",
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "晴空正午",
+          "desc": "夏阳洒满翠绿牧场 · 木屋投影雪峰分明",
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "金色日落",
+          "desc": "低角暖光掠过草坡 · 群峰染金云边透光",
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "山谷蓝调",
+          "desc": "天色转深牧场沉静 · 木屋窗内微光点缀",
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "银河横亘深邃夜空 · 星光勾勒雪峰轮廓",
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_5.jpg?v=2560"
         }
       ]
     }
