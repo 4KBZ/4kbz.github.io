@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, Copy, Download, X } from 'lucide-react'
-import { DMG_FILENAME, DMG_URL, XHS_URL, formatMB, type WallpaperItem } from '../types'
+import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, formatMB, type WallpaperItem } from '../types'
 import {
   getLocalizedLocation,
   getLocalizedStageDesc,
@@ -9,6 +9,7 @@ import {
   getLocalizedTitle,
   useI18n
 } from '../i18n'
+import { trackEvent } from '../analytics'
 
 interface Props {
   wallpapers: WallpaperItem[]
@@ -101,6 +102,16 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
   const [lightboxWp, setLightboxWp] = useState<WallpaperItem | null>(null)
   const [lbStage, setLbStage] = useState(0)
 
+  const openLightbox = (wp: WallpaperItem, source: 'marquee' | 'grid') => {
+    trackEvent('web_wallpaper_preview', {
+      wallpaper_id: wp.id,
+      vol: wp.vol,
+      source,
+      lang
+    })
+    setLightboxWp(wp)
+  }
+
   const row1 = wallpapers.slice(0, 9)
   const row2 = wallpapers.slice(8)
 
@@ -136,7 +147,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
               <button
                 key={`r1-${wp.id}-${i}`}
                 type="button"
-                onClick={() => setLightboxWp(wp)}
+                onClick={() => openLightbox(wp, 'marquee')}
                 className="group relative h-[126px] w-[224px] shrink-0 overflow-hidden rounded-[14px] border border-white/10 bg-[#111] transition hover:border-white/35 sm:h-[152px] sm:w-[270px]"
               >
                 <img
@@ -157,7 +168,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
               <button
                 key={`r2-${wp.id}-${i}`}
                 type="button"
-                onClick={() => setLightboxWp(wp)}
+                onClick={() => openLightbox(wp, 'marquee')}
                 className="group relative h-[126px] w-[224px] shrink-0 overflow-hidden rounded-[14px] border border-white/10 bg-[#111] transition hover:border-white/35 sm:h-[152px] sm:w-[270px]"
               >
                 <img
@@ -217,7 +228,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
 
         <div className="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filtered.map((wp, i) => (
-            <WallpaperCard key={wp.id} wp={wp} index={i} onOpen={setLightboxWp} />
+            <WallpaperCard key={wp.id} wp={wp} index={i} onOpen={(item) => openLightbox(item, 'grid')} />
           ))}
 
           {/* Dynamic-span Xiaohongshu Wish Card — fills remaining row slots seamlessly on desktop & widescreen */}
@@ -280,6 +291,7 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                       href={XHS_URL}
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={() => trackEvent('web_social_click', { target: 'rednote', section: 'gallery', lang })}
                       className="btn-shine inline-flex items-center gap-1.5 rounded-full bg-[#ff2442] px-4 py-2 text-[12.5px] font-semibold text-white shadow-[0_8px_24px_rgba(255,36,66,0.35)] transition hover:-translate-y-0.5 hover:bg-[#ff3652]"
                     >
                       <span>{t('去小红书许愿', 'Open RedNote')}</span>
@@ -401,6 +413,14 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                     <a
                       href={DMG_URL}
                       download={DMG_FILENAME}
+                      onClick={() =>
+                        trackEvent('web_download_dmg', {
+                          section: 'lightbox',
+                          version: APP_VERSION,
+                          wallpaper_id: lightboxWp.id,
+                          lang
+                        })
+                      }
                       className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-4 py-2 text-[12.5px] font-medium text-white transition hover:bg-[#0077ed]"
                     >
                       <Download className="h-3.5 w-3.5" />
