@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T18:57:09+08:00",
+  "updatedAt": "2026-12-03T19:08:18+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -2333,6 +2333,116 @@
           "label": "午夜星海",
           "desc": "冷冽星河低悬夜空 · 繁星轻映静夜云海",
           "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol46_namtso_nyenchen_tanglha",
+      "vol": "Vol.46",
+      "title": "纳木错念青唐古拉",
+      "subtitle": "5 时段高原圣湖流转 · 从清晨微光到午夜星河",
+      "location": "中国 · 西藏当雄",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 11880629,
+      "heicFileName": "NamtsoNyenchenTanglha_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol46_namtso_nyenchen_tanglha/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol46_namtso_nyenchen_tanglha/NamtsoNyenchenTanglha_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "晨曦微光",
+          "desc": "冷粉微光轻抚雪峰 · 薄雾浮于静谧湖面",
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午天湖",
+          "desc": "高原澄澈晴空朗照 · 深蓝圣湖延展雪山",
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落金山",
+          "desc": "克制暖金斜映连绵雪岭 · 湖水归于沉静",
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调暮色",
+          "desc": "深靛天幕低垂圣湖 · 雪山轮廓静谧肃穆",
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "清澈高原繁星缀夜 · 湖面映出微光倒影",
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol47_biei_solitary_spruce",
+      "vol": "Vol.47",
+      "title": "美瑛雪原孤树",
+      "subtitle": "5 时段极简雪丘光影 · 从粉金晨雪到深靛星夜",
+      "location": "日本 · 北海道美瑛",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 9042568,
+      "heicFileName": "BieiSolitarySpruce_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol47_biei_solitary_spruce/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol47_biei_solitary_spruce/BieiSolitarySpruce_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "粉金晨雪",
+          "desc": "粉金晨雪微亮 · 淡粉天幕薄雾轻笼",
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "蓝白正午",
+          "desc": "冷白冬日晴雪 · 蓝白长空大面积留白",
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "暖杏斜阳",
+          "desc": "暖杏斜阳映雪坡 · 孤树拉出长长冷影",
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "钴蓝暮雪",
+          "desc": "钴蓝暮色沉降 · 雪丘化作冷调静谧轮廓",
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "深靛星夜",
+          "desc": "深靛冬夜星稀 · 月下雪原静谧深邃",
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_5.jpg?v=2560"
         }
       ]
     }
