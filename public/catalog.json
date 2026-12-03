@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:45:45+08:00",
+  "updatedAt": "2026-12-03T13:52:03+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1728,6 +1728,61 @@
           "label": "午夜极光",
           "desc": "北境星幕静悬夜空 · 淡雅极光轻映湖面",
           "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol35_shirakawago_winter_valley",
+      "vol": "Vol.35",
+      "title": "白川乡合掌村冬雪",
+      "subtitle": "5 时段山谷雪村光影 · 从晨雾茅屋到静谧雪夜星空",
+      "location": "日本 · 岐阜白川乡",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 15960958,
+      "heicFileName": "ShirakawagoWinterValley_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol35_shirakawago_winter_valley/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol35_shirakawago_winter_valley/ShirakawagoWinterValley_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "晨雾初雪",
+          "desc": "冷蓝晨雾漫过庄川 · 远山雪脊初染微光",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "冬日晴雪",
+          "desc": "柔白冬光铺满山谷 · 厚雪覆顶静谧开阔",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "暮色雪坡",
+          "desc": "残阳掠过西侧雪岭 · 茅屋檐下渐次亮灯",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调暖窗",
+          "desc": "深蓝暮色笼罩山谷 · 纸窗透出克制暖黄",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "雪夜星河",
+          "desc": "月色清冷星辰稀疏 · 整座雪村沉入静夜",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_5.jpg?v=2560"
         }
       ]
     }
