@@ -10,6 +10,7 @@ import {
   DMG_URL,
   RELEASES_URL,
   XHS_URL,
+  X_URL,
   getSolarPalette,
   type CatalogData,
   type SolarPalette,
@@ -218,13 +219,19 @@ export function App() {
               {t('常见问题', 'FAQ')}
             </a>
             <a
-              href={XHS_URL}
+              href={isEn ? X_URL : XHS_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackEvent('web_social_click', { target: 'rednote', section: 'nav', lang: isEn ? 'en' : 'zh' })}
+              onClick={() =>
+                trackEvent('web_social_click', {
+                  target: isEn ? 'x' : 'rednote',
+                  section: 'nav',
+                  lang: isEn ? 'en' : 'zh'
+                })
+              }
               className="hidden transition hover:text-white sm:inline"
             >
-              {t('小红书', 'RedNote')}
+              {t('小红书', 'X @4kbzapp')}
             </a>
             <button
               type="button"
@@ -394,15 +401,19 @@ export function App() {
                     {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
                   </a>
                   <a
-                    href={XHS_URL}
+                    href={isEn ? X_URL : XHS_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() =>
-                      trackEvent('web_social_click', { target: 'rednote', section: 'cta', lang: isEn ? 'en' : 'zh' })
+                      trackEvent('web_social_click', {
+                        target: isEn ? 'x' : 'rednote',
+                        section: 'cta',
+                        lang: isEn ? 'en' : 'zh'
+                      })
                     }
                     className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/[0.04] px-6 py-3.5 text-[15px] font-medium text-white transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10"
                   >
-                    {t('前往小红书许愿新壁纸', 'Request Wallpapers on RedNote')}
+                    {t('前往小红书许愿新壁纸', 'Follow @4kbzapp on X')}
                   </a>
                 </>
               )}
@@ -421,6 +432,17 @@ export function App() {
           </div>
           <div className="flex flex-wrap items-center gap-5 text-[#a1a1a6]">
             <a
+              href={X_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() =>
+                trackEvent('web_social_click', { target: 'x', section: 'footer', lang: isEn ? 'en' : 'zh' })
+              }
+              className="transition hover:text-white"
+            >
+              X @4kbzapp
+            </a>
+            <a
               href={XHS_URL}
               target="_blank"
               rel="noopener noreferrer"
@@ -431,9 +453,11 @@ export function App() {
             >
               {t('小红书 @4KBZ壁纸研究所', 'RedNote @4KBZ')}
             </a>
-            <button type="button" onClick={() => copyXhsId('footer')} className="transition hover:text-white">
-              {t('复制小红书号 6472745886', 'Copy ID: 6472745886')}
-            </button>
+            {!isEn && (
+              <button type="button" onClick={() => copyXhsId('footer')} className="transition hover:text-white">
+                复制小红书号 6472745886
+              </button>
+            )}
             <a href="./privacy.html" className="transition hover:text-white">
               {t('隐私政策', 'Privacy')}
             </a>

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, Copy, Download, X } from 'lucide-react'
-import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, formatMB, type WallpaperItem } from '../types'
+import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, formatMB, type WallpaperItem } from '../types'
 import {
   getLocalizedLocation,
   getLocalizedStageDesc,
@@ -270,12 +270,12 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                         {t('每周一 · 三 · 五 持续上新', 'New Releases Every Mon · Wed · Fri')}
                       </div>
                       <h3 className="text-[17px] font-semibold leading-snug tracking-[-0.02em] text-white sm:text-[19px]">
-                        {t('下一期想看哪片风景？来小红书许愿', 'Want a specific place next? Request it on RedNote')}
+                        {t('下一期想看哪片风景？来小红书许愿', 'Want a specific place next? Request it on X')}
                       </h3>
                       <p className="mt-1.5 max-w-[460px] text-[13px] leading-[1.58] text-[#a1a1a6]">
                         {isEn ? (
                           <>
-                            Follow <strong className="font-medium text-white/90">@4KBZ壁纸研究所</strong> (ID: 6472745886) and drop your favorite landmark in the comments — top picks become the next 4K solar wallpaper.
+                            Follow <strong className="font-medium text-white/90">@4kbzapp</strong> on X and reply with your favorite landmark — top picks become our next 4K solar wallpaper.
                           </>
                         ) : (
                           <>
@@ -288,23 +288,31 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
 
                   <div className="flex shrink-0 flex-wrap items-center gap-2">
                     <a
-                      href={XHS_URL}
+                      href={isEn ? X_URL : XHS_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      onClick={() => trackEvent('web_social_click', { target: 'rednote', section: 'gallery', lang })}
-                      className="btn-shine inline-flex items-center gap-1.5 rounded-full bg-[#ff2442] px-4 py-2 text-[12.5px] font-semibold text-white shadow-[0_8px_24px_rgba(255,36,66,0.35)] transition hover:-translate-y-0.5 hover:bg-[#ff3652]"
+                      onClick={() =>
+                        trackEvent('web_social_click', { target: isEn ? 'x' : 'rednote', section: 'gallery', lang })
+                      }
+                      className={`btn-shine inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[12.5px] font-semibold text-white transition hover:-translate-y-0.5 ${
+                        isEn
+                          ? 'bg-white/15 shadow-[0_8px_24px_rgba(255,255,255,0.12)] hover:bg-white/25'
+                          : 'bg-[#ff2442] shadow-[0_8px_24px_rgba(255,36,66,0.35)] hover:bg-[#ff3652]'
+                      }`}
                     >
-                      <span>{t('去小红书许愿', 'Open RedNote')}</span>
+                      <span>{t('去小红书许愿', 'Follow @4kbzapp on X')}</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
-                    <button
-                      type="button"
-                      onClick={onCopyXhsId}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-2 text-[12.5px] font-medium text-white/90 transition hover:border-white/30 hover:bg-white/12"
-                    >
-                      <Copy className="h-3.5 w-3.5" />
-                      <span>{t('复制账号', 'Copy ID')}</span>
-                    </button>
+                    {!isEn && (
+                      <button
+                        type="button"
+                        onClick={onCopyXhsId}
+                        className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-2 text-[12.5px] font-medium text-white/90 transition hover:border-white/30 hover:bg-white/12"
+                      >
+                        <Copy className="h-3.5 w-3.5" />
+                        <span>复制账号</span>
+                      </button>
+                    )}
                   </div>
                 </div>
               </motion.div>
