@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:08:18+08:00",
+  "updatedAt": "2026-12-03T19:22:47+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -2443,6 +2443,171 @@
           "label": "深靛星夜",
           "desc": "深靛冬夜星稀 · 月下雪原静谧深邃",
           "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol48_preikestolen_lysefjord",
+      "vol": "Vol.48",
+      "title": "吕瑟峡湾布道石",
+      "subtitle": "5 时段绝壁光影流转 · 从峡湾晨雾到午夜星河",
+      "location": "挪威 · 罗加兰郡",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 12182414,
+      "heicFileName": "PreikestolenLysefjord_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol48_preikestolen_lysefjord/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol48_preikestolen_lysefjord/PreikestolenLysefjord_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "峡湾晨雾",
+          "desc": "微光初现峡湾 · 乳白薄雾浮于水面",
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "冷调正午",
+          "desc": "冷峻晴空通透 · 绝壁岩理清晰冷冽",
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "斜阳掠壁",
+          "desc": "低斜暖光掠岩 · 深谷暗部沉静克制",
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调暮色",
+          "desc": "余晖褪去转冷 · 石板蓝水沉入暮色",
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星穹",
+          "desc": "墨蓝夜幕垂落 · 细碎星芒悬于峡谷",
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol49_horseshoe_bend_arizona",
+      "vol": "Vol.49",
+      "title": "亚利桑那马蹄湾",
+      "subtitle": "5 时段红岩大回环流转 · 从冷影峡谷到午夜星河",
+      "location": "美国 · 亚利桑那佩吉",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 13783098,
+      "heicFileName": "HorseshoeBendArizona_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol49_horseshoe_bend_arizona/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol49_horseshoe_bend_arizona/HorseshoeBendArizona_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "冷影初醒",
+          "desc": "东岸晨曦初露 · 幽深峡谷冷影未退",
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午红岩",
+          "desc": "通透日光直射 · 青绿河水环绕砂岩",
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落斜照",
+          "desc": "低斜暖光掠过 · 崖壁浮现红陶质感",
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调幽谷",
+          "desc": "暮色沉入崖底 · 紫灰岩层静谧过渡",
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "大回环静卧夜色 · 荒漠繁星悬于天际",
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol50_big_sur_bixby_bridge",
+      "vol": "Vol.50",
+      "title": "大瑟尔比克斯比桥",
+      "subtitle": "5 时段太平洋海岸光影 · 从清晨海雾到午夜星空",
+      "location": "美国 · 加利福尼亚",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 13275614,
+      "heicFileName": "BigSurBixbyBridge_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol50_big_sur_bixby_bridge/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol50_big_sur_bixby_bridge/BigSurBixbyBridge_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨海雾",
+          "desc": "海岸薄雾漫过峡谷 · 拱桥在微光中显现",
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴空",
+          "desc": "晴朗海天一线铺展 · 拱桥轮廓克制沉静",
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落余晖",
+          "desc": "西沉斜阳轻染桥身 · 海岸山岬笼入暖金",
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调暮色",
+          "desc": "暮色沉入深海沟壑 · 天际保留微弱冷光",
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星空",
+          "desc": "太平洋夜空星点微明 · 海崖桥影静谧安宁",
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_5.jpg?v=2560"
         }
       ]
     }
