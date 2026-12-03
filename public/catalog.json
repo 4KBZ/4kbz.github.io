@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:52:03+08:00",
+  "updatedAt": "2026-12-03T14:05:11+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1783,6 +1783,61 @@
           "label": "雪夜星河",
           "desc": "月色清冷星辰稀疏 · 整座雪村沉入静夜",
           "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol36_old_man_of_storr_skye",
+      "vol": "Vol.36",
+      "title": "斯凯岛老人峰",
+      "subtitle": "5 时段高地光影流转 · 从海峡晨雾到玄武岩星空",
+      "location": "英国 · 苏格兰斯凯岛",
+      "heroIndex": 0,
+      "stageCount": 5,
+      "fileSizeBytes": 12657151,
+      "heicFileName": "OldManOfStorrSkye_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol36_old_man_of_storr_skye/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol36_old_man_of_storr_skye/OldManOfStorrSkye_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "晨雾初破",
+          "desc": "拉赛海峡海雾轻笼 · 晨光初染玄武岩柱",
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午天光",
+          "desc": "高地流云漫过脊线 · 苔原与石柱静默对峙",
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "暮色余晖",
+          "desc": "斜阳隐入西侧断崖 · 远海流云微染暖灰",
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调时刻",
+          "desc": "蓝调暮色沉入海峡 · 孤峭岩群渐化剪影",
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "静谧午夜",
+          "desc": "夜云微散星光低垂 · 玄武岩柱静立海风",
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_5.jpg?v=2560"
         }
       ]
     }
