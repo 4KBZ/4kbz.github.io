@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T10:18:41+08:00",
+  "updatedAt": "2026-12-03T13:45:45+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1673,6 +1673,61 @@
           "label": "午夜星河",
           "desc": "南半球暗夜繁星低垂 · 冰川剪影静卧星幕下",
           "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol34_kirkjufell_kirkjufellsfoss",
+      "vol": "Vol.34",
+      "title": "冰岛教堂山瀑布",
+      "subtitle": "5 时段斯奈山光影流转 · 从清晨薄雾双瀑到午夜极光",
+      "location": "冰岛 · 斯奈山半岛",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 12067074,
+      "heicFileName": "KirkjufellKirkjufellsfoss_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/KirkjufellKirkjufellsfoss_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨薄雾",
+          "desc": "海岸薄雾漫过溪谷 · 晨光轻拂孤峰侧脊",
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午冷调",
+          "desc": "北欧阴晴冷调通透 · 双层白瀑映衬玄武岩",
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落暖霞",
+          "desc": "低垂暖霞轻染云际 · 孤峰草甸泛起柔光",
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调暮色",
+          "desc": "深靛暮色笼罩峡湾 · 暗岩双瀑泛出微白",
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜极光",
+          "desc": "北境星幕静悬夜空 · 淡雅极光轻映湖面",
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_5.jpg?v=2560"
         }
       ]
     }
