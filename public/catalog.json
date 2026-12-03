@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:10:47+08:00",
+  "updatedAt": "2026-12-03T15:54:16+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1893,6 +1893,336 @@
           "label": "午夜星影",
           "desc": "星影轻落静水曲面 · 夜雾沉入深邃山谷",
           "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol38_deadvlei_namib_desert",
+      "vol": "Vol.38",
+      "title": "纳米比亚死亡谷",
+      "subtitle": "5 时段红沙丘光影流转 · 从晨曦斜影到沙漠星夜",
+      "location": "纳米比亚 · 索苏斯弗莱",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 11777766,
+      "heicFileName": "DeadvleiNamibDesert_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol38_deadvlei_namib_desert/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol38_deadvlei_namib_desert/DeadvleiNamibDesert_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "沙脊晨曦",
+          "desc": "晨光斜照高大沙脊 · 盐碱滩仍沉睡于冷影",
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午白昼",
+          "desc": "高阳照亮白盐盘 · 枯树投下利落几何短影",
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "暮色斜影",
+          "desc": "夕阳斜拉枯木长影 · 沙脊明暗锐利分割",
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "沙海蓝调",
+          "desc": "暮色染蓝白盐盘 · 沙丘沉入柔和暗调",
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星穹",
+          "desc": "沙漠暗夜星河微垂 · 枯木静立静谧沙海",
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol39_moraine_lake_ten_peaks",
+      "vol": "Vol.39",
+      "title": "梦莲湖十峰谷",
+      "subtitle": "5 时段落基山冰湖光影流转 · 从十峰晨光到午夜星穹",
+      "location": "加拿大 · 班夫国家公园",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 12655197,
+      "heicFileName": "MoraineLakeTenPeaks_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol39_moraine_lake_ten_peaks/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol39_moraine_lake_ten_peaks/MoraineLakeTenPeaks_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "十峰晨曦",
+          "desc": "微粉晨光轻拂峰顶 · 冰湖微雾静谧",
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "冰湖正午",
+          "desc": "高空日光倾泻 · 冰川岩粉湖面如镜",
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "晚霞余晖",
+          "desc": "暖金余晖擦过山脊 · 深谷渐入暮色",
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "静谧蓝调",
+          "desc": "冷冽暮蓝漫过山谷 · 镜湖倒影沉静",
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "星河午夜",
+          "desc": "星穹悬于十峰之上 · 暗夜静水无波",
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol40_lenggacuo_mount_gongga",
+      "vol": "Vol.40",
+      "title": "冷嘎措贡嘎雪山",
+      "subtitle": "5 时段高原海子光影 · 从破晓微光到午夜星河倒影",
+      "location": "中国 · 四川甘孜",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 10723299,
+      "heicFileName": "LenggacuoMountGongga_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol40_lenggacuo_mount_gongga/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol40_lenggacuo_mount_gongga/LenggacuoMountGongga_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "高原破晓",
+          "desc": "破晓冷光漫过雪脊 · 平静海子倒映峰影",
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "晴空正午",
+          "desc": "正午高原日光清朗 · 深蓝海子倒映主峰",
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日照金山",
+          "desc": "斜阳轻染西坡雪壁 · 海子映出克制金光",
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调暮色",
+          "desc": "暮蓝漫过高原海子 · 雪山静映深邃冷调",
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "高原繁星悬于雪巅 · 静水微映清冷星影",
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol41_como_bellagio",
+      "vol": "Vol.41",
+      "title": "科莫湖贝拉焦",
+      "subtitle": "5 时段科莫湖湾光影 · 从破晓薄雾到午夜星灯",
+      "location": "意大利 · 伦巴第大区",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 11827661,
+      "heicFileName": "ComoBellagio_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol41_como_bellagio/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol41_como_bellagio/ComoBellagio_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "破晓晨雾",
+          "desc": "破晓薄雾漫湖湾 · 柏树半岛初醒",
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴空",
+          "desc": "正午天光落湖湾 · 远山柏影清朗",
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落斜晖",
+          "desc": "日落斜照染暖岸 · 长影覆于静水湾",
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调时刻",
+          "desc": "蓝调暮色沉山谷 · 远岸微灯映静湖",
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "desc": "午夜星尘垂湖湾 · 岸线暖灯入水影",
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol42_hemu_snow_village",
+      "vol": "Vol.42",
+      "title": "阿勒泰禾木雪村",
+      "subtitle": "5 时段雪谷光影流转 · 从哈登晨雾炊烟到雪夜星空",
+      "location": "中国 · 新疆阿勒泰",
+      "heroIndex": 0,
+      "stageCount": 5,
+      "fileSizeBytes": 15348006,
+      "heicFileName": "HemuSnowVillage_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol42_hemu_snow_village/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol42_hemu_snow_village/HemuSnowVillage_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "晨雾炊烟",
+          "desc": "薄雾漫过白桦雪谷 · 袅袅炊烟初起",
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "晴雪正午",
+          "desc": "冬日暖阳轻覆雪坡 · 原木屋群错落",
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "暮雪余晖",
+          "desc": "斜阳染暖远山雪脊 · 河谷渐入微阴",
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调雪村",
+          "desc": "暮色沉入静谧雪原 · 零星微灯初亮",
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "星夜雪谷",
+          "desc": "午夜雪谷寂静无声 · 微灯遥映寒星",
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol43_lauterbrunnen_valley",
+      "vol": "Vol.43",
+      "title": "劳特布龙嫩瀑布谷",
+      "subtitle": "5 时段峡谷光影流转 · 从晨雾飞瀑到午夜星河",
+      "location": "瑞士 · 伯尔尼高地",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 12897186,
+      "heicFileName": "LauterbrunnenValley_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol43_lauterbrunnen_valley/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol43_lauterbrunnen_valley/LauterbrunnenValley_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "拂晓晨雾",
+          "desc": "轻雾漫过U型谷底 · 远峰初染淡粉晨曦",
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午晴空",
+          "desc": "天光垂落绝壁飞瀑 · 冰川雪岭层次分明",
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落余晖",
+          "desc": "夕照轻抚阿尔卑斯雪峰 · 深谷渐沉冷影",
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调微光",
+          "desc": "深青暮色笼罩峭壁 · 谷底木屋点亮微灯",
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "繁星静悬冰川绝壁 · 幽谷零星暖光入梦",
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_5.jpg?v=2560"
         }
       ]
     }
