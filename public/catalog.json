@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T15:54:16+08:00",
+  "updatedAt": "2026-12-03T18:57:09+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -2223,6 +2223,116 @@
           "label": "午夜星河",
           "desc": "繁星静悬冰川绝壁 · 幽谷零星暖光入梦",
           "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol44_milford_sound_mitre_peak",
+      "vol": "Vol.44",
+      "title": "米尔福德峡湾",
+      "subtitle": "5 时段教冠峰水影流转 · 从清晨薄雾到午夜星河",
+      "location": "新西兰 · 峡湾国家公园",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 10561740,
+      "heicFileName": "MilfordSoundMitrePeak_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol44_milford_sound_mitre_peak/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol44_milford_sound_mitre_peak/MilfordSoundMitrePeak_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨薄雾",
+          "desc": "微凉晨光轻拂峭壁 · 峡湾薄雾缭绕水面",
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "冷调正午",
+          "desc": "清冽日光洒向岩壁 · 深蓝水面静谧倒影",
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "柔和日落",
+          "desc": "低斜暖金轻染峰顶 · 峡湾水面微泛余晖",
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "静谧蓝调",
+          "desc": "天光渐沉深靛笼罩 · 山影水色融为一体",
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "南半球微弱星光初现 · 静水夜幕克制幽深",
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol45_huangshan_winter_clouds",
+      "vol": "Vol.45",
+      "title": "黄山冬雪云海",
+      "subtitle": "5 时段冬雪云海流转 · 从破晓霞光到午夜繁星",
+      "location": "中国 · 安徽黄山",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 11883388,
+      "heicFileName": "HuangshanWinterClouds_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol45_huangshan_winter_clouds/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol45_huangshan_winter_clouds/HuangshanWinterClouds_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "破晓初染",
+          "desc": "晨曦微露轻染云海 · 苍松峰林初醒",
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午水墨",
+          "desc": "淡青天光铺展群峰 · 云海如墨画长卷",
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落琥珀",
+          "desc": "低斜暖光掠过雪脊 · 云涛泛起克制琥珀",
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调灰青",
+          "desc": "暮色退入深灰冷青 · 峰林沉入静谧剪影",
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星海",
+          "desc": "冷冽星河低悬夜空 · 繁星轻映静夜云海",
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_5.jpg?v=2560"
         }
       ]
     }
