@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T09:26:34+08:00",
+  "updatedAt": "2026-12-03T10:18:41+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1618,6 +1618,61 @@
           "label": "午夜星河",
           "desc": "银河横亘深邃夜空 · 星光勾勒雪峰轮廓",
           "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol33_torres_del_paine_pehoe",
+      "vol": "Vol.33",
+      "title": "百内角峰佩霍埃湖",
+      "subtitle": "5 时段冰湖光影流转 · 从角峰晨曦到南半球午夜星河",
+      "location": "智利 · 巴塔哥尼亚百内",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 11967823,
+      "heicFileName": "TorresDelPainePehoe_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol33_torres_del_paine_pehoe/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol33_torres_del_paine_pehoe/TorresDelPainePehoe_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "破晓晨曦",
+          "desc": "低斜暖光轻染花岗岩尖顶 · 冰湖薄雾轻浮",
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午澄明",
+          "desc": "高纬柔光勾勒黑白角峰 · 静谧冰川蓝湖面",
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落余晖",
+          "desc": "斜阳铺洒岩壁暖调琥珀 · 荚状云隐现微红",
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "暮色蓝调",
+          "desc": "深沉钴蓝漫过百内山脊 · 湖水归于冷寂静默",
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "南半球暗夜繁星低垂 · 冰川剪影静卧星幕下",
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_5.jpg?v=2560"
         }
       ]
     }
