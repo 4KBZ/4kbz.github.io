@@ -57,7 +57,10 @@ export const WALLPAPER_EN_MAP: Record<string, WallpaperEnMeta> = {
   vol44_milford_sound_mitre_peak: { title: 'Milford Sound', location: 'New Zealand · Fiordland' },
   vol45_huangshan_winter_clouds: { title: 'Huangshan Sea of Clouds', location: 'China · Anhui' },
   vol46_namtso_nyenchen_tanglha: { title: 'Namtso & Nyenchen Tanglha', location: 'China · Tibet' },
-  vol47_biei_solitary_spruce: { title: 'Biei Solitary Spruce', location: 'Japan · Hokkaido' }
+  vol47_biei_solitary_spruce: { title: 'Biei Solitary Spruce', location: 'Japan · Hokkaido' },
+  vol48_preikestolen_lysefjord: { title: 'Preikestolen & Lysefjord', location: 'Norway · Rogaland' },
+  vol49_horseshoe_bend_arizona: { title: 'Horseshoe Bend', location: 'USA · Page, Arizona' },
+  vol50_big_sur_bixby_bridge: { title: 'Bixby Creek Bridge', location: 'USA · Big Sur, California' }
 }
 
 function titleFromSlug(id: string): string {

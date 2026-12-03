@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T22:13:46+08:00",
+  "updatedAt": "2026-12-04T07:27:18+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.3.0",
   "downloadPageURL": "https://4kbz.github.io",
@@ -24,7 +24,9 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "粉蓝朝霞映雪峰 · 低饱和护眼",
-          "previewURL": "wallpapers/vol01_lofoten/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol01_lofoten/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -32,7 +34,9 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "冰蓝海面镜面雪山 · 通透清爽",
-          "previewURL": "wallpapers/vol01_lofoten/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol01_lofoten/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -40,7 +44,9 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "粉橙火烧云倒映峡湾 · 温柔治愈",
-          "previewURL": "wallpapers/vol01_lofoten/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol01_lofoten/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -48,7 +54,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "深蓝暮色 · 渔村木屋暖灯点亮",
-          "previewURL": "wallpapers/vol01_lofoten/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol01_lofoten/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -56,9 +64,14 @@
           "hour": 0.0,
           "label": "午夜极光",
           "desc": "漫天绿极光与峡湾星辉倒影",
-          "previewURL": "wallpapers/vol01_lofoten/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol01_lofoten/preview_5.jpg?v=2560",
+          "labelEn": "Midnight Aurora",
+          "descEn": "Soft green aurora over tranquil midnight horizon · Eye-friendly dark palette"
         }
-      ]
+      ],
+      "titleEn": "Lofoten Fjord",
+      "locationEn": "Norway · Lofoten Islands",
+      "subtitleEn": "5 solar stages · From alpine dawn to midnight aurora"
     },
     {
       "id": "vol02_tekapo",
@@ -79,7 +92,9 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "粉紫朝霞映雪峰 · 石墙教堂沐浴晨曦",
-          "previewURL": "wallpapers/vol02_tekapo/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol02_tekapo/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -87,7 +102,9 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "冰蓝湖水配洁白雪山 · 通透清爽护眼",
-          "previewURL": "wallpapers/vol02_tekapo/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol02_tekapo/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -95,7 +112,9 @@
           "hour": 18.5,
           "label": "玫瑰晚霞",
           "desc": "粉橙霞光晕染湖面 · 温柔治愈暮色",
-          "previewURL": "wallpapers/vol02_tekapo/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol02_tekapo/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -103,7 +122,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧宝蓝夜色 · 教堂窗棂点亮暖光",
-          "previewURL": "wallpapers/vol02_tekapo/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol02_tekapo/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -111,9 +132,14 @@
           "hour": 0.0,
           "label": "银河星空",
           "desc": "璀璨南半球银河横跨教堂 · 星辉落湖",
-          "previewURL": "wallpapers/vol02_tekapo/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol02_tekapo/preview_5.jpg?v=2560",
+          "labelEn": "Milky Way",
+          "descEn": "Quiet Milky Way arch in deep midnight darkness · Calibrated for late-night focus"
         }
-      ]
+      ],
+      "titleEn": "Lake Tekapo Church",
+      "locationEn": "New Zealand · South Island",
+      "subtitleEn": "5 solar stages · From glacial snowpeaks to southern Milky Way"
     },
     {
       "id": "vol03_uyuni",
@@ -134,7 +160,9 @@
           "hour": 6.5,
           "label": "粉雾清晨",
           "desc": "低饱和粉蓝朝霞 · 盐沼六边形肌理柔光",
-          "previewURL": "wallpapers/vol03_uyuni/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol03_uyuni/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -142,7 +170,9 @@
           "hour": 12.0,
           "label": "镜面正午",
           "desc": "湛蓝晴空与云海倒映 · 通透治愈无压迫",
-          "previewURL": "wallpapers/vol03_uyuni/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol03_uyuni/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -150,7 +180,9 @@
           "hour": 18.5,
           "label": "熔金晚霞",
           "desc": "炽热火烧云上下对称 · 天地如镜面画卷",
-          "previewURL": "wallpapers/vol03_uyuni/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol03_uyuni/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -158,7 +190,9 @@
           "hour": 20.5,
           "label": "静谧蓝调",
           "desc": "深蓝渐层水天一线 · 极简克制护眼",
-          "previewURL": "wallpapers/vol03_uyuni/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol03_uyuni/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -166,9 +200,14 @@
           "hour": 0.0,
           "label": "镜像银河",
           "desc": "漫天银河倒映盐湖 · 宛如置身星海中心",
-          "previewURL": "wallpapers/vol03_uyuni/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol03_uyuni/preview_5.jpg?v=2560",
+          "labelEn": "Milky Way",
+          "descEn": "Quiet Milky Way arch in deep midnight darkness · Calibrated for late-night focus"
         }
-      ]
+      ],
+      "titleEn": "Salar de Uyuni Mirror",
+      "locationEn": "Bolivia · Uyuni Salt Flats",
+      "subtitleEn": "5 solar stages · From misty salt flats to mirrored starlight"
     },
     {
       "id": "vol04_iceland",
@@ -189,7 +228,9 @@
           "hour": 6.5,
           "label": "晨曦微光",
           "desc": "柔粉朝霞洒向绿草孤岛 · 白屋静静苏醒",
-          "previewURL": "wallpapers/vol04_iceland/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol04_iceland/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -197,7 +238,9 @@
           "hour": 12.0,
           "label": "碧海正午",
           "desc": "深蓝北大西洋托起翡翠孤岛 · 清新耐看",
-          "previewURL": "wallpapers/vol04_iceland/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol04_iceland/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -205,7 +248,9 @@
           "hour": 18.5,
           "label": "落日熔金",
           "desc": "粉橙余晖染红海面 · 暖光勾勒悬崖草坡",
-          "previewURL": "wallpapers/vol04_iceland/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol04_iceland/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -213,7 +258,9 @@
           "hour": 20.5,
           "label": "冰蓝暮色",
           "desc": "海雾与暮色交融 · 远离喧嚣的孤独美学",
-          "previewURL": "wallpapers/vol04_iceland/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol04_iceland/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -221,9 +268,14 @@
           "hour": 0.0,
           "label": "极光孤岛",
           "desc": "翡翠绿极光划破孤岛夜空 · 氛围感拉满",
-          "previewURL": "wallpapers/vol04_iceland/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol04_iceland/preview_5.jpg?v=2560",
+          "labelEn": "Midnight Aurora",
+          "descEn": "Soft green aurora over tranquil midnight horizon · Eye-friendly dark palette"
         }
-      ]
+      ],
+      "titleEn": "Iceland Sea Island",
+      "locationEn": "Iceland · North Atlantic",
+      "subtitleEn": "5 solar stages · From Nordic dawn mist to tranquil midnight"
     },
     {
       "id": "vol05_fuji",
@@ -244,7 +296,9 @@
           "hour": 6.5,
           "label": "粉金晨曦",
           "desc": "第一缕粉金朝霞轻吻雪顶 · 晨雾氤氲湖面",
-          "previewURL": "wallpapers/vol05_fuji/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol05_fuji/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -252,7 +306,9 @@
           "hour": 12.0,
           "label": "晴空正午",
           "desc": "湛蓝天空与对称雪峰倒影 · 清爽通透",
-          "previewURL": "wallpapers/vol05_fuji/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol05_fuji/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -260,7 +316,9 @@
           "hour": 18.5,
           "label": "晚霞倒影",
           "desc": "绯红火烧云铺满云海 · 湖面完整复刻剪影",
-          "previewURL": "wallpapers/vol05_fuji/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol05_fuji/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -268,7 +326,9 @@
           "hour": 20.5,
           "label": "静谧蓝调",
           "desc": "低饱和靛蓝暮色笼罩湖面 · 克制且护眼",
-          "previewURL": "wallpapers/vol05_fuji/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol05_fuji/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -276,9 +336,14 @@
           "hour": 0.0,
           "label": "星夜雪峰",
           "desc": "微光星河与静谧暗夜倒影 · 深夜专注首选",
-          "previewURL": "wallpapers/vol05_fuji/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol05_fuji/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Mount Fuji Reflection",
+      "locationEn": "Japan · Lake Kawaguchi",
+      "subtitleEn": "5 solar stages · From rose-gold sunrise to starry lake reflection"
     },
     {
       "id": "vol06_matterhorn",
@@ -299,7 +364,9 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "低饱和晨曦微光 · 柔和护眼",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -307,7 +374,9 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "通透明亮光影 · 清爽耐看",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -315,7 +384,9 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "暖调火烧云余晖 · 温柔治愈",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -323,7 +394,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧深蓝暮色 · 克制高级",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -331,9 +404,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜微光氛围 · 深夜专注",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol06_matterhorn/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Matterhorn Peak",
+      "locationEn": "Switzerland · Zermatt",
+      "subtitleEn": "5 solar stages · From first alpenglow to midnight starlight"
     },
     {
       "id": "vol07_monument",
@@ -354,7 +432,9 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "低饱和晨曦微光 · 柔和护眼",
-          "previewURL": "wallpapers/vol07_monument/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol07_monument/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -362,7 +442,9 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "通透明亮光影 · 清爽耐看",
-          "previewURL": "wallpapers/vol07_monument/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol07_monument/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -370,7 +452,9 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "暖调火烧云余晖 · 温柔治愈",
-          "previewURL": "wallpapers/vol07_monument/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol07_monument/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -378,7 +462,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧深蓝暮色 · 克制高级",
-          "previewURL": "wallpapers/vol07_monument/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol07_monument/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -386,9 +472,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜微光氛围 · 深夜专注",
-          "previewURL": "wallpapers/vol07_monument/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol07_monument/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Monument Valley",
+      "locationEn": "USA · Colorado Plateau",
+      "subtitleEn": "5 solar stages · From desert dawn to red-rock Milky Way"
     },
     {
       "id": "vol08_faroe",
@@ -409,7 +500,9 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "低饱和晨曦微光 · 柔和护眼",
-          "previewURL": "wallpapers/vol08_faroe/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol08_faroe/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -417,7 +510,9 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "通透明亮光影 · 清爽耐看",
-          "previewURL": "wallpapers/vol08_faroe/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol08_faroe/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -425,7 +520,9 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "暖调火烧云余晖 · 温柔治愈",
-          "previewURL": "wallpapers/vol08_faroe/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol08_faroe/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -433,7 +530,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧深蓝暮色 · 克制高级",
-          "previewURL": "wallpapers/vol08_faroe/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol08_faroe/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -441,9 +540,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜微光氛围 · 深夜专注",
-          "previewURL": "wallpapers/vol08_faroe/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol08_faroe/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Faroe Islands Lighthouse",
+      "locationEn": "Denmark · Faroe Islands",
+      "subtitleEn": "5 solar stages · From sea-cliff mist to glowing twilight beacon"
     },
     {
       "id": "vol09_snowlake",
@@ -464,7 +568,9 @@
           "hour": 6.5,
           "label": "清晨柔光",
           "desc": "低饱和晨曦微光 · 柔和护眼",
-          "previewURL": "wallpapers/vol09_snowlake/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol09_snowlake/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -472,7 +578,9 @@
           "hour": 12.0,
           "label": "澄澈正午",
           "desc": "通透明亮光影 · 清爽耐看",
-          "previewURL": "wallpapers/vol09_snowlake/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol09_snowlake/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -480,7 +588,9 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "暖调火烧云余晖 · 温柔治愈",
-          "previewURL": "wallpapers/vol09_snowlake/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol09_snowlake/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -488,7 +598,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "静谧深蓝暮色 · 克制高级",
-          "previewURL": "wallpapers/vol09_snowlake/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol09_snowlake/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -496,9 +608,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜微光氛围 · 深夜专注",
-          "previewURL": "wallpapers/vol09_snowlake/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol09_snowlake/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Alpine Glacial Lake",
+      "locationEn": "Alps · High Mountain Lake",
+      "subtitleEn": "5 solar stages · From rose-gold snowpeaks to starry ice lake"
     },
     {
       "id": "vol10_changbai",
@@ -519,7 +636,9 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol10_changbai/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol10_changbai/preview_1.jpg?v=2560",
+          "labelEn": "Soft Daylight",
+          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
         },
         {
           "index": 1,
@@ -527,7 +646,9 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol10_changbai/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol10_changbai/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -535,9 +656,14 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol10_changbai/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol10_changbai/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Changbai Heaven Lake",
+      "locationEn": "China · Jilin",
+      "subtitleEn": "3 solar stages · From crisp snowpeaks to quiet starry night"
     },
     {
       "id": "vol11_guilin",
@@ -558,7 +684,9 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol11_guilin/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol11_guilin/preview_1.jpg?v=2560",
+          "labelEn": "Soft Daylight",
+          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
         },
         {
           "index": 1,
@@ -566,7 +694,9 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol11_guilin/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol11_guilin/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -574,9 +704,14 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol11_guilin/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol11_guilin/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Misty Li River",
+      "locationEn": "China · Guilin, Guangxi",
+      "subtitleEn": "3 solar stages · From ink-wash karst mist to tranquil night"
     },
     {
       "id": "vol12_yosemite",
@@ -597,7 +732,9 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol12_yosemite/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol12_yosemite/preview_1.jpg?v=2560",
+          "labelEn": "Soft Daylight",
+          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
         },
         {
           "index": 1,
@@ -605,7 +742,9 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol12_yosemite/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol12_yosemite/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -613,9 +752,14 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol12_yosemite/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol12_yosemite/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Yosemite Valley",
+      "locationEn": "USA · California",
+      "subtitleEn": "3 solar stages · From granite daylight to moonlit valley"
     },
     {
       "id": "vol13_funes",
@@ -636,7 +780,9 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol13_funes/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol13_funes/preview_1.jpg?v=2560",
+          "labelEn": "Soft Daylight",
+          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
         },
         {
           "index": 1,
@@ -644,7 +790,9 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol13_funes/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol13_funes/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -652,9 +800,14 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol13_funes/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol13_funes/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Val di Funes",
+      "locationEn": "Italy · South Tyrol",
+      "subtitleEn": "3 solar stages · From alpine meadows to quiet Dolomites dusk"
     },
     {
       "id": "vol14_seceda",
@@ -675,7 +828,9 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol14_seceda/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol14_seceda/preview_1.jpg?v=2560",
+          "labelEn": "Soft Daylight",
+          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
         },
         {
           "index": 1,
@@ -683,7 +838,9 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol14_seceda/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol14_seceda/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -691,9 +848,14 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol14_seceda/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol14_seceda/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Seceda Ridgeline",
+      "locationEn": "Italy · Dolomites",
+      "subtitleEn": "3 solar stages · From sharp limestone peaks to starry ridge"
     },
     {
       "id": "vol15_baikal",
@@ -714,7 +876,9 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol15_baikal/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol15_baikal/preview_1.jpg?v=2560",
+          "labelEn": "Soft Daylight",
+          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
         },
         {
           "index": 1,
@@ -722,7 +886,9 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol15_baikal/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol15_baikal/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -730,9 +896,14 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol15_baikal/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol15_baikal/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Lake Baikal Blue Ice",
+      "locationEn": "Russia · Siberia",
+      "subtitleEn": "3 solar stages · From turquoise frozen cracks to polar night"
     },
     {
       "id": "vol16_freycinet",
@@ -753,7 +924,9 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol16_freycinet/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol16_freycinet/preview_1.jpg?v=2560",
+          "labelEn": "Soft Daylight",
+          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
         },
         {
           "index": 1,
@@ -761,7 +934,9 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol16_freycinet/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol16_freycinet/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -769,9 +944,14 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol16_freycinet/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol16_freycinet/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Freycinet Coast",
+      "locationEn": "Australia · Tasmania",
+      "subtitleEn": "3 solar stages · From quiet bay daylight to coastal night"
     },
     {
       "id": "vol17_bromo",
@@ -792,7 +972,9 @@
           "hour": 9.0,
           "label": "柔光白天",
           "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol17_bromo/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol17_bromo/preview_1.jpg?v=2560",
+          "labelEn": "Soft Daylight",
+          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
         },
         {
           "index": 1,
@@ -800,7 +982,9 @@
           "hour": 18.0,
           "label": "傍晚晚霞",
           "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol17_bromo/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol17_bromo/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -808,9 +992,14 @@
           "hour": 22.5,
           "label": "写实暗夜",
           "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol17_bromo/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol17_bromo/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Mount Bromo",
+      "locationEn": "Indonesia · East Java",
+      "subtitleEn": "3 solar stages · From volcanic caldera mist to starry ridge"
     },
     {
       "id": "vol18_tongma",
@@ -831,7 +1020,9 @@
           "hour": 6.5,
           "label": "水墨晨雾",
           "desc": "平流雾漫林梢 · 现实版宋画意境",
-          "previewURL": "wallpapers/vol18_tongma/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol18_tongma/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -839,7 +1030,9 @@
           "hour": 18.0,
           "label": "霞光金雾",
           "desc": "落日余晖染云海 · 徽派屋脊微光",
-          "previewURL": "wallpapers/vol18_tongma/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol18_tongma/preview_2.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 2,
@@ -847,9 +1040,14 @@
           "hour": 22.5,
           "label": "星夜雾海",
           "desc": "月色银蓝雾堤 · 车灯与璀璨星河",
-          "previewURL": "wallpapers/vol18_tongma/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol18_tongma/preview_3.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Tongma River Dike",
+      "locationEn": "China · Anqing, Anhui",
+      "subtitleEn": "3 solar stages · From riverfront calm to warm evening glow"
     },
     {
       "id": "vol19_blacksand",
@@ -870,7 +1068,9 @@
           "hour": 6.5,
           "label": "清晨微曦",
           "desc": "低潮平行细浪 · 淡香槟金与海面薄雾",
-          "previewURL": "wallpapers/vol19_blacksand/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol19_blacksand/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -878,7 +1078,9 @@
           "hour": 12.0,
           "label": "北欧柔光",
           "desc": "清冷冰灰蓝天 · 舒展扇形白浪镜面沙",
-          "previewURL": "wallpapers/vol19_blacksand/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol19_blacksand/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -886,7 +1088,9 @@
           "hour": 18.5,
           "label": "暮色晚霞",
           "desc": "珊瑚粉金火烧云 · 傍晚三层涌浪倒影",
-          "previewURL": "wallpapers/vol19_blacksand/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol19_blacksand/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -894,7 +1098,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "极静深靛蓝暮色 · 微慢门丝缎柔浪",
-          "previewURL": "wallpapers/vol19_blacksand/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol19_blacksand/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -902,9 +1108,14 @@
           "hour": 0.0,
           "label": "午夜极光",
           "desc": "长曝光薄雾轻浪 · 翡翠极光黑沙倒影",
-          "previewURL": "wallpapers/vol19_blacksand/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol19_blacksand/preview_5.jpg?v=2560",
+          "labelEn": "Midnight Aurora",
+          "descEn": "Soft green aurora over tranquil midnight horizon · Eye-friendly dark palette"
         }
-      ]
+      ],
+      "titleEn": "Reynisfjara Black Sand",
+      "locationEn": "Iceland · Vík",
+      "subtitleEn": "5 solar stages · From tidal morning mist to midnight aurora"
     },
     {
       "id": "vol20_aranya",
@@ -925,7 +1136,9 @@
           "hour": 6.5,
           "label": "海上破晓",
           "desc": "淡粉橘海面晨曦 · 轻浪柔光微亮",
-          "previewURL": "wallpapers/vol20_aranya/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol20_aranya/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -933,7 +1146,9 @@
           "hour": 12.0,
           "label": "海风柔光",
           "desc": "淡蓝晴空与风纹沙滩 · 清爽低饱和",
-          "previewURL": "wallpapers/vol20_aranya/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol20_aranya/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -941,7 +1156,9 @@
           "hour": 18.5,
           "label": "橘粉晚霞",
           "desc": "珊瑚粉金海天余晖 · 暖阳漫过沙丘",
-          "previewURL": "wallpapers/vol20_aranya/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol20_aranya/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -949,7 +1166,9 @@
           "hour": 20.5,
           "label": "蓝调暖灯",
           "desc": "深靛暮色海平线 · 礼堂暖光初亮",
-          "previewURL": "wallpapers/vol20_aranya/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol20_aranya/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -957,9 +1176,14 @@
           "hour": 0.0,
           "label": "午夜星海",
           "desc": "静谧暗夜微光银河 · 守望海边暖灯",
-          "previewURL": "wallpapers/vol20_aranya/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol20_aranya/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Aranya Seashore Chapel",
+      "locationEn": "China · Qinhuangdao",
+      "subtitleEn": "5 solar stages · From ocean daybreak to starlit coastal beacon"
     },
     {
       "id": "vol21_henningsvaer_stadion",
@@ -980,7 +1204,9 @@
           "hour": 6.5,
           "label": "海雾晨曦",
           "desc": "海雾轻漫礁石 · 浅粉晨光抚过绿茵",
-          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -988,7 +1214,9 @@
           "hour": 12.0,
           "label": "晴空正午",
           "desc": "清朗正午日光 · 翠绿孤岛映衬雪峰",
-          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -996,7 +1224,9 @@
           "hour": 18.5,
           "label": "金辉暮色",
           "desc": "落日染金雪岭 · 四角泛光灯初亮",
-          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1004,7 +1234,9 @@
           "hour": 20.5,
           "label": "泛光蓝调",
           "desc": "钴蓝海天暮色 · 泛光映亮海上绿茵",
-          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1012,9 +1244,14 @@
           "hour": 0.0,
           "label": "静谧极光",
           "desc": "球场熄灯入静 · 极光星影落入深海",
-          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol21_henningsvaer_stadion/preview_5.jpg?v=2560",
+          "labelEn": "Midnight Aurora",
+          "descEn": "Soft green aurora over tranquil midnight horizon · Eye-friendly dark palette"
         }
-      ]
+      ],
+      "titleEn": "Henningsvær Stadion",
+      "locationEn": "Norway · Lofoten Islands",
+      "subtitleEn": "5 solar stages · From Arctic harbor dawn to midnight lights"
     },
     {
       "id": "vol22_el_capitan",
@@ -1035,7 +1272,9 @@
           "hour": 6.5,
           "label": "清晨曦照",
           "desc": "东侧黎明壁初染金辉 · 河谷薄雾轻笼松林",
-          "previewURL": "wallpapers/vol22_el_capitan/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol22_el_capitan/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1043,7 +1282,9 @@
           "hour": 12.0,
           "label": "正午晴壁",
           "desc": "垂直岩面纹理锐利 · 默塞德河澄澈倒映绝壁",
-          "previewURL": "wallpapers/vol22_el_capitan/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol22_el_capitan/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1051,7 +1292,9 @@
           "hour": 18.5,
           "label": "日落红岩",
           "desc": "火烧云漫染花岗岩顶 · 西壁赤金东侧深蓝",
-          "previewURL": "wallpapers/vol22_el_capitan/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol22_el_capitan/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1059,7 +1302,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "暮色渐沉深邃钴蓝 · 巨壁剪影静卧幽谷",
-          "previewURL": "wallpapers/vol22_el_capitan/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol22_el_capitan/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1067,9 +1312,14 @@
           "hour": 0.0,
           "label": "午夜银河",
           "desc": "灿烂银河横跨岩巅 · 静谧星辉落入墨色河面",
-          "previewURL": "wallpapers/vol22_el_capitan/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol22_el_capitan/preview_5.jpg?v=2560",
+          "labelEn": "Milky Way",
+          "descEn": "Quiet Milky Way arch in deep midnight darkness · Calibrated for late-night focus"
         }
-      ]
+      ],
+      "titleEn": "El Capitan",
+      "locationEn": "USA · Yosemite National Park",
+      "subtitleEn": "5 solar stages · From valley morning mist to starry granite wall"
     },
     {
       "id": "vol23_omuro_fuji",
@@ -1090,7 +1340,9 @@
           "hour": 6.5,
           "label": "清晨晨雾",
           "desc": "粉金晨雾漫过草坡 · 远山轮廓初醒",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1098,7 +1350,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "晴空映照抹茶火山 · 远眺富士雪峰",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1106,7 +1360,9 @@
           "hour": 18.5,
           "label": "日落暖霞",
           "desc": "金红晚霞染亮雪顶 · 碗状火山镀暖",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1114,7 +1370,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "暮蓝笼罩静谧山峦 · 山麓微灯初亮",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1122,9 +1380,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "繁星银河悬于夜空 · 火山剪影静卧",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Mount Omuro & Fuji",
+      "locationEn": "Japan · Ito, Shizuoka",
+      "subtitleEn": "5 solar stages · From caldera sunrise to quiet starry horizon"
     },
     {
       "id": "vol26_hakone_ashi_fuji",
@@ -1145,7 +1408,9 @@
           "hour": 6.5,
           "label": "清晨湖雾",
           "desc": "湖面薄雾轻笼 · 晨曦微染雪峰与鸟居",
-          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1153,7 +1418,9 @@
           "hour": 12.0,
           "label": "正午晴光",
           "desc": "晴空澄澈通透 · 湖面清晰映出富士山",
-          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1161,7 +1428,9 @@
           "hour": 18.5,
           "label": "日落晚霞",
           "desc": "橘粉晚霞漫天 · 暮光轻染红富士倒影",
-          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1169,7 +1438,9 @@
           "hour": 20.5,
           "label": "蓝调暮色",
           "desc": "深蓝暮色渐沉 · 杉林微灯映照静谧湖岸",
-          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1177,9 +1448,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "银河繁星低垂 · 午夜雪峰静映镜面湖水",
-          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol26_hakone_ashi_fuji/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Lake Ashi & Fuji",
+      "locationEn": "Japan · Hakone, Kanagawa",
+      "subtitleEn": "5 solar stages · From lakeside torii dawn to midnight stars"
     },
     {
       "id": "vol24_mont_saint_michel",
@@ -1200,7 +1476,9 @@
           "hour": 6.5,
           "label": "冬晨薄雾",
           "desc": "淡金晨曦轻吻石墙 · 潮水静面泛起薄雾",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1208,7 +1486,9 @@
           "hour": 12.0,
           "label": "正午晴澜",
           "desc": "冬阳澄澈照亮孤岛 · 浅潮平缓倒映塔尖",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1216,7 +1496,9 @@
           "hour": 18.5,
           "label": "暮色余晖",
           "desc": "西斜暖阳轻染古城 · 暮色云影铺展潮湾",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1224,7 +1506,9 @@
           "hour": 20.5,
           "label": "蓝调华灯",
           "desc": "深蓝暮色笼罩海湾 · 古堡暖光倒映静水",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1232,9 +1516,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "冬夜繁星轻悬塔尖 · 幽静海湾微光守夜",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Mont-Saint-Michel",
+      "locationEn": "France · Normandy",
+      "subtitleEn": "5 solar stages · From tidal morning haze to lit medieval abbey"
     },
     {
       "id": "vol25_sayram_lake_overlook",
@@ -1255,7 +1544,9 @@
           "hour": 6.5,
           "label": "清晨晨雾",
           "desc": "粉金晨雾漫过草坡 · 远山轮廓初醒",
-          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1263,7 +1554,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "通透日光映照蓝湖 · 雪峰清晰锐利",
-          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1271,7 +1564,9 @@
           "hour": 18.5,
           "label": "日落暖霞",
           "desc": "金红晚霞染亮雪顶 · 草坡镀上暖光",
-          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1279,7 +1574,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "暮蓝笼罩辽阔湖山 · 山麓微灯初亮",
-          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1287,9 +1584,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "繁星银河悬于夜空 · 湖山剪影静卧",
-          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol25_sayram_lake_overlook/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Sayram Lake Overlook",
+      "locationEn": "China · Xinjiang",
+      "subtitleEn": "5 solar stages · From highland dawn to deep-blue alpine night"
     },
     {
       "id": "vol27_jiuzhaigou_five_flower_lake",
@@ -1310,7 +1612,9 @@
           "hour": 6.5,
           "label": "清晨晨雾",
           "desc": "薄雾轻贴湖面 · 林梢远峰初醒",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1318,7 +1622,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "日光穿透碧水 · 钙化沉木毕现",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1326,7 +1632,9 @@
           "hour": 18.5,
           "label": "日落暖霞",
           "desc": "暖霞染亮秋林 · 雪峰镀上金边",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1334,7 +1642,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "暮蓝笼罩湖林 · 栈道微灯初亮",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1342,9 +1652,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "星河悬于夜空 · 湖林剪影静卧",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Five Flower Lake",
+      "locationEn": "China · Jiuzhaigou, Sichuan",
+      "subtitleEn": "5 solar stages · From mineral-clear water to tranquil forest night"
     },
     {
       "id": "vol28_oia_santorini_caldera",
@@ -1365,7 +1680,9 @@
           "hour": 6.5,
           "label": "清晨晨雾",
           "desc": "薄雾漫过崖壁村落 · 海面与火山岛轮廓初醒",
-          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1373,7 +1690,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "通透日光映照白墙蓝顶 · 海面与远山清晰",
-          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1381,7 +1700,9 @@
           "hour": 18.5,
           "label": "日落暖霞",
           "desc": "柔和晚霞染暖白墙崖壁 · 爱琴海泛起微光",
-          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1389,7 +1710,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "暮蓝笼罩悬崖小镇 · 巷弄与海岸微灯初亮",
-          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1397,9 +1720,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "微弱银河悬于深空 · 村落与海面剪影静卧",
-          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol28_oia_santorini_caldera/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Oia Santorini Caldera",
+      "locationEn": "Greece · Santorini",
+      "subtitleEn": "5 solar stages · From Aegean morning light to glowing cliffside dusk"
     },
     {
       "id": "vol29_morigele_river_steppe",
@@ -1420,7 +1748,9 @@
           "hour": 6.5,
           "label": "清晨晨雾",
           "desc": "薄雾漫过壮阔曲水 · 远山轮廓初醒",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1428,7 +1758,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "万里绿原铺展天际 · 曲水巨龙蜿蜒",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1436,7 +1768,9 @@
           "hour": 18.5,
           "label": "日落暖霞",
           "desc": "长河落日圆悬天际 · 万顷草浪染金",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1444,7 +1778,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "深蓝暮色吞没原野 · 银蓝曲水贯苍穹",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1452,9 +1788,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "苍穹银河横跨长河 · 广袤草原入梦",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Morigele River Steppe",
+      "locationEn": "China · Hulunbuir",
+      "subtitleEn": "5 solar stages · From winding grassland mist to vast steppe stars"
     },
     {
       "id": "vol30_reine_lofoten_bay",
@@ -1475,7 +1816,9 @@
           "hour": 6.5,
           "label": "清晨晨雾",
           "desc": "薄雾贴水浮起 · 雪峰红屋初醒",
-          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1483,7 +1826,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "日光澄澈通透 · 蓝海木屋分明",
-          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1491,7 +1836,9 @@
           "hour": 18.5,
           "label": "日落暖霞",
           "desc": "斜阳轻染雪脊 · 红屋岸线镀暖",
-          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1499,7 +1846,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "暮蓝笼罩海湾 · 渔舍微灯初亮",
-          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1507,9 +1856,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "微弱星河垂空 · 渔村静卧暗湾",
-          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol30_reine_lofoten_bay/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Reine Fishing Village",
+      "locationEn": "Norway · Reine, Lofoten",
+      "subtitleEn": "5 solar stages · From fjord dawn reflection to Arctic night glow"
     },
     {
       "id": "vol31_dali_erhai_pastoral",
@@ -1530,7 +1884,9 @@
           "hour": 6.5,
           "label": "清晨薄雾",
           "desc": "薄雾漫过湖岸田野 · 苍山轮廓初醒",
-          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1538,7 +1894,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "开阔湖岸稻田景 · 苍山流云自然",
-          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1546,7 +1904,9 @@
           "hour": 18.5,
           "label": "日落暖霞",
           "desc": "低斜暖阳照田野 · 远山暮云渐散",
-          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1554,7 +1914,9 @@
           "hour": 20.5,
           "label": "入夜蓝调",
           "desc": "暮蓝笼罩苍洱岸 · 远村微灯初亮",
-          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1562,9 +1924,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "暗夜田野沉寂眠 · 清净星空微映湖",
-          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol31_dali_erhai_pastoral/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Erhai Pastoral",
+      "locationEn": "China · Dali, Yunnan",
+      "subtitleEn": "5 solar stages · From Cangshan morning clouds to serene lakeside night"
     },
     {
       "id": "vol32_grindelwald_alpine_pasture",
@@ -1585,7 +1952,9 @@
           "hour": 6.5,
           "label": "清晨薄雾",
           "desc": "草坡林带浮起薄雾 · 晨光轻染远景雪峰",
-          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1593,7 +1962,9 @@
           "hour": 12.0,
           "label": "晴空正午",
           "desc": "夏阳洒满翠绿牧场 · 木屋投影雪峰分明",
-          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1601,7 +1972,9 @@
           "hour": 18.5,
           "label": "金色日落",
           "desc": "低角暖光掠过草坡 · 群峰染金云边透光",
-          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1609,7 +1982,9 @@
           "hour": 20.5,
           "label": "山谷蓝调",
           "desc": "天色转深牧场沉静 · 木屋窗内微光点缀",
-          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1617,9 +1992,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "银河横亘深邃夜空 · 星光勾勒雪峰轮廓",
-          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol32_grindelwald_alpine_pasture/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Grindelwald Alpine Pasture",
+      "locationEn": "Switzerland · Bernese Oberland",
+      "subtitleEn": "5 solar stages · From meadow fog to starlit Swiss chalets"
     },
     {
       "id": "vol33_torres_del_paine_pehoe",
@@ -1640,7 +2020,9 @@
           "hour": 6.5,
           "label": "破晓晨曦",
           "desc": "低斜暖光轻染花岗岩尖顶 · 冰湖薄雾轻浮",
-          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1648,7 +2030,9 @@
           "hour": 12.0,
           "label": "正午澄明",
           "desc": "高纬柔光勾勒黑白角峰 · 静谧冰川蓝湖面",
-          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1656,7 +2040,9 @@
           "hour": 18.5,
           "label": "日落余晖",
           "desc": "斜阳铺洒岩壁暖调琥珀 · 荚状云隐现微红",
-          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1664,7 +2050,9 @@
           "hour": 20.5,
           "label": "暮色蓝调",
           "desc": "深沉钴蓝漫过百内山脊 · 湖水归于冷寂静默",
-          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1672,9 +2060,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "南半球暗夜繁星低垂 · 冰川剪影静卧星幕下",
-          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol33_torres_del_paine_pehoe/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Torres del Paine & Pehoé",
+      "locationEn": "Chile · Patagonia",
+      "subtitleEn": "5 solar stages · From Patagonian sunrise to southern starry peaks"
     },
     {
       "id": "vol34_kirkjufell_kirkjufellsfoss",
@@ -1695,7 +2088,9 @@
           "hour": 6.5,
           "label": "清晨薄雾",
           "desc": "海岸薄雾漫过溪谷 · 晨光轻拂孤峰侧脊",
-          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1703,7 +2098,9 @@
           "hour": 12.0,
           "label": "正午冷调",
           "desc": "北欧阴晴冷调通透 · 双层白瀑映衬玄武岩",
-          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1711,7 +2108,9 @@
           "hour": 18.5,
           "label": "日落暖霞",
           "desc": "低垂暖霞轻染云际 · 孤峰草甸泛起柔光",
-          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1719,7 +2118,9 @@
           "hour": 20.5,
           "label": "蓝调暮色",
           "desc": "深靛暮色笼罩峡湾 · 暗岩双瀑泛出微白",
-          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1727,9 +2128,14 @@
           "hour": 0.0,
           "label": "午夜极光",
           "desc": "北境星幕静悬夜空 · 淡雅极光轻映湖面",
-          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/preview_5.jpg?v=2560",
+          "labelEn": "Midnight Aurora",
+          "descEn": "Soft green aurora over tranquil midnight horizon · Eye-friendly dark palette"
         }
-      ]
+      ],
+      "titleEn": "Kirkjufell & Falls",
+      "locationEn": "Iceland · Snæfellsnes",
+      "subtitleEn": "5 solar stages · From cascading dawn light to northern night sky"
     },
     {
       "id": "vol35_shirakawago_winter_valley",
@@ -1750,7 +2156,9 @@
           "hour": 6.5,
           "label": "晨雾初雪",
           "desc": "冷蓝晨雾漫过庄川 · 远山雪脊初染微光",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1758,7 +2166,9 @@
           "hour": 12.0,
           "label": "冬日晴雪",
           "desc": "柔白冬光铺满山谷 · 厚雪覆顶静谧开阔",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1766,7 +2176,9 @@
           "hour": 18.5,
           "label": "暮色雪坡",
           "desc": "残阳掠过西侧雪岭 · 茅屋檐下渐次亮灯",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1774,7 +2186,9 @@
           "hour": 20.5,
           "label": "蓝调暖窗",
           "desc": "深蓝暮色笼罩山谷 · 纸窗透出克制暖黄",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1782,9 +2196,14 @@
           "hour": 0.0,
           "label": "雪夜星河",
           "desc": "月色清冷星辰稀疏 · 整座雪村沉入静夜",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Shirakawa-go Winter",
+      "locationEn": "Japan · Gifu",
+      "subtitleEn": "5 solar stages · From snowy thatched roofs to warm village night"
     },
     {
       "id": "vol36_old_man_of_storr_skye",
@@ -1805,7 +2224,9 @@
           "hour": 6.5,
           "label": "晨雾初破",
           "desc": "拉赛海峡海雾轻笼 · 晨光初染玄武岩柱",
-          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1813,7 +2234,9 @@
           "hour": 12.0,
           "label": "正午天光",
           "desc": "高地流云漫过脊线 · 苔原与石柱静默对峙",
-          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1821,7 +2244,9 @@
           "hour": 18.5,
           "label": "暮色余晖",
           "desc": "斜阳隐入西侧断崖 · 远海流云微染暖灰",
-          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1829,7 +2254,9 @@
           "hour": 20.5,
           "label": "蓝调时刻",
           "desc": "蓝调暮色沉入海峡 · 孤峭岩群渐化剪影",
-          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1837,9 +2264,14 @@
           "hour": 0.0,
           "label": "静谧午夜",
           "desc": "夜云微散星光低垂 · 玄武岩柱静立海风",
-          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Old Man of Storr",
+      "locationEn": "UK · Isle of Skye, Scotland",
+      "subtitleEn": "5 solar stages · From Highland sea mist to starry basalt spires"
     },
     {
       "id": "vol37_yuanyang_hani_terraces",
@@ -1860,7 +2292,9 @@
           "hour": 6.5,
           "label": "清晨云海",
           "desc": "云海漫过哀牢山谷 · 梯田泛起银蓝微光",
-          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1868,7 +2302,9 @@
           "hour": 12.0,
           "label": "正午水镜",
           "desc": "正午天光通透明净 · 曲面水田映出淡蓝天色",
-          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1876,7 +2312,9 @@
           "hour": 18.5,
           "label": "日落碎金",
           "desc": "西斜余晖轻染水面 · 层叠田埂勾勒柔和碎金",
-          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1884,7 +2322,9 @@
           "hour": 20.5,
           "label": "蓝调静谧",
           "desc": "暮色退入冷蓝调性 · 山腰村寨隐约微弱灯火",
-          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1892,9 +2332,14 @@
           "hour": 0.0,
           "label": "午夜星影",
           "desc": "星影轻落静水曲面 · 夜雾沉入深邃山谷",
-          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Yuanyang Hani Terraces",
+      "locationEn": "China · Honghe, Yunnan",
+      "subtitleEn": "5 solar stages · From flooded dawn mirrors to quiet highland night"
     },
     {
       "id": "vol38_deadvlei_namib_desert",
@@ -1915,7 +2360,9 @@
           "hour": 6.5,
           "label": "沙脊晨曦",
           "desc": "晨光斜照高大沙脊 · 盐碱滩仍沉睡于冷影",
-          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1923,7 +2370,9 @@
           "hour": 12.0,
           "label": "正午白昼",
           "desc": "高阳照亮白盐盘 · 枯树投下利落几何短影",
-          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1931,7 +2380,9 @@
           "hour": 18.5,
           "label": "暮色斜影",
           "desc": "夕阳斜拉枯木长影 · 沙脊明暗锐利分割",
-          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1939,7 +2390,9 @@
           "hour": 20.5,
           "label": "沙海蓝调",
           "desc": "暮色染蓝白盐盘 · 沙丘沉入柔和暗调",
-          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -1947,9 +2400,14 @@
           "hour": 0.0,
           "label": "午夜星穹",
           "desc": "沙漠暗夜星河微垂 · 枯木静立静谧沙海",
-          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol38_deadvlei_namib_desert/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Deadvlei Namib Desert",
+      "locationEn": "Namibia · Sossusvlei",
+      "subtitleEn": "5 solar stages · From ochre dune sunrise to desert starlight"
     },
     {
       "id": "vol39_moraine_lake_ten_peaks",
@@ -1970,7 +2428,9 @@
           "hour": 6.5,
           "label": "十峰晨曦",
           "desc": "微粉晨光轻拂峰顶 · 冰湖微雾静谧",
-          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -1978,7 +2438,9 @@
           "hour": 12.0,
           "label": "冰湖正午",
           "desc": "高空日光倾泻 · 冰川岩粉湖面如镜",
-          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -1986,7 +2448,9 @@
           "hour": 18.5,
           "label": "晚霞余晖",
           "desc": "暖金余晖擦过山脊 · 深谷渐入暮色",
-          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -1994,7 +2458,9 @@
           "hour": 20.5,
           "label": "静谧蓝调",
           "desc": "冷冽暮蓝漫过山谷 · 镜湖倒影沉静",
-          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2002,9 +2468,14 @@
           "hour": 0.0,
           "label": "星河午夜",
           "desc": "星穹悬于十峰之上 · 暗夜静水无波",
-          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol39_moraine_lake_ten_peaks/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Moraine Lake & Ten Peaks",
+      "locationEn": "Canada · Banff National Park",
+      "subtitleEn": "5 solar stages · From glacial dawn reflection to alpine starlight"
     },
     {
       "id": "vol40_lenggacuo_mount_gongga",
@@ -2025,7 +2496,9 @@
           "hour": 6.5,
           "label": "高原破晓",
           "desc": "破晓冷光漫过雪脊 · 平静海子倒映峰影",
-          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2033,7 +2506,9 @@
           "hour": 12.0,
           "label": "晴空正午",
           "desc": "正午高原日光清朗 · 深蓝海子倒映主峰",
-          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2041,7 +2516,9 @@
           "hour": 18.5,
           "label": "日照金山",
           "desc": "斜阳轻染西坡雪壁 · 海子映出克制金光",
-          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2049,7 +2526,9 @@
           "hour": 20.5,
           "label": "蓝调暮色",
           "desc": "暮蓝漫过高原海子 · 雪山静映深邃冷调",
-          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2057,9 +2536,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "高原繁星悬于雪巅 · 静水微映清冷星影",
-          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol40_lenggacuo_mount_gongga/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Lenggacuo & Mount Gongga",
+      "locationEn": "China · Ganzi, Sichuan",
+      "subtitleEn": "5 solar stages · From sunlit snow summit to plateau starry lake"
     },
     {
       "id": "vol41_como_bellagio",
@@ -2080,7 +2564,9 @@
           "hour": 6.5,
           "label": "破晓晨雾",
           "desc": "破晓薄雾漫湖湾 · 柏树半岛初醒",
-          "previewURL": "wallpapers/vol41_como_bellagio/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2088,7 +2574,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "正午天光落湖湾 · 远山柏影清朗",
-          "previewURL": "wallpapers/vol41_como_bellagio/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2096,7 +2584,9 @@
           "hour": 18.5,
           "label": "日落斜晖",
           "desc": "日落斜照染暖岸 · 长影覆于静水湾",
-          "previewURL": "wallpapers/vol41_como_bellagio/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2104,7 +2594,9 @@
           "hour": 20.5,
           "label": "蓝调时刻",
           "desc": "蓝调暮色沉山谷 · 远岸微灯映静湖",
-          "previewURL": "wallpapers/vol41_como_bellagio/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2112,9 +2604,14 @@
           "hour": 0.0,
           "label": "午夜静谧",
           "desc": "午夜星尘垂湖湾 · 岸线暖灯入水影",
-          "previewURL": "wallpapers/vol41_como_bellagio/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol41_como_bellagio/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Lake Como Bellagio",
+      "locationEn": "Italy · Lombardy",
+      "subtitleEn": "5 solar stages · From lakeside morning mist to glowing Italian dusk"
     },
     {
       "id": "vol42_hemu_snow_village",
@@ -2135,7 +2632,9 @@
           "hour": 6.5,
           "label": "晨雾炊烟",
           "desc": "薄雾漫过白桦雪谷 · 袅袅炊烟初起",
-          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2143,7 +2642,9 @@
           "hour": 12.0,
           "label": "晴雪正午",
           "desc": "冬日暖阳轻覆雪坡 · 原木屋群错落",
-          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2151,7 +2652,9 @@
           "hour": 18.5,
           "label": "暮雪余晖",
           "desc": "斜阳染暖远山雪脊 · 河谷渐入微阴",
-          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2159,7 +2662,9 @@
           "hour": 20.5,
           "label": "蓝调雪村",
           "desc": "暮色沉入静谧雪原 · 零星微灯初亮",
-          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2167,9 +2672,14 @@
           "hour": 0.0,
           "label": "星夜雪谷",
           "desc": "午夜雪谷寂静无声 · 微灯遥映寒星",
-          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol42_hemu_snow_village/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Hemu Snow Village",
+      "locationEn": "China · Altay, Xinjiang",
+      "subtitleEn": "5 solar stages · From chimney-smoke dawn to starry birch cabins"
     },
     {
       "id": "vol43_lauterbrunnen_valley",
@@ -2190,7 +2700,9 @@
           "hour": 6.5,
           "label": "拂晓晨雾",
           "desc": "轻雾漫过U型谷底 · 远峰初染淡粉晨曦",
-          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2198,7 +2710,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "天光垂落绝壁飞瀑 · 冰川雪岭层次分明",
-          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2206,7 +2720,9 @@
           "hour": 18.5,
           "label": "日落余晖",
           "desc": "夕照轻抚阿尔卑斯雪峰 · 深谷渐沉冷影",
-          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2214,7 +2730,9 @@
           "hour": 20.5,
           "label": "蓝调微光",
           "desc": "深青暮色笼罩峭壁 · 谷底木屋点亮微灯",
-          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2222,9 +2740,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "繁星静悬冰川绝壁 · 幽谷零星暖光入梦",
-          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol43_lauterbrunnen_valley/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Lauterbrunnen Valley",
+      "locationEn": "Switzerland · Bernese Oberland",
+      "subtitleEn": "5 solar stages · From cliff-waterfall mist to tranquil village night"
     },
     {
       "id": "vol44_milford_sound_mitre_peak",
@@ -2245,7 +2768,9 @@
           "hour": 6.5,
           "label": "清晨薄雾",
           "desc": "微凉晨光轻拂峭壁 · 峡湾薄雾缭绕水面",
-          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2253,7 +2778,9 @@
           "hour": 12.0,
           "label": "冷调正午",
           "desc": "清冽日光洒向岩壁 · 深蓝水面静谧倒影",
-          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2261,7 +2788,9 @@
           "hour": 18.5,
           "label": "柔和日落",
           "desc": "低斜暖金轻染峰顶 · 峡湾水面微泛余晖",
-          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2269,7 +2798,9 @@
           "hour": 20.5,
           "label": "静谧蓝调",
           "desc": "天光渐沉深靛笼罩 · 山影水色融为一体",
-          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2277,9 +2808,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "南半球微弱星光初现 · 静水夜幕克制幽深",
-          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol44_milford_sound_mitre_peak/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Milford Sound",
+      "locationEn": "New Zealand · Fiordland",
+      "subtitleEn": "5 solar stages · From fjord morning haze to serene starry waters"
     },
     {
       "id": "vol45_huangshan_winter_clouds",
@@ -2300,7 +2836,9 @@
           "hour": 6.5,
           "label": "破晓初染",
           "desc": "晨曦微露轻染云海 · 苍松峰林初醒",
-          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2308,7 +2846,9 @@
           "hour": 12.0,
           "label": "正午水墨",
           "desc": "淡青天光铺展群峰 · 云海如墨画长卷",
-          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2316,7 +2856,9 @@
           "hour": 18.5,
           "label": "日落琥珀",
           "desc": "低斜暖光掠过雪脊 · 云涛泛起克制琥珀",
-          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2324,7 +2866,9 @@
           "hour": 20.5,
           "label": "蓝调灰青",
           "desc": "暮色退入深灰冷青 · 峰林沉入静谧剪影",
-          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2332,9 +2876,14 @@
           "hour": 0.0,
           "label": "午夜星海",
           "desc": "冷冽星河低悬夜空 · 繁星轻映静夜云海",
-          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol45_huangshan_winter_clouds/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Huangshan Sea of Clouds",
+      "locationEn": "China · Anhui",
+      "subtitleEn": "5 solar stages · From granite pine sunrise to moonlit cloud sea"
     },
     {
       "id": "vol46_namtso_nyenchen_tanglha",
@@ -2355,7 +2904,9 @@
           "hour": 6.5,
           "label": "晨曦微光",
           "desc": "冷粉微光轻抚雪峰 · 薄雾浮于静谧湖面",
-          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2363,7 +2914,9 @@
           "hour": 12.0,
           "label": "正午天湖",
           "desc": "高原澄澈晴空朗照 · 深蓝圣湖延展雪山",
-          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2371,7 +2924,9 @@
           "hour": 18.5,
           "label": "日落金山",
           "desc": "克制暖金斜映连绵雪岭 · 湖水归于沉静",
-          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2379,7 +2934,9 @@
           "hour": 20.5,
           "label": "蓝调暮色",
           "desc": "深靛天幕低垂圣湖 · 雪山轮廓静谧肃穆",
-          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2387,9 +2944,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "清澈高原繁星缀夜 · 湖面映出微光倒影",
-          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol46_namtso_nyenchen_tanglha/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Namtso & Nyenchen Tanglha",
+      "locationEn": "China · Tibet",
+      "subtitleEn": "5 solar stages · From sacred plateau dawn to crisp Tibetan stars"
     },
     {
       "id": "vol47_biei_solitary_spruce",
@@ -2410,7 +2972,9 @@
           "hour": 6.5,
           "label": "粉金晨雪",
           "desc": "粉金晨雪微亮 · 淡粉天幕薄雾轻笼",
-          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2418,7 +2982,9 @@
           "hour": 12.0,
           "label": "蓝白正午",
           "desc": "冷白冬日晴雪 · 蓝白长空大面积留白",
-          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2426,7 +2992,9 @@
           "hour": 18.5,
           "label": "暖杏斜阳",
           "desc": "暖杏斜阳映雪坡 · 孤树拉出长长冷影",
-          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2434,7 +3002,9 @@
           "hour": 20.5,
           "label": "钴蓝暮雪",
           "desc": "钴蓝暮色沉降 · 雪丘化作冷调静谧轮廓",
-          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2442,9 +3012,14 @@
           "hour": 0.0,
           "label": "深靛星夜",
           "desc": "深靛冬夜星稀 · 月下雪原静谧深邃",
-          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol47_biei_solitary_spruce/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Biei Solitary Spruce",
+      "locationEn": "Japan · Hokkaido",
+      "subtitleEn": "5 solar stages · From quiet snowfield dawn to dark-sky serenity"
     },
     {
       "id": "vol48_preikestolen_lysefjord",
@@ -2465,7 +3040,9 @@
           "hour": 6.5,
           "label": "峡湾晨雾",
           "desc": "微光初现峡湾 · 乳白薄雾浮于水面",
-          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2473,7 +3050,9 @@
           "hour": 12.0,
           "label": "冷调正午",
           "desc": "冷峻晴空通透 · 绝壁岩理清晰冷冽",
-          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2481,7 +3060,9 @@
           "hour": 18.5,
           "label": "斜阳掠壁",
           "desc": "低斜暖光掠岩 · 深谷暗部沉静克制",
-          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2489,7 +3070,9 @@
           "hour": 20.5,
           "label": "蓝调暮色",
           "desc": "余晖褪去转冷 · 石板蓝水沉入暮色",
-          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2497,9 +3080,14 @@
           "hour": 0.0,
           "label": "午夜星穹",
           "desc": "墨蓝夜幕垂落 · 细碎星芒悬于峡谷",
-          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol48_preikestolen_lysefjord/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Preikestolen & Lysefjord",
+      "locationEn": "Norway · Rogaland",
+      "subtitleEn": "5 solar stages · From cliffside morning fog to Nordic midnight stars"
     },
     {
       "id": "vol49_horseshoe_bend_arizona",
@@ -2520,7 +3108,9 @@
           "hour": 6.5,
           "label": "冷影初醒",
           "desc": "东岸晨曦初露 · 幽深峡谷冷影未退",
-          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2528,7 +3118,9 @@
           "hour": 12.0,
           "label": "正午红岩",
           "desc": "通透日光直射 · 青绿河水环绕砂岩",
-          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2536,7 +3128,9 @@
           "hour": 18.5,
           "label": "日落斜照",
           "desc": "低斜暖光掠过 · 崖壁浮现红陶质感",
-          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2544,7 +3138,9 @@
           "hour": 20.5,
           "label": "蓝调幽谷",
           "desc": "暮色沉入崖底 · 紫灰岩层静谧过渡",
-          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2552,9 +3148,14 @@
           "hour": 0.0,
           "label": "午夜星河",
           "desc": "大回环静卧夜色 · 荒漠繁星悬于天际",
-          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol49_horseshoe_bend_arizona/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Horseshoe Bend",
+      "locationEn": "USA · Page, Arizona",
+      "subtitleEn": "5 solar stages · From canyon sunrise to starlit Colorado River bend"
     },
     {
       "id": "vol50_big_sur_bixby_bridge",
@@ -2575,7 +3176,9 @@
           "hour": 6.5,
           "label": "清晨海雾",
           "desc": "海岸薄雾漫过峡谷 · 拱桥在微光中显现",
-          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_1.jpg?v=2560"
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_1.jpg?v=2560",
+          "labelEn": "Soft Dawn",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
         },
         {
           "index": 1,
@@ -2583,7 +3186,9 @@
           "hour": 12.0,
           "label": "正午晴空",
           "desc": "晴朗海天一线铺展 · 拱桥轮廓克制沉静",
-          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_2.jpg?v=2560"
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_2.jpg?v=2560",
+          "labelEn": "Crisp Midday",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
         },
         {
           "index": 2,
@@ -2591,7 +3196,9 @@
           "hour": 18.5,
           "label": "日落余晖",
           "desc": "西沉斜阳轻染桥身 · 海岸山岬笼入暖金",
-          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_3.jpg?v=2560"
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_3.jpg?v=2560",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
         },
         {
           "index": 3,
@@ -2599,7 +3206,9 @@
           "hour": 20.5,
           "label": "蓝调暮色",
           "desc": "暮色沉入深海沟壑 · 天际保留微弱冷光",
-          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_4.jpg?v=2560"
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_4.jpg?v=2560",
+          "labelEn": "Blue Hour",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
         },
         {
           "index": 4,
@@ -2607,9 +3216,14 @@
           "hour": 0.0,
           "label": "午夜星空",
           "desc": "太平洋夜空星点微明 · 海崖桥影静谧安宁",
-          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_5.jpg?v=2560"
+          "previewURL": "wallpapers/vol50_big_sur_bixby_bridge/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
         }
-      ]
+      ],
+      "titleEn": "Bixby Creek Bridge",
+      "locationEn": "USA · Big Sur, California",
+      "subtitleEn": "5 solar stages · From Pacific coastal mist to starlit ocean arch"
     }
   ]
 }
