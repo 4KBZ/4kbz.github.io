@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:05:11+08:00",
+  "updatedAt": "2026-12-03T14:10:47+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.2.2",
   "downloadPageURL": "https://4kbz.github.io",
@@ -1838,6 +1838,61 @@
           "label": "静谧午夜",
           "desc": "夜云微散星光低垂 · 玄武岩柱静立海风",
           "previewURL": "wallpapers/vol36_old_man_of_storr_skye/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol37_yuanyang_hani_terraces",
+      "vol": "Vol.37",
+      "title": "元阳哈尼梯田",
+      "subtitle": "5 时段哈尼梯田光影流转 · 从云海微光到午夜星影",
+      "location": "中国 · 云南红河",
+      "heroIndex": 0,
+      "stageCount": 5,
+      "fileSizeBytes": 14295932,
+      "heicFileName": "YuanyangHaniTerraces_5Stage_4K.heic",
+      "thumbURL": "wallpapers/vol37_yuanyang_hani_terraces/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol37_yuanyang_hani_terraces/YuanyangHaniTerraces_5Stage_4K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨云海",
+          "desc": "云海漫过哀牢山谷 · 梯田泛起银蓝微光",
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午水镜",
+          "desc": "正午天光通透明净 · 曲面水田映出淡蓝天色",
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落碎金",
+          "desc": "西斜余晖轻染水面 · 层叠田埂勾勒柔和碎金",
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调静谧",
+          "desc": "暮色退入冷蓝调性 · 山腰村寨隐约微弱灯火",
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星影",
+          "desc": "星影轻落静水曲面 · 夜雾沉入深邃山谷",
+          "previewURL": "wallpapers/vol37_yuanyang_hani_terraces/preview_5.jpg?v=2560"
         }
       ]
     }
