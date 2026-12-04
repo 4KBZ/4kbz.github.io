@@ -273,8 +273,8 @@ export function PinnedCinemaHero({
 
         <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
           {t(
-            `v${APP_VERSION} · 兼容 Apple Silicon 与 Intel · 需 macOS 14+ · 完全免费`,
-            `v${APP_VERSION} · Apple Silicon & Intel · macOS 14+ · Completely Free`
+            `v${APP_VERSION} · 兼容 Apple Silicon 与 Intel · 需 macOS 13+ · 完全免费`,
+            `v${APP_VERSION} · Apple Silicon & Intel · macOS 13+ · Completely Free`
           )}
         </p>
 
