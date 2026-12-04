@@ -175,8 +175,8 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       metaDesc.setAttribute(
         'content',
         lang === 'en'
-          ? 'Native SwiftUI 4K solar-dynamic wallpaper app for macOS. Just 3.6 MB — keeps shifting with sunrise and sunset even after you quit.'
-          : '纯原生 SwiftUI 打造的 macOS 4K 随时间变幻动态壁纸客户端。仅 3.6 MB，退出 App 依然随当地日升月落自然流转。'
+          ? 'Native SwiftUI 4K solar-dynamic wallpaper app for macOS. Just 6.1 MB — keeps shifting with sunrise and sunset even after you quit.'
+          : '纯原生 SwiftUI 打造的 macOS 4K 随时间变幻动态壁纸客户端。仅 6.1 MB，退出 App 依然随当地日升月落自然流转。'
       )
     }
   }, [lang])

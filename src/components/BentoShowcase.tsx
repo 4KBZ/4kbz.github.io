@@ -136,7 +136,7 @@ export function BentoShowcase() {
               <p className="mb-3.5 text-[13px] font-semibold text-[#a1a1a6]">
                 {t('原生 SwiftUI · 双架构通用', 'Pure SwiftUI · Universal Binary')}
               </p>
-              <AnimatedNumber target={3.6} decimals={1} suffix=" MB" />
+              <AnimatedNumber target={6.1} decimals={1} suffix=" MB" />
               <h3 className="mb-2.5 text-[22px] font-semibold tracking-[-0.025em] text-white sm:text-[24px]">
                 {t('为 Retina 屏幕量身打造，轻若无物。', 'Crafted for Retina displays. Featherlight.')}
               </h3>

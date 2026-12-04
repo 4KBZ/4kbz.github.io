@@ -229,13 +229,13 @@ export function PinnedCinemaHero({
             <>
               4K solar-dynamic wallpapers crafted for Retina &amp; 5K displays.
               <br className="hidden sm:inline" />
-              Just 3.6&nbsp;MB — keeps shifting from dawn to midnight even after you quit.
+              Just 6.1&nbsp;MB — keeps shifting from dawn to midnight even after you quit.
             </>
           ) : (
             <>
               为 Retina 与 5K 屏幕打造的 4K 随时间变幻动态壁纸。
               <br className="hidden sm:inline" />
-              轻至 3.6&nbsp;MB，退出 App 依然随日升月落自然流转。
+              轻至 6.1&nbsp;MB，退出 App 依然随日升月落自然流转。
             </>
           )}
         </p>
