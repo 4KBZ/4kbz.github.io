@@ -252,21 +252,46 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-                className={`wish-card-container group relative overflow-hidden rounded-[20px] border border-dashed border-white/15 bg-gradient-to-br from-[#1b1218]/90 via-[#121218]/92 to-[#0e1118]/95 p-5 transition-all duration-500 hover:border-[#ff2442]/50 hover:shadow-[0_26px_60px_rgba(255,36,66,0.12)] sm:p-6 ${smSpan} ${lgSpan} ${xlSpan}`}
+                className={`wish-card-container group relative overflow-hidden rounded-[20px] border border-dashed border-white/15 p-5 transition-all duration-500 sm:p-6 ${
+                  isEn
+                    ? 'bg-gradient-to-br from-[#131722]/92 via-[#101218]/92 to-[#0d1016]/95 hover:border-white/35 hover:shadow-[0_26px_60px_rgba(56,189,248,0.12)]'
+                    : 'bg-gradient-to-br from-[#1b1218]/90 via-[#121218]/92 to-[#0e1118]/95 hover:border-[#ff2442]/50 hover:shadow-[0_26px_60px_rgba(255,36,66,0.12)]'
+                } ${smSpan} ${lgSpan} ${xlSpan}`}
               >
-                <div className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-[radial-gradient(circle,rgba(255,36,66,0.18),transparent_68%)] blur-2xl transition-opacity duration-500 group-hover:opacity-100" />
+                <div
+                  className={`pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full blur-2xl transition-opacity duration-500 group-hover:opacity-100 ${
+                    isEn
+                      ? 'bg-[radial-gradient(circle,rgba(56,189,248,0.16),transparent_68%)]'
+                      : 'bg-[radial-gradient(circle,rgba(255,36,66,0.18),transparent_68%)]'
+                  }`}
+                />
 
                 <div className="wish-card-inner relative z-10">
                   <div className="wish-card-head min-w-0">
-                    <img
-                      src="./xiaohongshu.png"
-                      alt="小红书"
-                      width={44}
-                      height={44}
-                      className="h-11 w-11 shrink-0 rounded-[11px] shadow-[0_8px_24px_rgba(255,36,66,0.35)] transition-transform duration-300 group-hover:scale-105"
-                    />
+                    {isEn ? (
+                      <div
+                        aria-label="X"
+                        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[11px] border border-white/15 bg-[#111317] shadow-[0_8px_24px_rgba(255,255,255,0.12)] transition-transform duration-300 group-hover:scale-105"
+                      >
+                        <svg viewBox="0 0 24 24" className="h-5 w-5 fill-white" aria-hidden="true">
+                          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                      </div>
+                    ) : (
+                      <img
+                        src="./xiaohongshu.png"
+                        alt="小红书"
+                        width={44}
+                        height={44}
+                        className="h-11 w-11 shrink-0 rounded-[11px] shadow-[0_8px_24px_rgba(255,36,66,0.35)] transition-transform duration-300 group-hover:scale-105"
+                      />
+                    )}
                     <div className="min-w-0">
-                      <div className="mb-1 text-[11.5px] font-medium text-[#ff4d63]">
+                      <div
+                        className={`mb-1 text-[11.5px] font-medium ${
+                          isEn ? 'text-[#38bdf8]' : 'text-[#ff4d63]'
+                        }`}
+                      >
                         {t('每周一 · 三 · 五 持续上新', 'New Releases Every Mon · Wed · Fri')}
                       </div>
                       <h3 className="text-[17px] font-semibold leading-snug tracking-[-0.02em] text-white sm:text-[19px]">

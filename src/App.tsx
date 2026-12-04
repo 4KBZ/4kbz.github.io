@@ -431,32 +431,35 @@ export function App() {
             )}
           </div>
           <div className="flex flex-wrap items-center gap-5 text-[#a1a1a6]">
-            <a
-              href={X_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackEvent('web_social_click', { target: 'x', section: 'footer', lang: isEn ? 'en' : 'zh' })
-              }
-              className="transition hover:text-white"
-            >
-              X @4kbzapp
-            </a>
-            <a
-              href={XHS_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackEvent('web_social_click', { target: 'rednote', section: 'footer', lang: isEn ? 'en' : 'zh' })
-              }
-              className="transition hover:text-white"
-            >
-              {t('小红书 @4KBZ壁纸研究所', 'RedNote @4KBZ')}
-            </a>
-            {!isEn && (
-              <button type="button" onClick={() => copyXhsId('footer')} className="transition hover:text-white">
-                复制小红书号 6472745886
-              </button>
+            {isEn ? (
+              <a
+                href={X_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  trackEvent('web_social_click', { target: 'x', section: 'footer', lang: 'en' })
+                }
+                className="transition hover:text-white"
+              >
+                X @4kbzapp
+              </a>
+            ) : (
+              <>
+                <a
+                  href={XHS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackEvent('web_social_click', { target: 'rednote', section: 'footer', lang: 'zh' })
+                  }
+                  className="transition hover:text-white"
+                >
+                  小红书 @4KBZ壁纸研究所
+                </a>
+                <button type="button" onClick={() => copyXhsId('footer')} className="transition hover:text-white">
+                  复制小红书号 6472745886
+                </button>
+              </>
             )}
             <a href="./privacy.html" className="transition hover:text-white">
               {t('隐私政策', 'Privacy')}
