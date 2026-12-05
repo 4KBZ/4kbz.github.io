@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:11:18+08:00",
+  "updatedAt": "2026-12-05T14:14:23+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.4.0",
   "downloadPageURL": "https://4kbz.github.io",
@@ -765,49 +765,69 @@
       "id": "vol13_funes",
       "vol": "Vol.13",
       "title": "多洛米蒂富内斯",
-      "subtitle": "3 时段随时间变幻 · 原创 4K 护眼动态壁纸",
+      "subtitle": "5 时段阿尔卑斯牧场光影 · 从山谷晨雾到日照金山与星河",
       "location": "意大利 · 南蒂罗尔",
-      "heroIndex": 1,
-      "stageCount": 3,
-      "fileSizeBytes": 11649569,
-      "heicFileName": "DolomitesFunes_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol13_funes/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol13_funes/DolomitesFunes_3Stage_4K.heic",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 14597983,
+      "heicFileName": "DolomitesFunes_5Stage_4K_v2.heic",
+      "thumbURL": "wallpapers/vol13_funes/thumb_v2.jpg",
+      "heicURL": "wallpapers/vol13_funes/DolomitesFunes_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
-          "time": "09:00",
-          "hour": 9.0,
-          "label": "柔光白天",
-          "desc": "低饱和通透日景 · 久看不累",
-          "previewURL": "wallpapers/vol13_funes/preview_1.jpg?v=2560",
-          "labelEn": "Soft Daylight",
-          "descEn": "Calm low-glare daylight · Clean & comfortable for long sessions"
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨薄雾",
+          "desc": "柔粉初阳轻吻盖斯勒峰 · 轻雾漫过云杉林线",
+          "previewURL": "wallpapers/vol13_funes/preview_1_v2.jpg",
+          "labelEn": "Soft Dawn",
+          "descEn": "Delicate rose dawn light on Odle peaks above misty spruce forest"
         },
         {
           "index": 1,
-          "time": "18:00",
-          "hour": 18.0,
-          "label": "傍晚晚霞",
-          "desc": "漫天霞光与暖色余晖 · 治愈氛围",
-          "previewURL": "wallpapers/vol13_funes/preview_2.jpg?v=2560",
-          "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午牧场",
+          "desc": "低饱和自然高山草甸 · 圣约翰小教堂与白云岩尖峰",
+          "previewURL": "wallpapers/vol13_funes/preview_2_v2.jpg",
+          "labelEn": "Crisp Midday",
+          "descEn": "Natural alpine meadow, St. Johann chapel & crisp Dolomite spires"
         },
         {
           "index": 2,
-          "time": "22:30",
-          "hour": 22.5,
-          "label": "写实暗夜",
-          "desc": "静谧夜色与柔和星光 · 护眼深色",
-          "previewURL": "wallpapers/vol13_funes/preview_3.jpg?v=2560",
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日照金山",
+          "desc": "经典阿尔卑斯玫瑰色夕阳 · 暖铜暮光点亮绝壁群峰",
+          "previewURL": "wallpapers/vol13_funes/preview_3_v2.jpg",
+          "labelEn": "Golden Sunset",
+          "descEn": "Classic Dolomites Enrosadira alpenglow lighting the jagged peaks"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "desc": "靛蓝暮色笼罩南蒂罗尔 · 小教堂透出温润暖灯",
+          "previewURL": "wallpapers/vol13_funes/preview_4_v2.jpg",
+          "labelEn": "Blue Hour",
+          "descEn": "Serene indigo twilight with warm golden glow from St. Johann chapel"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜星河",
+          "desc": "深邃暗夜牧场静谧无声 · 璀璨银河升起于雪峰之后",
+          "previewURL": "wallpapers/vol13_funes/preview_5_v2.jpg",
           "labelEn": "Starry Midnight",
-          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
+          "descEn": "Crisp Milky Way arching cleanly behind the dark Odle silhouette"
         }
       ],
       "titleEn": "Val di Funes",
       "locationEn": "Italy · South Tyrol",
-      "subtitleEn": "3 solar stages · From alpine meadows to quiet Dolomites dusk"
+      "subtitleEn": "5 solar stages · From misty alpine pastures to Dolomites alpenglow & stars"
     },
     {
       "id": "vol14_seceda",
@@ -1005,49 +1025,69 @@
       "id": "vol18_tongma",
       "vol": "Vol.18",
       "title": "安徽同马大堤",
-      "subtitle": "3 时段水墨云海流转 · 从宣纸晨雾到星夜雾堤",
+      "subtitle": "5 时段长江水杉湿地光影 · 从江南晨雾到静谧江夜星影",
       "location": "中国 · 安徽安庆",
       "heroIndex": 0,
-      "stageCount": 3,
-      "fileSizeBytes": 12870797,
-      "heicFileName": "TongmaDike_3Stage_4K.heic",
-      "thumbURL": "wallpapers/vol18_tongma/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol18_tongma/TongmaDike_3Stage_4K.heic",
+      "stageCount": 5,
+      "fileSizeBytes": 13414392,
+      "heicFileName": "TongmaDike_5Stage_4K_v2.heic",
+      "thumbURL": "wallpapers/vol18_tongma/thumb_v2.jpg",
+      "heicURL": "wallpapers/vol18_tongma/TongmaDike_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "水墨晨雾",
-          "desc": "平流雾漫林梢 · 现实版宋画意境",
-          "previewURL": "wallpapers/vol18_tongma/preview_1.jpg?v=2560",
+          "label": "晨曦薄雾",
+          "desc": "柔金晨光穿透江岸薄雾 · 水杉林带与湿地轻雾流淌",
+          "previewURL": "wallpapers/vol18_tongma/preview_1_v2.jpg",
           "labelEn": "Soft Dawn",
-          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
+          "descEn": "Golden morning rays filtering through delicate Jiangnan river mist"
         },
         {
           "index": 1,
-          "time": "18:00",
-          "hour": 18.0,
-          "label": "霞光金雾",
-          "desc": "落日余晖染云海 · 徽派屋脊微光",
-          "previewURL": "wallpapers/vol18_tongma/preview_2.jpg?v=2560",
-          "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "正午江天",
+          "desc": "初秋水杉夹岸蜿蜒 · 宽阔长江与湿地水天清朗",
+          "previewURL": "wallpapers/vol18_tongma/preview_2_v2.jpg",
+          "labelEn": "Crisp Midday",
+          "descEn": "Early-autumn metasequoia levee along calm Yangtze wetlands"
         },
         {
           "index": 2,
-          "time": "22:30",
-          "hour": 22.5,
-          "label": "星夜雾海",
-          "desc": "月色银蓝雾堤 · 车灯与璀璨星河",
-          "previewURL": "wallpapers/vol18_tongma/preview_3.jpg?v=2560",
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "晚霞映江",
+          "desc": "落日暖金染亮秋杉树梢 · 长江水面化作柔润霞光",
+          "previewURL": "wallpapers/vol18_tongma/preview_3_v2.jpg",
+          "labelEn": "Golden Sunset",
+          "descEn": "Warm amber-rose sunset glowing across the wide Yangtze River"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "蓝调江堤",
+          "desc": "深蓝暮色轻覆江岸湿地 · 远江货轮与村落微灯初亮",
+          "previewURL": "wallpapers/vol18_tongma/preview_4_v2.jpg",
+          "labelEn": "Blue Hour",
+          "descEn": "Tranquil cobalt twilight with faint distant river & village lights"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "星夜江影",
+          "desc": "清透深空微露银河星光 · 静谧江面映出远岸点点灯火",
+          "previewURL": "wallpapers/vol18_tongma/preview_5_v2.jpg",
           "labelEn": "Starry Midnight",
-          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
+          "descEn": "Clear dark riverside night reflecting subtle stars & distant lights"
         }
       ],
       "titleEn": "Tongma River Dike",
       "locationEn": "China · Anqing, Anhui",
-      "subtitleEn": "3 solar stages · From riverfront calm to warm evening glow"
+      "subtitleEn": "5 solar stages · Yangtze River metasequoia dike from misty Jiangnan dawn to quiet night"
     },
     {
       "id": "vol19_blacksand",
@@ -1325,69 +1365,69 @@
       "id": "vol23_omuro_fuji",
       "vol": "Vol.23",
       "title": "伊豆大室山",
-      "subtitle": "5 时段火山口光影流转 · 抹茶山峦与富士雪峰同框",
+      "subtitle": "5 时段伊豆火山口光影 · 真实芒草山峦与锐利富士雪峰同框",
       "location": "日本 · 静冈伊东",
-      "heroIndex": 4,
+      "heroIndex": 2,
       "stageCount": 5,
-      "fileSizeBytes": 12656466,
-      "heicFileName": "OmuroFuji_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol23_omuro_fuji/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol23_omuro_fuji/OmuroFuji_5Stage_4K.heic",
+      "fileSizeBytes": 15610458,
+      "heicFileName": "OmuroFuji_5Stage_4K_v2.heic",
+      "thumbURL": "wallpapers/vol23_omuro_fuji/thumb_v2.jpg",
+      "heicURL": "wallpapers/vol23_omuro_fuji/OmuroFuji_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "清晨晨雾",
-          "desc": "粉金晨雾漫过草坡 · 远山轮廓初醒",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_1.jpg?v=2560",
+          "label": "清晨微光",
+          "desc": "淡粉晨霞轻拂富士雪顶 · 伊豆群山间晨雾微浮",
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_1_v2.jpg",
           "labelEn": "Soft Dawn",
-          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
+          "descEn": "Pastel rose morning light over Mount Fuji & misty Izu ridges"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
           "label": "正午晴空",
-          "desc": "晴空映照抹茶火山 · 远眺富士雪峰",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_2.jpg?v=2560",
+          "desc": "风吹芒草与真实火山肌理 · 远眺骏河湾与清晰富士山",
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_2_v2.jpg",
           "labelEn": "Crisp Midday",
-          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
+          "descEn": "Natural wind-swept crater grass & crisp snowy Mount Fuji"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
           "label": "日落暖霞",
-          "desc": "金红晚霞染亮雪顶 · 碗状火山镀暖",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_3.jpg?v=2560",
+          "desc": "暖金斜阳勾勒火山口步道 · 晚霞染暖海湾与雪峰",
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_3_v2.jpg",
           "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "descEn": "Low golden-hour sun skimming the crater rim & Fuji skyline"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
           "label": "入夜蓝调",
-          "desc": "暮蓝笼罩静谧山峦 · 山麓微灯初亮",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_4.jpg?v=2560",
+          "desc": "丝绒靛蓝暮色笼罩海湾 · 远方伊东小镇灯火微闪",
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_4_v2.jpg",
           "labelEn": "Blue Hour",
-          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
+          "descEn": "Deep velvet blue hour over Suruga Bay with twinkling town lights"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
           "label": "午夜星河",
-          "desc": "繁星银河悬于夜空 · 火山剪影静卧",
-          "previewURL": "wallpapers/vol23_omuro_fuji/preview_5.jpg?v=2560",
+          "desc": "清透星空银河高悬富士之巅 · 火山口静伏深邃夜色",
+          "previewURL": "wallpapers/vol23_omuro_fuji/preview_5_v2.jpg",
           "labelEn": "Starry Midnight",
-          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
+          "descEn": "Crystal-clear Milky Way rising behind starlit Mount Fuji"
         }
       ],
       "titleEn": "Mount Omuro & Fuji",
       "locationEn": "Japan · Ito, Shizuoka",
-      "subtitleEn": "5 solar stages · From caldera sunrise to quiet starry horizon"
+      "subtitleEn": "5 solar stages · Mount Omuro volcanic crater framing snow-capped Mount Fuji"
     },
     {
       "id": "vol26_hakone_ashi_fuji",
@@ -1597,69 +1637,69 @@
       "id": "vol27_jiuzhaigou_five_flower_lake",
       "vol": "Vol.27",
       "title": "九寨沟五花海",
-      "subtitle": "5 时段五花海光影流转 · 从清晨薄雾到午夜星河",
+      "subtitle": "5 时段钙华海子光影 · 从老虎嘴晨雾到静谧秋夜星河",
       "location": "中国 · 四川阿坝",
       "heroIndex": 1,
       "stageCount": 5,
-      "fileSizeBytes": 15778522,
-      "heicFileName": "JiuzhaigouFiveFlowerLake_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/JiuzhaigouFiveFlowerLake_5Stage_4K.heic",
+      "fileSizeBytes": 17734723,
+      "heicFileName": "JiuzhaigouFiveFlowerLake_5Stage_4K_v2.heic",
+      "thumbURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/thumb_v2.jpg",
+      "heicURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/JiuzhaigouFiveFlowerLake_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "清晨晨雾",
-          "desc": "薄雾轻贴湖面 · 林梢远峰初醒",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_1.jpg?v=2560",
+          "label": "清晨薄雾",
+          "desc": "柔粉晨光掠过秋林 · 碧水薄雾轻笼山谷",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_1_v2.jpg",
           "labelEn": "Soft Dawn",
-          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
+          "descEn": "Pastel morning mist drifting lightly over glassy emerald water"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
           "label": "正午晴空",
-          "desc": "日光穿透碧水 · 钙化沉木毕现",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_2.jpg?v=2560",
+          "desc": "老虎嘴俯瞰孔雀蓝 · 钙华水底与沉木清透见底",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_2_v2.jpg",
           "labelEn": "Crisp Midday",
-          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
+          "descEn": "Crystal-clear turquoise travertine pools & autumn valley foliage"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
           "label": "日落暖霞",
-          "desc": "暖霞染亮秋林 · 雪峰镀上金边",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_3.jpg?v=2560",
+          "desc": "暖金余晖洒满彩林 · 湖面映出柔和橘粉暮云",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_3_v2.jpg",
           "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "descEn": "Warm low-angle autumn sunset over serene Five Flower Lake"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
           "label": "入夜蓝调",
-          "desc": "暮蓝笼罩湖林 · 栈道微灯初亮",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_4.jpg?v=2560",
+          "desc": "深蓝暮色笼罩山谷 · 静谧海子映出柔润天光",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_4_v2.jpg",
           "labelEn": "Blue Hour",
-          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
+          "descEn": "Deep cobalt twilight mirroring quietly across the alpine lake"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
           "label": "午夜星河",
-          "desc": "星河悬于夜空 · 湖林剪影静卧",
-          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_5.jpg?v=2560",
+          "desc": "川西秋林沉入深暗夜色 · 清晰银河横跨山口",
+          "previewURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/preview_5_v2.jpg",
           "labelEn": "Starry Midnight",
-          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
+          "descEn": "Hushed dark mountain valley under crisp Milky Way starlight"
         }
       ],
       "titleEn": "Five Flower Lake",
       "locationEn": "China · Jiuzhaigou, Sichuan",
-      "subtitleEn": "5 solar stages · From mineral-clear water to tranquil forest night"
+      "subtitleEn": "5 solar stages · Crystal turquoise travertine pools from dawn mist to midnight stars"
     },
     {
       "id": "vol28_oia_santorini_caldera",
@@ -1733,69 +1773,69 @@
       "id": "vol29_morigele_river_steppe",
       "vol": "Vol.29",
       "title": "莫日格勒河草原",
-      "subtitle": "5 时段草原光影流转 · 从晨雾曲水到午夜星河",
+      "subtitle": "5 时段呼伦贝尔曲水光影 · 从晨雾绿原到静谧暗夜银河",
       "location": "中国 · 内蒙古呼伦贝尔",
-      "heroIndex": 4,
+      "heroIndex": 1,
       "stageCount": 5,
-      "fileSizeBytes": 11523548,
-      "heicFileName": "MorigeleRiverSteppe_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol29_morigele_river_steppe/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol29_morigele_river_steppe/MorigeleRiverSteppe_5Stage_4K.heic",
+      "fileSizeBytes": 12049210,
+      "heicFileName": "MorigeleRiverSteppe_5Stage_4K_v2.heic",
+      "thumbURL": "wallpapers/vol29_morigele_river_steppe/thumb_v2.jpg",
+      "heicURL": "wallpapers/vol29_morigele_river_steppe/MorigeleRiverSteppe_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "清晨晨雾",
-          "desc": "薄雾漫过壮阔曲水 · 远山轮廓初醒",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_1.jpg?v=2560",
+          "label": "清晨河雾",
+          "desc": "浅金柔雾贴地萦绕曲水 · 辽阔草原在微光中苏醒",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_1_v2.jpg",
           "labelEn": "Soft Dawn",
-          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
+          "descEn": "Translucent peach morning mist drifting along the river bends"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
           "label": "正午晴空",
-          "desc": "万里绿原铺展天际 · 曲水巨龙蜿蜒",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_2.jpg?v=2560",
+          "desc": "呼伦贝尔自然青绿草甸 · 四道九曲碧水蜿蜒天际",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_2_v2.jpg",
           "labelEn": "Crisp Midday",
-          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
+          "descEn": "Lush natural steppe meadow & sweeping sunlit S-curves of Morigele"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
-          "label": "日落暖霞",
-          "desc": "长河落日圆悬天际 · 万顷草浪染金",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_3.jpg?v=2560",
+          "label": "草原金霞",
+          "desc": "低角度侧逆光掠过丘陵 · 曲水弯道映出温润晚霞",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_3_v2.jpg",
           "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "descEn": "Side-lit golden-hour steppe & luminous evening river reflections"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
           "label": "入夜蓝调",
-          "desc": "深蓝暮色吞没原野 · 银蓝曲水贯苍穹",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_4.jpg?v=2560",
+          "desc": "靛青暮色与远空微霞交融 · 银蓝曲水静卧草原",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_4_v2.jpg",
           "labelEn": "Blue Hour",
-          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
+          "descEn": "Deep cobalt steppe dusk mirrored across the winding water"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
           "label": "午夜星河",
-          "desc": "苍穹银河横跨长河 · 广袤草原入梦",
-          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_5.jpg?v=2560",
+          "desc": "无月暗夜草原沉入墨蓝 · 璀璨银河映亮九曲河道",
+          "previewURL": "wallpapers/vol29_morigele_river_steppe/preview_5_v2.jpg",
           "labelEn": "Starry Midnight",
-          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
+          "descEn": "Authentic dark-sky steppe night with starlight tracing the river"
         }
       ],
       "titleEn": "Morigele River Steppe",
       "locationEn": "China · Hulunbuir",
-      "subtitleEn": "5 solar stages · From winding grassland mist to vast steppe stars"
+      "subtitleEn": "5 solar stages · Sweeping Hulunbuir river bends from misty dawn to dark-sky Milky Way"
     },
     {
       "id": "vol30_reine_lofoten_bay",
@@ -2141,69 +2181,69 @@
       "id": "vol35_shirakawago_winter_valley",
       "vol": "Vol.35",
       "title": "白川乡合掌村冬雪",
-      "subtitle": "5 时段山谷雪村光影 · 从晨雾茅屋到静谧雪夜星空",
+      "subtitle": "5 时段合掌村雪季光影 · 从雪原晨雾到蓝调暖窗点灯",
       "location": "日本 · 岐阜白川乡",
       "heroIndex": 3,
       "stageCount": 5,
-      "fileSizeBytes": 15960958,
-      "heicFileName": "ShirakawagoWinterValley_5Stage_4K.heic",
-      "thumbURL": "wallpapers/vol35_shirakawago_winter_valley/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol35_shirakawago_winter_valley/ShirakawagoWinterValley_5Stage_4K.heic",
+      "fileSizeBytes": 14076923,
+      "heicFileName": "ShirakawagoWinterValley_5Stage_4K_v2.heic",
+      "thumbURL": "wallpapers/vol35_shirakawago_winter_valley/thumb_v2.jpg",
+      "heicURL": "wallpapers/vol35_shirakawago_winter_valley/ShirakawagoWinterValley_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
           "label": "晨雾初雪",
-          "desc": "冷蓝晨雾漫过庄川 · 远山雪脊初染微光",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_1.jpg?v=2560",
+          "desc": "冷蓝淡粉晨光拂过飞騨山 · 茅草厚雪炊烟初起",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_1_v2.jpg",
           "labelEn": "Soft Dawn",
-          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
+          "descEn": "Cool pastel winter dawn mist over snow-laden thatched roofs"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
           "label": "冬日晴雪",
-          "desc": "柔白冬光铺满山谷 · 厚雪覆顶静谧开阔",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_2.jpg?v=2560",
+          "desc": "柔白冬光勾勒清晰木构 · 洁净雪田静谧开阔",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_2_v2.jpg",
           "labelEn": "Crisp Midday",
-          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
+          "descEn": "Clean sunlit snowfields & crisp timber gassho-zukuri craftsmanship"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
           "label": "暮色雪坡",
-          "desc": "残阳掠过西侧雪岭 · 茅屋檐下渐次亮灯",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_3.jpg?v=2560",
+          "desc": "橘粉残阳染暖厚雪屋檐 · 木格窗渐次亮起暖灯",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_3_v2.jpg",
           "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "descEn": "Warm rose-gold winter sunset with first glowing shoji windows"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
           "label": "蓝调暖窗",
-          "desc": "深蓝暮色笼罩山谷 · 纸窗透出克制暖黄",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_4.jpg?v=2560",
+          "desc": "深蓝暮色映衬合掌造点灯 · 暖橘窗光洒满雪地",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_4_v2.jpg",
           "labelEn": "Blue Hour",
-          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
+          "descEn": "Iconic cobalt twilight illumination with warm amber shoji glow"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
           "label": "雪夜星河",
-          "desc": "月色清冷星辰稀疏 · 整座雪村沉入静夜",
-          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_5.jpg?v=2560",
+          "desc": "繁星悬于飞騨雪峰之上 · 整座村落沉入静谧雪夜",
+          "previewURL": "wallpapers/vol35_shirakawago_winter_valley/preview_5_v2.jpg",
           "labelEn": "Starry Midnight",
-          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
+          "descEn": "Peaceful moonlit snow village resting beneath crisp winter stars"
         }
       ],
       "titleEn": "Shirakawa-go Winter",
       "locationEn": "Japan · Gifu",
-      "subtitleEn": "5 solar stages · From snowy thatched roofs to warm village night"
+      "subtitleEn": "5 solar stages · Crisp snow-laden gassho-zukuri roofs to warm blue-hour lanterns"
     },
     {
       "id": "vol36_old_man_of_storr_skye",
