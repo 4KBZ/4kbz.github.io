@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T08:01:39+08:00",
+  "updatedAt": "2026-12-05T13:11:18+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
-  "latestAppVersion": "1.3.1",
+  "latestAppVersion": "1.4.0",
   "downloadPageURL": "https://4kbz.github.io",
   "wallpapers": [
     {
@@ -3225,5 +3225,12 @@
       "locationEn": "USA · Big Sur, California",
       "subtitleEn": "5 solar stages · From Pacific coastal mist to starlit ocean arch"
     }
+  ],
+  "featuredIDs": [
+    "vol01_lofoten",
+    "vol25_sayram_lake_overlook",
+    "vol50_big_sur_bixby_bridge",
+    "vol05_fuji",
+    "vol32_grindelwald_alpine_pasture"
   ]
 }
