@@ -21,9 +21,7 @@ export interface WallpaperItem {
   heroIndex: number
   stageCount: number
   fileSizeBytes: number
-  heicFileName: string
   thumbURL: string
-  heicURL: string
   stages: WallpaperStage[]
 }
 

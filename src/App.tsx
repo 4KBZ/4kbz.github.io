@@ -124,7 +124,6 @@ export function App() {
         const items = data.wallpapers.map((wp) => ({
           ...wp,
           thumbURL: resolveUrl(wp.thumbURL),
-          heicURL: resolveUrl(wp.heicURL),
           stages: wp.stages.map((s) => ({ ...s, previewURL: resolveUrl(s.previewURL) }))
         }))
         setWallpapers(items)
