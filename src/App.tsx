@@ -3,7 +3,7 @@ import Lenis from 'lenis'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { motion } from 'framer-motion'
-import { Copy, Download, Globe, Plus } from 'lucide-react'
+import { ArrowUpRight, Copy, Download, Globe, Plus } from 'lucide-react'
 import {
   APP_VERSION,
   DMG_FILENAME,
@@ -11,6 +11,7 @@ import {
   RELEASES_URL,
   XHS_URL,
   X_URL,
+  detectVisitorDevice,
   getSolarPalette,
   type CatalogData,
   type SolarPalette,
@@ -64,7 +65,15 @@ export function App() {
   const [isCompactViewport, setIsCompactViewport] = useState<boolean>(() => window.innerWidth < 900)
   const lenisRef = useRef<Lenis | null>(null)
 
-  const isMobile = useMemo(() => /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent), [])
+  const { isMobile, nonMacDesktopOs } = useMemo(() => detectVisitorDevice(), [])
+  const isNonMacDesktop = nonMacDesktopOs !== null
+  const nonMacTrackedRef = useRef(false)
+
+  useEffect(() => {
+    if (!nonMacDesktopOs || nonMacTrackedRef.current) return
+    nonMacTrackedRef.current = true
+    trackEvent('web_nonmac_visit', { os: nonMacDesktopOs, lang: isEn ? 'en' : 'zh' })
+  }, [nonMacDesktopOs, isEn])
 
   useEffect(() => {
     const onResize = () => setIsCompactViewport(isMobile || window.innerWidth < 900)
@@ -158,7 +167,12 @@ export function App() {
 
   const copyPageLink = useCallback(
     (section = 'unknown') => {
-      trackEvent('web_copy_link', { section, lang: isEn ? 'en' : 'zh' })
+      const lang = isEn ? 'en' : 'zh'
+      const platform = nonMacDesktopOs ?? (isMobile ? 'mobile' : 'mac')
+      trackEvent('web_copy_link', { section, platform, lang })
+      if (nonMacDesktopOs) {
+        trackEvent('web_nonmac_action', { os: nonMacDesktopOs, action: 'copy_link', section, lang })
+      }
       copyText(
         isEn ? 'https://4kbz.github.io/?lang=en' : 'https://4kbz.github.io',
         t(
@@ -167,7 +181,42 @@ export function App() {
         )
       )
     },
-    [copyText, isEn, t]
+    [copyText, isEn, isMobile, nonMacDesktopOs, t]
+  )
+
+  const trackNonMacSocial = useCallback(
+    (section: string) => {
+      const lang = isEn ? 'en' : 'zh'
+      const target = isEn ? 'x' : 'rednote'
+      trackEvent('web_social_click', { target, section, platform: nonMacDesktopOs ?? 'desktop', lang })
+      if (nonMacDesktopOs) {
+        trackEvent('web_nonmac_action', { os: nonMacDesktopOs, action: 'open_social', section, target, lang })
+      }
+    },
+    [isEn, nonMacDesktopOs]
+  )
+
+  const trackNonMacDmgAnyway = useCallback(
+    (section: string, wallpaperId?: string) => {
+      const lang = isEn ? 'en' : 'zh'
+      trackEvent('web_download_dmg', {
+        section: `${section}_nonmac`,
+        platform: nonMacDesktopOs ?? 'nonmac',
+        version: APP_VERSION,
+        wallpaper_id: wallpaperId,
+        lang
+      })
+      if (nonMacDesktopOs) {
+        trackEvent('web_nonmac_action', {
+          os: nonMacDesktopOs,
+          action: 'download_dmg_anyway',
+          section,
+          wallpaper_id: wallpaperId,
+          lang
+        })
+      }
+    },
+    [isEn, nonMacDesktopOs]
   )
 
   const copyXhsId = useCallback(
@@ -244,13 +293,13 @@ export function App() {
               <Globe className="h-3 w-3 opacity-80" />
               <span>{isEn ? '中文' : 'EN'}</span>
             </button>
-            {isMobile ? (
+            {isMobile || isNonMacDesktop ? (
               <button
                 type="button"
                 onClick={() => copyPageLink('nav')}
-                className="rounded-full bg-[#0071e3] px-3.5 py-1 text-[12px] font-medium text-white"
+                className="rounded-full bg-[#0071e3] px-3.5 py-1 text-[12px] font-medium text-white transition hover:bg-[#0077ed]"
               >
-                {t('复制网址', 'Copy Link')}
+                {isNonMacDesktop ? t('复制给 Mac', 'Copy for Mac') : t('复制网址', 'Copy Link')}
               </button>
             ) : (
               <a
@@ -282,8 +331,11 @@ export function App() {
           onSelectWallpaper={setActiveWp}
           onStageChange={handleStageChange}
           isMobile={isMobile}
+          nonMacDesktopOs={nonMacDesktopOs}
           isCompactViewport={isCompactViewport}
           onCopyLink={() => copyPageLink('hero')}
+          onNonMacSocial={() => trackNonMacSocial('hero')}
+          onNonMacDmgAnyway={() => trackNonMacDmgAnyway('hero')}
         />
 
         {/* 2. Interactive Day-to-Night Spatial Curtain Compare */}
@@ -297,7 +349,9 @@ export function App() {
           wallpapers={wallpapers}
           onSelectForStage={setActiveWp}
           isMobile={isMobile}
+          nonMacDesktopOs={nonMacDesktopOs}
           onCopyLink={() => copyPageLink('lightbox')}
+          onNonMacDmgAnyway={(wallpaperId) => trackNonMacDmgAnyway('lightbox', wallpaperId)}
           onCopyXhsId={() => copyXhsId('gallery')}
         />
 
@@ -376,6 +430,16 @@ export function App() {
                 'Completely free. Installs in 30 seconds, with new 4K scenes arriving over the cloud.'
               )}
             </p>
+            {isNonMacDesktop && (
+              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.05] px-4 py-1.5 text-[12.5px] font-medium text-white/80">
+                <span className="h-1.5 w-1.5 rounded-full bg-amber-400/90" />
+                <span>
+                  {nonMacDesktopOs === 'windows'
+                    ? t('仅支持 macOS 13+ · 暂不支持 Windows', 'Built for macOS 13+ · Windows not supported')
+                    : t('仅支持 macOS 13+ · 暂不支持当前桌面系统', 'Built for macOS 13+ · macOS required')}
+                </span>
+              </div>
+            )}
             <div className="flex flex-wrap items-center justify-center gap-3.5">
               {isMobile ? (
                 <button
@@ -386,6 +450,27 @@ export function App() {
                   <Copy className="h-4 w-4" />
                   {t('复制 4kbz.github.io 去 Mac 下载', 'Copy 4kbz.github.io for your Mac')}
                 </button>
+              ) : isNonMacDesktop ? (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => copyPageLink('cta')}
+                    className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)] transition hover:-translate-y-0.5 hover:bg-[#0077ed]"
+                  >
+                    <Copy className="h-4 w-4" />
+                    {t('复制官网链接，留到 Mac 打开', 'Copy Link for Your Mac')}
+                  </button>
+                  <a
+                    href={isEn ? X_URL : XHS_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackNonMacSocial('cta')}
+                    className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/[0.04] px-6 py-3.5 text-[15px] font-medium text-white transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10"
+                  >
+                    <span>{t('去小红书看 4K 预览图', 'Follow @4kbzapp on X')}</span>
+                    <ArrowUpRight className="h-4 w-4 opacity-80" />
+                  </a>
+                </>
               ) : (
                 <>
                   <a
@@ -417,6 +502,19 @@ export function App() {
                 </>
               )}
             </div>
+            {isNonMacDesktop && (
+              <p className="mt-4 text-[12.5px] text-white/50">
+                {t('需要帮 Mac 先下载安装包？', 'Downloading for a Mac nearby?')}{' '}
+                <a
+                  href={DMG_URL}
+                  download={DMG_FILENAME}
+                  onClick={() => trackNonMacDmgAnyway('cta')}
+                  className="text-white/70 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white/70"
+                >
+                  {t('仍要下载 Mac 版 .dmg', 'Download macOS .dmg anyway')}
+                </a>
+              </p>
+            )}
           </motion.div>
         </section>
       </main>

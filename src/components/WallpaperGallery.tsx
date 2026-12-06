@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, Copy, Download, X } from 'lucide-react'
-import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, formatMB, type WallpaperItem } from '../types'
+import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, formatMB, type NonMacDesktopOS, type WallpaperItem } from '../types'
 import {
   getLocalizedLocation,
   getLocalizedStageDesc,
@@ -15,7 +15,9 @@ interface Props {
   wallpapers: WallpaperItem[]
   onSelectForStage: (wp: WallpaperItem) => void
   isMobile: boolean
+  nonMacDesktopOs: NonMacDesktopOS | null
   onCopyLink: () => void
+  onNonMacDmgAnyway: (wallpaperId: string) => void
   onCopyXhsId: () => void
 }
 
@@ -96,7 +98,15 @@ function WallpaperCard({
   )
 }
 
-export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCopyLink, onCopyXhsId }: Props) {
+export function WallpaperGallery({
+  wallpapers,
+  onSelectForStage,
+  isMobile,
+  nonMacDesktopOs,
+  onCopyLink,
+  onNonMacDmgAnyway,
+  onCopyXhsId
+}: Props) {
   const { lang, isEn, t } = useI18n()
   const [filter, setFilter] = useState<'all' | '5' | '3'>('all')
   const [lightboxWp, setLightboxWp] = useState<WallpaperItem | null>(null)
@@ -442,6 +452,25 @@ export function WallpaperGallery({ wallpapers, onSelectForStage, isMobile, onCop
                     >
                       {t('复制链接去 Mac 下载', 'Copy Link for Mac')}
                     </button>
+                  ) : nonMacDesktopOs ? (
+                    <>
+                      <button
+                        type="button"
+                        onClick={onCopyLink}
+                        className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-4 py-2 text-[12.5px] font-medium text-white transition hover:bg-[#0077ed]"
+                      >
+                        <Copy className="h-3.5 w-3.5" />
+                        {t('复制链接去 Mac 下载', 'Copy Link for Mac')}
+                      </button>
+                      <a
+                        href={DMG_URL}
+                        download={DMG_FILENAME}
+                        onClick={() => onNonMacDmgAnyway(lightboxWp.id)}
+                        className="px-1.5 text-[12px] text-white/55 underline decoration-white/25 underline-offset-4 transition hover:text-white/90 hover:decoration-white/70"
+                      >
+                        {t('仍要下载 .dmg', 'Download .dmg')}
+                      </a>
+                    </>
                   ) : (
                     <a
                       href={DMG_URL}

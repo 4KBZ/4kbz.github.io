@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { ArrowDown, Copy, Download, Sparkles } from 'lucide-react'
-import { APP_VERSION, DMG_FILENAME, DMG_URL, type WallpaperItem } from '../types'
+import { ArrowDown, ArrowUpRight, Copy, Download, Sparkles } from 'lucide-react'
+import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, type NonMacDesktopOS, type WallpaperItem } from '../types'
 import {
   getLocalizedStageDesc,
   getLocalizedStageLabel,
@@ -19,8 +19,11 @@ interface Props {
   onSelectWallpaper: (wp: WallpaperItem) => void
   onStageChange: (time: string, label: string) => void
   isMobile: boolean
+  nonMacDesktopOs: NonMacDesktopOS | null
   isCompactViewport: boolean
   onCopyLink: () => void
+  onNonMacSocial: () => void
+  onNonMacDmgAnyway: () => void
 }
 
 export function PinnedCinemaHero({
@@ -29,9 +32,13 @@ export function PinnedCinemaHero({
   onSelectWallpaper,
   onStageChange,
   isMobile,
+  nonMacDesktopOs,
   isCompactViewport,
-  onCopyLink
+  onCopyLink,
+  onNonMacSocial,
+  onNonMacDmgAnyway
 }: Props) {
+  const isNonMacDesktop = nonMacDesktopOs !== null
   const { lang, isEn, t } = useI18n()
   const sectionRef = useRef<HTMLDivElement | null>(null)
   const heroOverlayRef = useRef<HTMLDivElement | null>(null)
@@ -250,6 +257,27 @@ export function PinnedCinemaHero({
               <Copy className="h-4 w-4 shrink-0" />
               {t('复制官网链接，去 Mac 下载', 'Copy Link to Download on Mac')}
             </button>
+          ) : isNonMacDesktop ? (
+            <>
+              <button
+                type="button"
+                onClick={onCopyLink}
+                className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
+              >
+                <Copy className="h-4 w-4 shrink-0" />
+                {t('复制网址，留给 Mac 打开', 'Copy Link for Your Mac')}
+              </button>
+              <a
+                href={isEn ? X_URL : XHS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={onNonMacSocial}
+                className="inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:text-[15px]"
+              >
+                <span>{t('去小红书看 4K 预览图', 'Follow @4kbzapp on X')}</span>
+                <ArrowUpRight className="h-4 w-4 shrink-0 opacity-80" />
+              </a>
+            </>
           ) : (
             <a
               href={DMG_URL}
@@ -263,23 +291,53 @@ export function PinnedCinemaHero({
               {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
             </a>
           )}
-          <a
-            href="#curtain"
-            className="inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:text-[15px]"
-          >
-            {t('拉帘对比昼夜光影', 'Compare Day & Night')}
-          </a>
+          {!isNonMacDesktop && (
+            <a
+              href="#curtain"
+              className="inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:text-[15px]"
+            >
+              {t('拉帘对比昼夜光影', 'Compare Day & Night')}
+            </a>
+          )}
         </div>
 
-        <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
-          {t(
-            `v${APP_VERSION} · 兼容 Apple Silicon 与 Intel · 需 macOS 13+ · 完全免费`,
-            `v${APP_VERSION} · Apple Silicon & Intel · macOS 13+ · Completely Free`
-          )}
-        </p>
+        {isNonMacDesktop ? (
+          <div className="mt-4 flex flex-col items-center gap-1.5 text-[12px] leading-relaxed">
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3.5 py-1 text-white/85 backdrop-blur-md">
+              <span className="h-1.5 w-1.5 rounded-full bg-amber-400/90" />
+              <span>
+                {nonMacDesktopOs === 'windows'
+                  ? t('仅支持 macOS 13+ · 暂不支持 Windows', 'Built for macOS 13+ · Windows not supported')
+                  : t('仅支持 macOS 13+ · 暂不支持当前桌面系统', 'Built for macOS 13+ · macOS required')}
+              </span>
+            </div>
+            <p className="text-[11.5px] text-white/55 sm:text-[12px]">
+              {t('也可以先替 Mac 存好安装包：', 'Downloading for a Mac nearby?')}{' '}
+              <a
+                href={DMG_URL}
+                download={DMG_FILENAME}
+                onClick={onNonMacDmgAnyway}
+                className="text-white/75 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white/75"
+              >
+                {t(`仍要下载 Mac 版 .dmg (v${APP_VERSION})`, `Download macOS .dmg anyway (v${APP_VERSION})`)}
+              </a>
+            </p>
+          </div>
+        ) : (
+          <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
+            {t(
+              `v${APP_VERSION} · 兼容 Apple Silicon 与 Intel · 需 macOS 13+ · 完全免费`,
+              `v${APP_VERSION} · Apple Silicon & Intel · macOS 13+ · Completely Free`
+            )}
+          </p>
+        )}
 
         {!isCompactViewport && (
-          <div className="mt-10 flex flex-col items-center gap-1.5 text-[12px] font-medium text-white/70">
+          <div
+            className={`${
+              isNonMacDesktop ? 'mt-7' : 'mt-10'
+            } flex flex-col items-center gap-1.5 text-[12px] font-medium text-white/70`}
+          >
             <span>{t('向下滚动 · 亲手驱动 24 小时昼夜流转', 'Scroll down · Scrub through 24 hours of light')}</span>
             <ArrowDown className="h-4 w-4 animate-bounce text-sky-400" />
           </div>

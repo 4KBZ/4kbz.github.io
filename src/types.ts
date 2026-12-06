@@ -48,6 +48,35 @@ export const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f4080000000
 export const X_URL = 'https://x.com/4kbzapp'
 export const RELEASES_URL = 'https://github.com/4KBZ/4kbz.github.io/releases/latest'
 
+export type NonMacDesktopOS = 'windows' | 'linux'
+
+export interface VisitorDevice {
+  isMobile: boolean
+  nonMacDesktopOs: NonMacDesktopOS | null
+}
+
+export function detectVisitorDevice(): VisitorDevice {
+  if (typeof navigator === 'undefined') {
+    return { isMobile: false, nonMacDesktopOs: null }
+  }
+  const ua = navigator.userAgent || ''
+  const navWithUAData = navigator as Navigator & { userAgentData?: { platform?: string; mobile?: boolean } }
+  const rawPlatform = navWithUAData.userAgentData?.platform || navigator.platform || ''
+  const isIPadDesktopUA = /Macintosh|MacIntel/i.test(ua + ' ' + rawPlatform) && (navigator.maxTouchPoints ?? 0) > 1
+  const isMobile = Boolean(navWithUAData.userAgentData?.mobile) || /iPhone|iPad|iPod|Android|Mobile/i.test(ua) || isIPadDesktopUA
+  if (isMobile) {
+    return { isMobile: true, nonMacDesktopOs: null }
+  }
+  if (/Win/i.test(rawPlatform) || /Windows/i.test(ua)) {
+    return { isMobile: false, nonMacDesktopOs: 'windows' }
+  }
+  const isMac = /Mac/i.test(rawPlatform) || /Macintosh|Mac OS X/i.test(ua)
+  if (!isMac) {
+    return { isMobile: false, nonMacDesktopOs: 'linux' }
+  }
+  return { isMobile: false, nonMacDesktopOs: null }
+}
+
 export function getSolarPalette(timeStr: string, label: string): SolarPalette {
   const hour = parseInt((timeStr || '12:00').split(':')[0], 10)
   if ((label && (label.includes('极光') || label.toLowerCase().includes('aurora'))) || hour >= 22 || hour < 4) {
