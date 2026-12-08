@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T23:19:28+08:00",
+  "updatedAt": "2026-12-08T23:33:40+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.4.1",
   "downloadPageURL": "https://4kbz.github.io",
@@ -204,70 +204,70 @@
       "subtitleEn": "5 solar stages · From misty salt flats to mirrored starlight"
     },
     {
-      "id": "vol04_iceland",
+      "id": "vol04_hawaii_napali_coast",
       "vol": "Vol.04",
-      "title": "冰岛海上孤岛",
-      "subtitle": "5 时段随时间变幻 · 世界上最孤独的白屋昼夜",
-      "location": "冰岛 · 北大西洋",
+      "title": "夏威夷纳帕利海岸",
+      "subtitle": "5 时段太平洋刀锋海岸光影 · 从晨雾山谷到翡翠晴海与星河",
+      "location": "美国 · 夏威夷考艾岛",
       "heroIndex": 1,
       "stageCount": 5,
-      "fileSizeBytes": 17848610,
-      "thumbURL": "wallpapers/vol04_iceland/thumb.jpg?v=1200",
+      "fileSizeBytes": 14526220,
+      "thumbURL": "wallpapers/vol04_hawaii_napali_coast/thumb.jpg?v=1200",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "晨曦微光",
-          "desc": "柔粉朝霞洒向绿草孤岛 · 白屋静静苏醒",
-          "previewURL": "wallpapers/vol04_iceland/preview_1.jpg?v=2560",
+          "label": "晨雾微曦",
+          "desc": "柔粉晨光漫过山谷薄雾 · 轻浪微澜护眼",
+          "previewURL": "wallpapers/vol04_hawaii_napali_coast/preview_1.jpg?v=2560",
           "labelEn": "Soft Dawn",
-          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
+          "descEn": "Pastel morning mist drifting across emerald valleys · Calm coastal light"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
-          "label": "碧海正午",
-          "desc": "深蓝北大西洋托起翡翠孤岛 · 清新耐看",
-          "previewURL": "wallpapers/vol04_iceland/preview_2.jpg?v=2560",
+          "label": "翡翠晴海",
+          "desc": "祖母绿刀锋山脊与澄澈珊瑚浅海 · 通透清爽",
+          "previewURL": "wallpapers/vol04_hawaii_napali_coast/preview_2.jpg?v=2560",
           "labelEn": "Crisp Midday",
-          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
+          "descEn": "Sunlit cathedral ridges above crystal turquoise reef waters"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
-          "label": "落日熔金",
-          "desc": "粉橙余晖染红海面 · 暖光勾勒悬崖草坡",
-          "previewURL": "wallpapers/vol04_iceland/preview_3.jpg?v=2560",
+          "label": "熔金晚照",
+          "desc": "西斜暖阳染金火山褶皱绝壁 · 温柔暮光",
+          "previewURL": "wallpapers/vol04_hawaii_napali_coast/preview_3.jpg?v=2560",
           "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "descEn": "Warm golden-hour glow sculpting the fluted volcanic cliffs"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
-          "label": "冰蓝暮色",
-          "desc": "海雾与暮色交融 · 远离喧嚣的孤独美学",
-          "previewURL": "wallpapers/vol04_iceland/preview_4.jpg?v=2560",
+          "label": "静谧蓝调",
+          "desc": "深靛太平洋暮色轻笼海湾 · 克制深色",
+          "previewURL": "wallpapers/vol04_hawaii_napali_coast/preview_4.jpg?v=2560",
           "labelEn": "Blue Hour",
-          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
+          "descEn": "Deep Pacific indigo twilight settling over quiet coves"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
-          "label": "极光孤岛",
-          "desc": "翡翠绿极光划破孤岛夜空 · 氛围感拉满",
-          "previewURL": "wallpapers/vol04_iceland/preview_5.jpg?v=2560",
-          "labelEn": "Midnight Aurora",
-          "descEn": "Soft green aurora over tranquil midnight horizon · Eye-friendly dark palette"
+          "label": "瀚海星河",
+          "desc": "璀璨银河斜跨海岸暗夜山脊 · 深夜专注",
+          "previewURL": "wallpapers/vol04_hawaii_napali_coast/preview_5.jpg?v=2560",
+          "labelEn": "Starry Midnight",
+          "descEn": "Crisp Milky Way arching above the tranquil dark coastline"
         }
       ],
-      "titleEn": "Iceland Sea Island",
-      "locationEn": "Iceland · North Atlantic",
-      "subtitleEn": "5 solar stages · From Nordic dawn mist to tranquil midnight"
+      "titleEn": "Nā Pali Coast",
+      "locationEn": "USA · Kauaʻi, Hawaii",
+      "subtitleEn": "5 solar stages · From misty emerald cathedral cliffs to Pacific starlight"
     },
     {
       "id": "vol05_fuji",
@@ -988,70 +988,70 @@
       "subtitleEn": "3 solar stages · From volcanic caldera mist to starry ridge"
     },
     {
-      "id": "vol18_tongma",
+      "id": "vol18_zhangjiajie_cloud_peaks",
       "vol": "Vol.18",
-      "title": "安徽同马大堤",
-      "subtitle": "5 时段长江水杉湿地光影 · 从江南晨雾到静谧江夜星影",
-      "location": "中国 · 安徽安庆",
+      "title": "张家界云海峰林",
+      "subtitle": "5 时段武陵砂岩云海光影 · 从破晓仙雾到斜阳金峰与星夜",
+      "location": "中国 · 湖南张家界",
       "heroIndex": 0,
       "stageCount": 5,
-      "fileSizeBytes": 13414392,
-      "thumbURL": "wallpapers/vol18_tongma/thumb_v2.jpg",
+      "fileSizeBytes": 12788068,
+      "thumbURL": "wallpapers/vol18_zhangjiajie_cloud_peaks/thumb.jpg?v=1200",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "晨曦薄雾",
-          "desc": "柔金晨光穿透江岸薄雾 · 水杉林带与湿地轻雾流淌",
-          "previewURL": "wallpapers/vol18_tongma/preview_1_v2.jpg",
+          "label": "破晓云海",
+          "desc": "粉紫晨曦漫染深谷云涛 · 水墨仙境柔光",
+          "previewURL": "wallpapers/vol18_zhangjiajie_cloud_peaks/preview_1.jpg?v=2560",
           "labelEn": "Soft Dawn",
-          "descEn": "Golden morning rays filtering through delicate Jiangnan river mist"
+          "descEn": "Delicate rose-lavender dawn illuminating the sea of valley clouds"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
-          "label": "正午江天",
-          "desc": "初秋水杉夹岸蜿蜒 · 宽阔长江与湿地水天清朗",
-          "previewURL": "wallpapers/vol18_tongma/preview_2_v2.jpg",
+          "label": "晴岚奇峰",
+          "desc": "石英砂岩孤峰挺立澄澈晴空 · 层次分明",
+          "previewURL": "wallpapers/vol18_zhangjiajie_cloud_peaks/preview_2.jpg?v=2560",
           "labelEn": "Crisp Midday",
-          "descEn": "Early-autumn metasequoia levee along calm Yangtze wetlands"
+          "descEn": "Towering sandstone pillars & cliff pines above crisp white mist"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
-          "label": "晚霞映江",
-          "desc": "落日暖金染亮秋杉树梢 · 长江水面化作柔润霞光",
-          "previewURL": "wallpapers/vol18_tongma/preview_3_v2.jpg",
+          "label": "夕照金岩",
+          "desc": "琥珀落日染红千仞绝壁 · 云海泛起暖金",
+          "previewURL": "wallpapers/vol18_zhangjiajie_cloud_peaks/preview_3.jpg?v=2560",
           "labelEn": "Golden Sunset",
-          "descEn": "Warm amber-rose sunset glowing across the wide Yangtze River"
+          "descEn": "Warm amber sunset gilding sheer rock walls & drifting clouds"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
-          "label": "蓝调江堤",
-          "desc": "深蓝暮色轻覆江岸湿地 · 远江货轮与村落微灯初亮",
-          "previewURL": "wallpapers/vol18_tongma/preview_4_v2.jpg",
+          "label": "暮色苍山",
+          "desc": "静谧黛蓝暮霭沉入幽谷 · 沉稳低饱和",
+          "previewURL": "wallpapers/vol18_zhangjiajie_cloud_peaks/preview_4.jpg?v=2560",
           "labelEn": "Blue Hour",
-          "descEn": "Tranquil cobalt twilight with faint distant river & village lights"
+          "descEn": "Tranquil slate-blue twilight enveloping the misty karst peaks"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
-          "label": "星夜江影",
-          "desc": "清透深空微露银河星光 · 静谧江面映出远岸点点灯火",
-          "previewURL": "wallpapers/vol18_tongma/preview_5_v2.jpg",
+          "label": "星夜云谷",
+          "desc": "暗夜银河低垂奇峰云海之上 · 护眼深色",
+          "previewURL": "wallpapers/vol18_zhangjiajie_cloud_peaks/preview_5.jpg?v=2560",
           "labelEn": "Starry Midnight",
-          "descEn": "Clear dark riverside night reflecting subtle stars & distant lights"
+          "descEn": "Subtle Milky Way glowing softly above dark cloud-filled canyons"
         }
       ],
-      "titleEn": "Tongma River Dike",
-      "locationEn": "China · Anqing, Anhui",
-      "subtitleEn": "5 solar stages · Yangtze River metasequoia dike from misty Jiangnan dawn to quiet night"
+      "titleEn": "Zhangjiajie Cloud Peaks",
+      "locationEn": "China · Zhangjiajie, Hunan",
+      "subtitleEn": "5 solar stages · From misty sandstone pillars at dawn to starry sea of clouds"
     },
     {
       "id": "vol19_blacksand",
@@ -1120,70 +1120,70 @@
       "subtitleEn": "5 solar stages · From tidal morning mist to midnight aurora"
     },
     {
-      "id": "vol20_aranya",
+      "id": "vol20_whitsundays_hill_inlet",
       "vol": "Vol.20",
-      "title": "阿那亚海边礼堂",
-      "subtitle": "5 时段海天光影流转 · 从海上破晓到午夜星海",
-      "location": "中国 · 河北秦皇岛",
-      "heroIndex": 4,
+      "title": "白天堂漩涡沙洲",
+      "subtitle": "5 时段珊瑚海流沙漩涡光影 · 从粉雾晨潮到薄荷晴湾与南洋星河",
+      "location": "澳大利亚 · 圣灵群岛",
+      "heroIndex": 1,
       "stageCount": 5,
-      "fileSizeBytes": 27293885,
-      "thumbURL": "wallpapers/vol20_aranya/thumb.jpg?v=1200",
+      "fileSizeBytes": 12443734,
+      "thumbURL": "wallpapers/vol20_whitsundays_hill_inlet/thumb.jpg?v=1200",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "海上破晓",
-          "desc": "淡粉橘海面晨曦 · 轻浪柔光微亮",
-          "previewURL": "wallpapers/vol20_aranya/preview_1.jpg?v=2560",
+          "label": "粉雾晨潮",
+          "desc": "柔粉朝霞轻映丝绸浅滩 · 低饱和治愈",
+          "previewURL": "wallpapers/vol20_whitsundays_hill_inlet/preview_1.jpg?v=2560",
           "labelEn": "Soft Dawn",
-          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
+          "descEn": "Soft pastel dawn reflected across silky tidal sandbars"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
-          "label": "海风柔光",
-          "desc": "淡蓝晴空与风纹沙滩 · 清爽低饱和",
-          "previewURL": "wallpapers/vol20_aranya/preview_2.jpg?v=2560",
+          "label": "薄荷晴湾",
+          "desc": "薄荷碧海与纯白硅砂交织漩涡 · 清新通透",
+          "previewURL": "wallpapers/vol20_whitsundays_hill_inlet/preview_2.jpg?v=2560",
           "labelEn": "Crisp Midday",
-          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
+          "descEn": "Turquoise coral waters swirling through pure white silica sands"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
-          "label": "橘粉晚霞",
-          "desc": "珊瑚粉金海天余晖 · 暖阳漫过沙丘",
-          "previewURL": "wallpapers/vol20_aranya/preview_3.jpg?v=2560",
+          "label": "玫瑰暮汐",
+          "desc": "暖橘晚霞晕染蜿蜒水道 · 温柔海风暮色",
+          "previewURL": "wallpapers/vol20_whitsundays_hill_inlet/preview_3.jpg?v=2560",
           "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "descEn": "Warm coral-gold sunset tinting the winding shallow channels"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
-          "label": "蓝调暖灯",
-          "desc": "深靛暮色海平线 · 礼堂暖光初亮",
-          "previewURL": "wallpapers/vol20_aranya/preview_4.jpg?v=2560",
+          "label": "靛蓝海湾",
+          "desc": "静谧紫蓝暮色轻覆珊瑚浅湾 · 柔和护眼",
+          "previewURL": "wallpapers/vol20_whitsundays_hill_inlet/preview_4.jpg?v=2560",
           "labelEn": "Blue Hour",
-          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
+          "descEn": "Serene indigo-violet twilight over calm island waters"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
-          "label": "午夜星海",
-          "desc": "静谧暗夜微光银河 · 守望海边暖灯",
-          "previewURL": "wallpapers/vol20_aranya/preview_5.jpg?v=2560",
+          "label": "南洋星河",
+          "desc": "南半球璀璨银河横跨静谧海岬 · 深夜沉静",
+          "previewURL": "wallpapers/vol20_whitsundays_hill_inlet/preview_5.jpg?v=2560",
           "labelEn": "Starry Midnight",
-          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
+          "descEn": "Southern Milky Way arching over dark tranquil sandbar channels"
         }
       ],
-      "titleEn": "Aranya Seashore Chapel",
-      "locationEn": "China · Qinhuangdao",
-      "subtitleEn": "5 solar stages · From ocean daybreak to starlit coastal beacon"
+      "titleEn": "Whitsundays Hill Inlet",
+      "locationEn": "Australia · Whitsunday Islands",
+      "subtitleEn": "5 solar stages · Swirling white-silica sandbars from pastel dawn tide to southern Milky Way"
     },
     {
       "id": "vol21_henningsvaer_stadion",
@@ -1450,70 +1450,70 @@
       "subtitleEn": "5 solar stages · From lakeside torii dawn to midnight stars"
     },
     {
-      "id": "vol24_mont_saint_michel",
+      "id": "vol24_serengeti_kilimanjaro",
       "vol": "Vol.24",
-      "title": "圣米歇尔山",
-      "subtitle": "5 时段潮汐孤岛光影 · 从冬晨薄雾到午夜星河",
-      "location": "法国 · 诺曼底",
-      "heroIndex": 3,
+      "title": "乞力马扎罗雪峰",
+      "subtitle": "5 时段赤道雪山与旷野湿地光影 · 从草原晨雾到金合欢落日与静夜",
+      "location": "非洲 · 乞力马扎罗",
+      "heroIndex": 2,
       "stageCount": 5,
-      "fileSizeBytes": 9438348,
-      "thumbURL": "wallpapers/vol24_mont_saint_michel/thumb.jpg?v=1200",
+      "fileSizeBytes": 12577991,
+      "thumbURL": "wallpapers/vol24_serengeti_kilimanjaro/thumb.jpg?v=1200",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "冬晨薄雾",
-          "desc": "淡金晨曦轻吻石墙 · 潮水静面泛起薄雾",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_1.jpg?v=2560",
+          "label": "旷野晨雾",
+          "desc": "淡紫晨曦微染赤道雪顶 · 湿地薄雾轻浮",
+          "previewURL": "wallpapers/vol24_serengeti_kilimanjaro/preview_1.jpg?v=2560",
           "labelEn": "Soft Dawn",
-          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette"
+          "descEn": "Soft lavender first light on equatorial snows above misty marshland"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
-          "label": "正午晴澜",
-          "desc": "冬阳澄澈照亮孤岛 · 浅潮平缓倒映塔尖",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_2.jpg?v=2560",
+          "label": "晴空雪冠",
+          "desc": "湛蓝晴空下冰川雪冠倒映静水 · 开阔舒朗",
+          "previewURL": "wallpapers/vol24_serengeti_kilimanjaro/preview_2.jpg?v=2560",
           "labelEn": "Crisp Midday",
-          "descEn": "Balanced natural daylight · Clear, understated & glare-free"
+          "descEn": "Crisp glacier-crowned summit mirrored in calm savanna waters"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
-          "label": "暮色余晖",
-          "desc": "西斜暖阳轻染古城 · 暮色云影铺展潮湾",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_3.jpg?v=2560",
+          "label": "赤道金山",
+          "desc": "炽金晚霞点亮雪峰与金合欢剪影 · 旷野诗意",
+          "previewURL": "wallpapers/vol24_serengeti_kilimanjaro/preview_3.jpg?v=2560",
           "labelEn": "Golden Sunset",
-          "descEn": "Warm low-angle evening clouds · Calm golden-hour transition"
+          "descEn": "Fiery golden alpenglow & acacia silhouette reflected in amber water"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
-          "label": "蓝调华灯",
-          "desc": "深蓝暮色笼罩海湾 · 古堡暖光倒映静水",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_4.jpg?v=2560",
+          "label": "暮色草原",
+          "desc": "深蓝暮霭笼罩静谧湿地与云带 · 克制沉稳",
+          "previewURL": "wallpapers/vol24_serengeti_kilimanjaro/preview_4.jpg?v=2560",
           "labelEn": "Blue Hour",
-          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready"
+          "descEn": "Deep cobalt twilight settling across the quiet savanna plain"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
-          "label": "午夜星河",
-          "desc": "冬夜繁星轻悬塔尖 · 幽静海湾微光守夜",
-          "previewURL": "wallpapers/vol24_mont_saint_michel/preview_5.jpg?v=2560",
+          "label": "静夜雪峰",
+          "desc": "暗夜微光下雪顶隐现纯净倒影 · 极致护眼",
+          "previewURL": "wallpapers/vol24_serengeti_kilimanjaro/preview_5.jpg?v=2560",
           "labelEn": "Starry Midnight",
-          "descEn": "Calm dark-sky starlight · Minimalist & easy on the eyes at night"
+          "descEn": "Ultra-calm midnight darkness with faint starlit snowpeak reflection"
         }
       ],
-      "titleEn": "Mont-Saint-Michel",
-      "locationEn": "France · Normandy",
-      "subtitleEn": "5 solar stages · From tidal morning haze to lit medieval abbey"
+      "titleEn": "Mount Kilimanjaro Reflection",
+      "locationEn": "East Africa · Amboseli & Kilimanjaro",
+      "subtitleEn": "5 solar stages · Equatorial glacier peak & acacia savanna mirrored from misty dawn to quiet night"
     },
     {
       "id": "vol25_sayram_lake_overlook",
