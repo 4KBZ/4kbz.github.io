@@ -41,7 +41,7 @@ export interface SolarPalette {
   accentHex: string
 }
 
-export const APP_VERSION = '1.4.1'
+export const APP_VERSION = '1.4.2'
 export const DMG_FILENAME = `4KBZ-v${APP_VERSION}.dmg`
 export const DMG_URL = `https://4kbz.github.io/releases/${DMG_FILENAME}`
 export const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834'
