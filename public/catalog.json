@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T00:02:06+08:00",
+  "updatedAt": "2026-12-09T08:03:50+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.4.1",
   "downloadPageURL": "https://4kbz.github.io",
@@ -14,9 +14,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 18170092,
-      "heicFileName": "Lofoten_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol01_lofoten/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol01_lofoten/Lofoten_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -82,9 +80,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 18464759,
-      "heicFileName": "Tekapo_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol02_tekapo/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol02_tekapo/Tekapo_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -150,9 +146,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 13100238,
-      "heicFileName": "Uyuni_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol03_uyuni/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol03_uyuni/Uyuni_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -218,9 +212,7 @@
       "heroIndex": 1,
       "stageCount": 5,
       "fileSizeBytes": 14526220,
-      "heicFileName": "HawaiiNaPaliCoast_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol04_hawaii_napali_coast/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol04_hawaii_napali_coast/HawaiiNaPaliCoast_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -286,9 +278,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 12168332,
-      "heicFileName": "Fuji_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol05_fuji/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol05_fuji/Fuji_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -349,69 +339,67 @@
       "id": "vol06_matterhorn",
       "vol": "Vol.06",
       "title": "马特洪峰",
-      "subtitle": "5 时段阿尔卑斯碎石冰湖光影 · 从马特洪峰晨曦到午夜星河",
+      "subtitle": "5 时段高海拔纯净镜湖光影 · 从破晓初金到鎏金金山与墨蓝星穹",
       "location": "瑞士 · 采尔马特",
       "heroIndex": 2,
       "stageCount": 5,
-      "fileSizeBytes": 14036510,
-      "heicFileName": "Matterhorn_5Stage_4K_v2.heic",
-      "thumbURL": "wallpapers/vol06_matterhorn/thumb_v2.jpg",
-      "heicURL": "wallpapers/vol06_matterhorn/Matterhorn_5Stage_4K_v2.heic",
+      "fileSizeBytes": 11378249,
+      "thumbURL": "wallpapers/vol06_matterhorn/thumb_v3.jpg",
       "stages": [
         {
           "index": 0,
           "time": "06:30",
           "hour": 6.5,
-          "label": "清晨柔光",
-          "desc": "微凉晨曦轻吻东壁峰顶 · 碎石浅滩静卧冷蓝晨影",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_1_v2.jpg",
-          "labelEn": "Soft Dawn",
-          "descEn": "Pastel rose-lavender first light on the east face · Cool alpine shore"
+          "label": "破晓初金",
+          "desc": "香槟玫瑰初阳轻吻峰尖 · 远岸薄霭如镜",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_1_v3.jpg",
+          "labelEn": "First Alpenglow",
+          "descEn": "Delicate champagne-rose first light on the summit above misty mirror water"
         },
         {
           "index": 1,
           "time": "12:00",
           "hour": 12.0,
-          "label": "澄澈正午",
-          "desc": "湛蓝高空映衬金字塔雪峰 · 冰湖清澈见底护眼通透",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_2_v2.jpg",
-          "labelEn": "Crisp Midday",
-          "descEn": "Clear high-altitude daylight · Rocky alpine tarn & glare-free clarity"
+          "label": "澄澈镜湖",
+          "desc": "偏振深蔚蓝晴空与高海拔静水 · 纯净通透",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_2_v3.jpg",
+          "labelEn": "Obsidian Mirror",
+          "descEn": "Crisp alpine azure sky & monumental peak mirrored in pure glacial water"
         },
         {
           "index": 2,
           "time": "18:30",
           "hour": 18.5,
-          "label": "日落晚霞",
-          "desc": "暖粉霞光点燃马特洪峰雪顶 · 高山镜湖对称倒映",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_3_v2.jpg",
-          "labelEn": "Alpenglow Sunset",
-          "descEn": "Warm pink-orange alpenglow on the summit · Mirror tarn reflection"
+          "label": "鎏金金山",
+          "desc": "琥珀斜阳雕塑点亮片麻岩雪脊 · 冷暖交响",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_3_v3.jpg",
+          "labelEn": "Golden Alpenglow",
+          "descEn": "Warm amber sunset sculpting the East Face gneiss ridges over tranquil water"
         },
         {
           "index": 3,
           "time": "20:30",
           "hour": 20.5,
-          "label": "入夜蓝调",
-          "desc": "静谧深靛暮色笼罩山谷 · 礁石与湖面沉静克制耐看",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_4_v2.jpg",
-          "labelEn": "Blue Hour",
-          "descEn": "Deep indigo alpine twilight · Calm dark shoreline & dark-mode ready"
+          "label": "丝绒蓝调",
+          "desc": "皇家深靛蓝暮空沉入冰湖 · 克制高级",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_4_v3.jpg",
+          "labelEn": "Velvet Blue Hour",
+          "descEn": "Deep royal-cobalt twilight reflected across obsidian-blue alpine water"
         },
         {
           "index": 4,
           "time": "00:00",
           "hour": 0.0,
-          "label": "午夜星河",
-          "desc": "纯净暗夜星河悬于雪峰之上 · 冰湖隐映微弱星光",
-          "previewURL": "wallpapers/vol06_matterhorn/preview_5_v2.jpg",
-          "labelEn": "Starry Midnight",
-          "descEn": "Subtle natural Milky Way over the dark peak · Eye-friendly night tone"
+          "label": "墨蓝星穹",
+          "desc": "深空银白星河斜跨暗夜雪峰 · 极致护眼",
+          "previewURL": "wallpapers/vol06_matterhorn/preview_5_v3.jpg",
+          "labelEn": "Obsidian Starlight",
+          "descEn": "Crisp silver Milky Way arching behind the dark summit · OLED dark-mode ready"
         }
       ],
       "titleEn": "Matterhorn Peak",
       "locationEn": "Switzerland · Zermatt",
-      "subtitleEn": "5 alpine tarn stages · From first Matterhorn dawn to starry midnight"
+      "subtitleEn": "5 solar stages · High-alpine obsidian mirror lake from champagne dawn to golden alpenglow & stars"
     },
     {
       "id": "vol07_monument",
@@ -422,9 +410,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 18467244,
-      "heicFileName": "Monument_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol07_monument/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol07_monument/Monument_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -490,9 +476,7 @@
       "heroIndex": 3,
       "stageCount": 5,
       "fileSizeBytes": 18130929,
-      "heicFileName": "Faroe_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol08_faroe/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol08_faroe/Faroe_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -558,9 +542,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 17961297,
-      "heicFileName": "SnowLake_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol09_snowlake/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol09_snowlake/SnowLake_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -626,9 +608,7 @@
       "heroIndex": 1,
       "stageCount": 3,
       "fileSizeBytes": 10549044,
-      "heicFileName": "ChangbaiTianchi_3Stage_4K.heic",
       "thumbURL": "wallpapers/vol10_changbai/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol10_changbai/ChangbaiTianchi_3Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -674,9 +654,7 @@
       "heroIndex": 1,
       "stageCount": 3,
       "fileSizeBytes": 11285198,
-      "heicFileName": "GuilinLiRiver_3Stage_4K.heic",
       "thumbURL": "wallpapers/vol11_guilin/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol11_guilin/GuilinLiRiver_3Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -722,9 +700,7 @@
       "heroIndex": 1,
       "stageCount": 3,
       "fileSizeBytes": 10424433,
-      "heicFileName": "YosemiteValley_3Stage_4K.heic",
       "thumbURL": "wallpapers/vol12_yosemite/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol12_yosemite/YosemiteValley_3Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -770,9 +746,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 14597983,
-      "heicFileName": "DolomitesFunes_5Stage_4K_v2.heic",
       "thumbURL": "wallpapers/vol13_funes/thumb_v2.jpg",
-      "heicURL": "wallpapers/vol13_funes/DolomitesFunes_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
@@ -838,9 +812,7 @@
       "heroIndex": 1,
       "stageCount": 3,
       "fileSizeBytes": 11762120,
-      "heicFileName": "DolomitesSeceda_3Stage_4K.heic",
       "thumbURL": "wallpapers/vol14_seceda/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol14_seceda/DolomitesSeceda_3Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -886,9 +858,7 @@
       "heroIndex": 0,
       "stageCount": 3,
       "fileSizeBytes": 8127103,
-      "heicFileName": "BaikalBlueIce_3Stage_4K.heic",
       "thumbURL": "wallpapers/vol15_baikal/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol15_baikal/BaikalBlueIce_3Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -934,9 +904,7 @@
       "heroIndex": 1,
       "stageCount": 3,
       "fileSizeBytes": 9199180,
-      "heicFileName": "FreycinetCoast_3Stage_4K.heic",
       "thumbURL": "wallpapers/vol16_freycinet/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol16_freycinet/FreycinetCoast_3Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -982,9 +950,7 @@
       "heroIndex": 1,
       "stageCount": 3,
       "fileSizeBytes": 8528875,
-      "heicFileName": "MountBromo_3Stage_4K.heic",
       "thumbURL": "wallpapers/vol17_bromo/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol17_bromo/MountBromo_3Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1030,9 +996,7 @@
       "heroIndex": 0,
       "stageCount": 5,
       "fileSizeBytes": 12788068,
-      "heicFileName": "ZhangjiajieCloudPeaks_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol18_zhangjiajie_cloud_peaks/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol18_zhangjiajie_cloud_peaks/ZhangjiajieCloudPeaks_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1098,9 +1062,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 13530657,
-      "heicFileName": "IcelandBlackSand_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol19_blacksand/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol19_blacksand/IcelandBlackSand_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1166,9 +1128,7 @@
       "heroIndex": 1,
       "stageCount": 5,
       "fileSizeBytes": 12443734,
-      "heicFileName": "WhitsundaysHillInlet_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol20_whitsundays_hill_inlet/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol20_whitsundays_hill_inlet/WhitsundaysHillInlet_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1234,9 +1194,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 14616018,
-      "heicFileName": "HenningsvaerStadion_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol21_henningsvaer_stadion/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol21_henningsvaer_stadion/HenningsvaerStadion_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1302,9 +1260,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 14743392,
-      "heicFileName": "ElCapitan_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol22_el_capitan/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol22_el_capitan/ElCapitan_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1370,9 +1326,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 15610458,
-      "heicFileName": "OmuroFuji_5Stage_4K_v2.heic",
       "thumbURL": "wallpapers/vol23_omuro_fuji/thumb_v2.jpg",
-      "heicURL": "wallpapers/vol23_omuro_fuji/OmuroFuji_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
@@ -1438,9 +1392,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 10706955,
-      "heicFileName": "HakoneAshiFuji_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol26_hakone_ashi_fuji/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol26_hakone_ashi_fuji/HakoneAshiFuji_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1506,9 +1458,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 12577991,
-      "heicFileName": "SerengetiKilimanjaro_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol24_serengeti_kilimanjaro/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol24_serengeti_kilimanjaro/SerengetiKilimanjaro_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1574,9 +1524,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 15795405,
-      "heicFileName": "SayramLakeOverlook_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol25_sayram_lake_overlook/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol25_sayram_lake_overlook/SayramLakeOverlook_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1642,9 +1590,7 @@
       "heroIndex": 1,
       "stageCount": 5,
       "fileSizeBytes": 17734723,
-      "heicFileName": "JiuzhaigouFiveFlowerLake_5Stage_4K_v2.heic",
       "thumbURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/thumb_v2.jpg",
-      "heicURL": "wallpapers/vol27_jiuzhaigou_five_flower_lake/JiuzhaigouFiveFlowerLake_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
@@ -1710,9 +1656,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 11332190,
-      "heicFileName": "OiaSantoriniCaldera_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol28_oia_santorini_caldera/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol28_oia_santorini_caldera/OiaSantoriniCaldera_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1778,9 +1722,7 @@
       "heroIndex": 1,
       "stageCount": 5,
       "fileSizeBytes": 12049210,
-      "heicFileName": "MorigeleRiverSteppe_5Stage_4K_v2.heic",
       "thumbURL": "wallpapers/vol29_morigele_river_steppe/thumb_v2.jpg",
-      "heicURL": "wallpapers/vol29_morigele_river_steppe/MorigeleRiverSteppe_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
@@ -1901,9 +1843,7 @@
           "descEn": "OLED-dark alpine night · Softly lit fairytale spires overlooking dark valley",
           "previewURL": "wallpapers/vol30_neuschwanstein_castle/preview_5.jpg?v=2560"
         }
-      ],
-      "heicFileName": "NeuschwansteinCastle_5Stage_4K.heic",
-      "heicURL": "wallpapers/vol30_neuschwanstein_castle/NeuschwansteinCastle_5Stage_4K.heic"
+      ]
     },
     {
       "id": "vol31_dali_erhai_pastoral",
@@ -1914,9 +1854,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 10973426,
-      "heicFileName": "DaliErhaiPastoral_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol31_dali_erhai_pastoral/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol31_dali_erhai_pastoral/DaliErhaiPastoral_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -1982,9 +1920,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 14974269,
-      "heicFileName": "GrindelwaldAlpinePasture_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol32_grindelwald_alpine_pasture/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol32_grindelwald_alpine_pasture/GrindelwaldAlpinePasture_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2050,9 +1986,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 11967823,
-      "heicFileName": "TorresDelPainePehoe_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol33_torres_del_paine_pehoe/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol33_torres_del_paine_pehoe/TorresDelPainePehoe_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2118,9 +2052,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 12067074,
-      "heicFileName": "KirkjufellKirkjufellsfoss_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol34_kirkjufell_kirkjufellsfoss/KirkjufellKirkjufellsfoss_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2186,9 +2118,7 @@
       "heroIndex": 3,
       "stageCount": 5,
       "fileSizeBytes": 14076923,
-      "heicFileName": "ShirakawagoWinterValley_5Stage_4K_v2.heic",
       "thumbURL": "wallpapers/vol35_shirakawago_winter_valley/thumb_v2.jpg",
-      "heicURL": "wallpapers/vol35_shirakawago_winter_valley/ShirakawagoWinterValley_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
@@ -2254,9 +2184,7 @@
       "heroIndex": 0,
       "stageCount": 5,
       "fileSizeBytes": 12657151,
-      "heicFileName": "OldManOfStorrSkye_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol36_old_man_of_storr_skye/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol36_old_man_of_storr_skye/OldManOfStorrSkye_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2322,9 +2250,7 @@
       "heroIndex": 0,
       "stageCount": 5,
       "fileSizeBytes": 14295932,
-      "heicFileName": "YuanyangHaniTerraces_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol37_yuanyang_hani_terraces/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol37_yuanyang_hani_terraces/YuanyangHaniTerraces_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2390,9 +2316,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 11777766,
-      "heicFileName": "DeadvleiNamibDesert_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol38_deadvlei_namib_desert/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol38_deadvlei_namib_desert/DeadvleiNamibDesert_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2458,9 +2382,7 @@
       "heroIndex": 1,
       "stageCount": 5,
       "fileSizeBytes": 12472519,
-      "heicFileName": "MoraineLakeTenPeaks_5Stage_4K_v2.heic",
       "thumbURL": "wallpapers/vol39_moraine_lake_ten_peaks/thumb_v2.jpg",
-      "heicURL": "wallpapers/vol39_moraine_lake_ten_peaks/MoraineLakeTenPeaks_5Stage_4K_v2.heic",
       "stages": [
         {
           "index": 0,
@@ -2526,9 +2448,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 10723299,
-      "heicFileName": "LenggacuoMountGongga_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol40_lenggacuo_mount_gongga/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol40_lenggacuo_mount_gongga/LenggacuoMountGongga_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2594,9 +2514,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 11827661,
-      "heicFileName": "ComoBellagio_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol41_como_bellagio/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol41_como_bellagio/ComoBellagio_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2662,9 +2580,7 @@
       "heroIndex": 0,
       "stageCount": 5,
       "fileSizeBytes": 15348006,
-      "heicFileName": "HemuSnowVillage_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol42_hemu_snow_village/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol42_hemu_snow_village/HemuSnowVillage_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2730,9 +2646,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 12897186,
-      "heicFileName": "LauterbrunnenValley_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol43_lauterbrunnen_valley/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol43_lauterbrunnen_valley/LauterbrunnenValley_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2798,9 +2712,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 10561740,
-      "heicFileName": "MilfordSoundMitrePeak_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol44_milford_sound_mitre_peak/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol44_milford_sound_mitre_peak/MilfordSoundMitrePeak_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2866,9 +2778,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 11883388,
-      "heicFileName": "HuangshanWinterClouds_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol45_huangshan_winter_clouds/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol45_huangshan_winter_clouds/HuangshanWinterClouds_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -2934,9 +2844,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 11880629,
-      "heicFileName": "NamtsoNyenchenTanglha_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol46_namtso_nyenchen_tanglha/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol46_namtso_nyenchen_tanglha/NamtsoNyenchenTanglha_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -3002,9 +2910,7 @@
       "heroIndex": 4,
       "stageCount": 5,
       "fileSizeBytes": 9042568,
-      "heicFileName": "BieiSolitarySpruce_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol47_biei_solitary_spruce/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol47_biei_solitary_spruce/BieiSolitarySpruce_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -3070,9 +2976,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 12182414,
-      "heicFileName": "PreikestolenLysefjord_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol48_preikestolen_lysefjord/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol48_preikestolen_lysefjord/PreikestolenLysefjord_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -3138,9 +3042,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 13783098,
-      "heicFileName": "HorseshoeBendArizona_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol49_horseshoe_bend_arizona/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol49_horseshoe_bend_arizona/HorseshoeBendArizona_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
@@ -3206,9 +3108,7 @@
       "heroIndex": 2,
       "stageCount": 5,
       "fileSizeBytes": 13275614,
-      "heicFileName": "BigSurBixbyBridge_5Stage_4K.heic",
       "thumbURL": "wallpapers/vol50_big_sur_bixby_bridge/thumb.jpg?v=1200",
-      "heicURL": "wallpapers/vol50_big_sur_bixby_bridge/BigSurBixbyBridge_5Stage_4K.heic",
       "stages": [
         {
           "index": 0,
