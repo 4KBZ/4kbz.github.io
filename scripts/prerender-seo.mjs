@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Build-time SEO & GEO Static Pre-renderer for 4KBZ (https://4kbz.github.io)
+ * Build-time SEO & GEO Static Pre-renderer for 4KBZ (https://4kbz.com)
  *
  * Runs automatically right after `vite build`:
  * 1. Injects Chinese static SEO HTML + JSON-LD (@graph: Organization, WebSite, SoftwareApplication, FAQPage, ItemList) into dist/index.html
@@ -23,7 +23,9 @@ const ROOT_DIR = path.resolve(__dirname, '..')
 const DIST_DIR = path.join(ROOT_DIR, 'dist')
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public')
 
-const SITE_ORIGIN = 'https://4kbz.github.io'
+const SITE_ORIGIN = 'https://4kbz.com'
+const CNAME_DOMAIN = '4kbz.com'
+const UMAMI_DOMAINS = '4kbz.com,www.4kbz.com,4kbz.github.io'
 const INDEXNOW_KEY = '4kbz8f6d2e9a1c4b7e3f5a0d9c8b2e1f'
 const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834'
 const X_URL = 'https://x.com/4kbzapp'
@@ -910,7 +912,7 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
       defer
       src="https://cloud.umami.is/script.js"
       data-website-id="${UMAMI_WEBSITE_ID}"
-      data-domains="4kbz.github.io"
+      data-domains="${UMAMI_DOMAINS}"
     ></script>
   </head>
   <body>
@@ -1200,7 +1202,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
       defer
       src="https://cloud.umami.is/script.js"
       data-website-id="${UMAMI_WEBSITE_ID}"
-      data-domains="4kbz.github.io"
+      data-domains="${UMAMI_DOMAINS}"
     ></script>
   </head>
   <body>
@@ -1415,7 +1417,7 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
       defer
       src="https://cloud.umami.is/script.js"
       data-website-id="${UMAMI_WEBSITE_ID}"
-      data-domains="4kbz.github.io"
+      data-domains="${UMAMI_DOMAINS}"
     ></script>
   </head>
   <body>
@@ -1746,7 +1748,7 @@ function main() {
       '<meta property="og:image:alt" content="4KBZ — 挪威罗弗敦峡湾 4K Mac 昼夜动态壁纸预览" />',
       '<meta property="og:image:alt" content="4KBZ — Lofoten Fjord 4K Solar-Dynamic Mac Wallpaper Preview" />'
     )
-    .replace('<meta property="og:url" content="https://4kbz.github.io/" />', '<meta property="og:url" content="https://4kbz.github.io/en/" />')
+    .replace(`<meta property="og:url" content="${SITE_ORIGIN}/" />`, `<meta property="og:url" content="${SITE_ORIGIN}/en/" />`)
     .replace(
       /<meta property="og:title" content="[^"]*" \/>/,
       '<meta property="og:title" content="4KBZ — Free 4K Solar Dynamic Wallpaper App for Mac" />'
@@ -1763,7 +1765,7 @@ function main() {
       /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/>/,
       `<meta name="twitter:description" content="${catalog.wallpapers.length}+ original 4K solar-dynamic .heic wallpapers for macOS. Just 6.1 MB, shifts naturally from dawn to midnight." />`
     )
-    .replace('<link rel="canonical" href="https://4kbz.github.io/" />', '<link rel="canonical" href="https://4kbz.github.io/en/" />')
+    .replace(`<link rel="canonical" href="${SITE_ORIGIN}/" />`, `<link rel="canonical" href="${SITE_ORIGIN}/en/" />`)
     // Rewrite Vite root-relative './' asset URLs in <head>/<body> to '../' for /en/index.html
     .replace(/(href|src)="\.\/(assets\/|favicon|apple-touch-icon)/g, '$1="../$2')
     .replace('<!-- SEO_JSON_LD -->', enJsonLd)
@@ -1821,6 +1823,7 @@ function main() {
   fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), generateRobotsTxt(), 'utf8')
   fs.writeFileSync(path.join(DIST_DIR, 'llms.txt'), generateLlmsTxt(catalog, appVersion, dmgUrl), 'utf8')
   fs.writeFileSync(path.join(DIST_DIR, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY + '\n', 'utf8')
+  fs.writeFileSync(path.join(DIST_DIR, 'CNAME'), CNAME_DOMAIN + '\n', 'utf8')
   fs.writeFileSync(
     path.join(DIST_DIR, '.nojekyll'),
     '',

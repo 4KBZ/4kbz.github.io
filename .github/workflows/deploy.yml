@@ -64,18 +64,18 @@ jobs:
             const cat = JSON.parse(fs.readFileSync("public/catalog.json", "utf8"));
             const latest = (cat.wallpapers || []).slice(-6);
             const urlList = [
-              "https://4kbz.github.io/",
-              "https://4kbz.github.io/en/",
-              "https://4kbz.github.io/mac-dynamic-wallpaper.html",
-              "https://4kbz.github.io/4k-mac-wallpapers.html",
-              "https://4kbz.github.io/sitemap.xml",
-              ...latest.map(w => `https://4kbz.github.io/wallpapers/${w.id}.html`),
-              ...latest.map(w => `https://4kbz.github.io/en/wallpapers/${w.id}.html`)
+              "https://4kbz.com/",
+              "https://4kbz.com/en/",
+              "https://4kbz.com/mac-dynamic-wallpaper.html",
+              "https://4kbz.com/4k-mac-wallpapers.html",
+              "https://4kbz.com/sitemap.xml",
+              ...latest.map(w => `https://4kbz.com/wallpapers/${w.id}.html`),
+              ...latest.map(w => `https://4kbz.com/en/wallpapers/${w.id}.html`)
             ];
             const payload = JSON.stringify({
-              host: "4kbz.github.io",
+              host: "4kbz.com",
               key: "4kbz8f6d2e9a1c4b7e3f5a0d9c8b2e1f",
-              keyLocation: "https://4kbz.github.io/4kbz8f6d2e9a1c4b7e3f5a0d9c8b2e1f.txt",
+              keyLocation: "https://4kbz.com/4kbz8f6d2e9a1c4b7e3f5a0d9c8b2e1f.txt",
               urlList
             });
             fetch("https://api.indexnow.org/indexnow", {

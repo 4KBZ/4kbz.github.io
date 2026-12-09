@@ -1,12 +1,12 @@
 # 4KBZ 壁纸研究所 — Mac 原生 4K 动态壁纸软件 & 超清电脑桌面壁纸官网
 
-**[4KBZ 壁纸研究所 (4kbz.github.io)](https://4kbz.github.io/)** 是专为 macOS 打造的免费纯原生 SwiftUI **4K 昼夜动态壁纸客户端**（Apple 公证签名，仅 6.1 MB），收录 **50+ 套** 基于苹果原生 `apple_desktop:solar` `.heic` 太阳轨迹引擎的原创 4K 超清桌面壁纸——设置后退出 App 依然随日升月落自然切换，零后台 CPU 与内存耗电。
+**[4KBZ 壁纸研究所 (4kbz.com)](https://4kbz.com/)** 是专为 macOS 打造的免费纯原生 SwiftUI **4K 昼夜动态壁纸客户端**（Apple 公证签名，仅 6.1 MB），收录 **50+ 套** 基于苹果原生 `apple_desktop:solar` `.heic` 太阳轨迹引擎的原创 4K 超清桌面壁纸——设置后退出 App 依然随日升月落自然切换，零后台 CPU 与内存耗电。
 
-- **中文官网首页**：[https://4kbz.github.io/](https://4kbz.github.io/)
-- **English Official Site**：[https://4kbz.github.io/en/](https://4kbz.github.io/en/)
-- **Mac 原生 `.heic` 动态壁纸技术指南**：[https://4kbz.github.io/mac-dynamic-wallpaper.html](https://4kbz.github.io/mac-dynamic-wallpaper.html)
-- **免费 4K 超清桌面壁纸全集（50+ 套图鉴）**：[https://4kbz.github.io/4k-mac-wallpapers.html](https://4kbz.github.io/4k-mac-wallpapers.html)
-- **图片站点地图 / AI 索引**：[`sitemap.xml`](https://4kbz.github.io/sitemap.xml) · [`llms.txt`](https://4kbz.github.io/llms.txt)
+- **中文官网首页**：[https://4kbz.com/](https://4kbz.com/)
+- **English Official Site**：[https://4kbz.com/en/](https://4kbz.com/en/)
+- **Mac 原生 `.heic` 动态壁纸技术指南**：[https://4kbz.com/mac-dynamic-wallpaper.html](https://4kbz.com/mac-dynamic-wallpaper.html)
+- **免费 4K 超清桌面壁纸全集（50+ 套图鉴）**：[https://4kbz.com/4k-mac-wallpapers.html](https://4kbz.com/4k-mac-wallpapers.html)
+- **图片站点地图 / AI 索引**：[`sitemap.xml`](https://4kbz.com/sitemap.xml) · [`llms.txt`](https://4kbz.com/llms.txt)
 
 ## Tech Stack
 
@@ -24,4 +24,4 @@ npm run dev
 npm run build
 ```
 
-Pushing to `main` (including automated `public/catalog.json` updates from [`4KBZ/wallpaper-studio`](https://github.com/4KBZ/wallpaper-studio)) automatically rebuilds all static SEO pages and deploys to https://4kbz.github.io via GitHub Actions.
+Pushing to `main` (including automated `public/catalog.json` updates from [`4KBZ/wallpaper-studio`](https://github.com/4KBZ/wallpaper-studio)) automatically rebuilds all static SEO pages and deploys to https://4kbz.com via GitHub Actions.

@@ -179,8 +179,8 @@ export function App() {
       copyText(
         isEn ? `${SITE_ORIGIN}/en/` : SITE_ORIGIN,
         t(
-          '已复制 https://4kbz.github.io — 发到 Mac 浏览器打开即可下载',
-          'Copied https://4kbz.github.io/en/ — open on your Mac to download'
+          '已复制 https://4kbz.com — 发到 Mac 浏览器打开即可下载',
+          'Copied https://4kbz.com/en/ — open on your Mac to download'
         )
       )
     },
@@ -451,7 +451,7 @@ export function App() {
                   className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)]"
                 >
                   <Copy className="h-4 w-4" />
-                  {t('复制 4kbz.github.io 去 Mac 下载', 'Copy 4kbz.github.io for your Mac')}
+                  {t('复制 4kbz.com 去 Mac 下载', 'Copy 4kbz.com for your Mac')}
                 </button>
               ) : isNonMacDesktop ? (
                 <>
