@@ -101,6 +101,22 @@ export function PinnedCinemaHero({
     }
 
     const ctx = gsap.context(() => {
+      const getOpeningTransform = () => {
+        const frame = hardwareFrameRef.current
+        if (!frame) return { scale: 1.46, y: 26 }
+        const rectW = frame.offsetWidth || 800
+        const rectH = frame.offsetHeight || 520
+        const screenW = Math.max(320, rectW - 28)
+        const screenH = Math.max(200, rectH - 48)
+        const scale = Math.min(
+          2.6,
+          Math.max(1.38, (window.innerWidth + 16) / screenW, (window.innerHeight + 16) / screenH)
+        )
+        const frameCenterY = frame.offsetTop + rectH / 2
+        const y = window.innerHeight / 2 - frameCenterY + 7.5 * scale
+        return { scale, y }
+      }
+
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: el,
@@ -109,6 +125,7 @@ export function PinnedCinemaHero({
           pin: true,
           scrub: 0.75,
           anticipatePin: 1,
+          invalidateOnRefresh: true,
           onUpdate: (self) => {
             setScrollProgress(self.progress)
             if (self.progress > 0.24) {
@@ -135,13 +152,13 @@ export function PinnedCinemaHero({
       tl.fromTo(
         hardwareFrameRef.current,
         {
-          scale: 1.46,
-          y: 26,
+          scale: () => getOpeningTransform().scale,
+          y: () => getOpeningTransform().y,
           rotateX: 0
         },
         {
           scale: 1,
-          y: -14,
+          y: 0,
           rotateX: 0,
           duration: 0.26,
           ease: 'power2.inOut'
@@ -197,7 +214,7 @@ export function PinnedCinemaHero({
       ref={sectionRef}
       id="cinema"
       className={`relative z-10 flex w-full flex-col items-center overflow-hidden ${
-        isCompactViewport ? 'justify-start pb-14 pt-24' : 'min-h-screen justify-center pt-12'
+        isCompactViewport ? 'justify-start pb-14 pt-24' : 'h-screen min-h-[600px] justify-center pb-4 pt-[64px]'
       }`}
     >
       {/* Opening Full-Bleed Hero Overlay: on compact/mobile renders cleanly ABOVE hardware; on desktop floats over full-bleed 100vh canvas */}
@@ -351,8 +368,17 @@ export function PinnedCinemaHero({
       {/* Space Black MacBook Pro Morphing Hardware Stage */}
       <div
         ref={hardwareFrameRef}
-        className="relative mx-auto w-[92vw] max-w-[1160px] px-1 will-change-transform sm:px-0"
-        style={{ perspective: '1600px' }}
+        className={`relative mx-auto px-1 will-change-transform sm:px-0 ${
+          isCompactViewport ? 'w-[92vw] max-w-[1160px]' : ''
+        }`}
+        style={
+          isCompactViewport
+            ? { perspective: '1600px' }
+            : {
+                perspective: '1600px',
+                width: 'min(92vw, 1140px, max(480px, calc((100dvh - 360px) * 1.6 + 26px)))'
+              }
+        }
       >
         <div
           ref={bezelRef}
@@ -466,7 +492,7 @@ export function PinnedCinemaHero({
       {/* Pinned Solar Arc HUD (appears once hardware zooms into frame) */}
       <div
         ref={hudRef}
-        className="relative z-20 mt-5 flex w-full max-w-[820px] flex-col items-center gap-3 px-4"
+        className="relative z-20 mt-3.5 flex w-full max-w-[820px] flex-col items-center gap-2.5 px-4 sm:mt-4"
       >
         {/* Celestial 24-Hour Solar Arc SVG */}
         <div className="relative flex w-full max-w-[340px] flex-col items-center">

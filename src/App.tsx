@@ -248,10 +248,10 @@ export function App() {
           <a href="#cinema" className="group inline-flex items-center gap-2.5 text-[15.5px] font-semibold tracking-[-0.02em] text-white">
             <img
               src={publicAsset('favicon.svg?v=2')}
-              alt="4KBZ 壁纸研究所"
+              alt=""
               width={20}
               height={20}
-              className="rounded-[6px] transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110"
+              className="h-5 w-5 shrink-0 rounded-[6px] transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110"
             />
             <span>4KBZ</span>
           </a>
