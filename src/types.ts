@@ -41,12 +41,32 @@ export interface SolarPalette {
   accentHex: string
 }
 
+export const SITE_ORIGIN = 'https://4kbz.github.io'
 export const APP_VERSION = '1.4.2'
 export const DMG_FILENAME = `4KBZ-v${APP_VERSION}.dmg`
-export const DMG_URL = `https://4kbz.github.io/releases/${DMG_FILENAME}`
+export const DMG_URL = `${SITE_ORIGIN}/releases/${DMG_FILENAME}`
 export const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834'
 export const X_URL = 'https://x.com/4kbzapp'
 export const RELEASES_URL = 'https://github.com/4KBZ/4kbz.github.io/releases/latest'
+export const GITHUB_ORG_URL = 'https://github.com/4KBZ'
+
+export function isEnSubpath(): boolean {
+  if (typeof window === 'undefined') return false
+  return /\/en(\/|$)/.test(window.location.pathname)
+}
+
+export function publicAsset(relPath: string): string {
+  const clean = relPath.replace(/^\.?\//, '')
+  return isEnSubpath() ? `../${clean}` : `./${clean}`
+}
+
+export function wallpaperDetailHref(id: string, isEn: boolean): string {
+  const onEnPath = isEnSubpath()
+  if (isEn) {
+    return onEnPath ? `./wallpapers/${id}.html` : `./en/wallpapers/${id}.html`
+  }
+  return onEnPath ? `../wallpapers/${id}.html` : `./wallpapers/${id}.html`
+}
 
 export type NonMacDesktopOS = 'windows' | 'linux'
 

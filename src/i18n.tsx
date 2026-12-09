@@ -14,6 +14,7 @@ export const WALLPAPER_EN_MAP: Record<string, WallpaperEnMeta> = {
   vol01_lofoten: { title: 'Lofoten Fjord', location: 'Norway · Lofoten Islands' },
   vol02_tekapo: { title: 'Lake Tekapo Church', location: 'New Zealand · South Island' },
   vol03_uyuni: { title: 'Salar de Uyuni Mirror', location: 'Bolivia · Uyuni Salt Flats' },
+  vol04_iceland: { title: 'Iceland Sea Island', location: 'Iceland · North Atlantic' },
   vol04_hawaii_napali_coast: { title: 'Nā Pali Coast', location: 'USA · Kauaʻi, Hawaii' },
   vol05_fuji: { title: 'Mount Fuji Reflection', location: 'Japan · Lake Kawaguchi' },
   vol06_matterhorn: { title: 'Matterhorn Peak', location: 'Switzerland · Zermatt' },
@@ -28,12 +29,15 @@ export const WALLPAPER_EN_MAP: Record<string, WallpaperEnMeta> = {
   vol15_baikal: { title: 'Lake Baikal Blue Ice', location: 'Russia · Siberia' },
   vol16_freycinet: { title: 'Freycinet Coast', location: 'Australia · Tasmania' },
   vol17_bromo: { title: 'Mount Bromo', location: 'Indonesia · East Java' },
+  vol18_tongma: { title: 'Tongma River Dike', location: 'China · Anqing, Anhui' },
   vol18_zhangjiajie_cloud_peaks: { title: 'Zhangjiajie Cloud Peaks', location: 'China · Zhangjiajie, Hunan' },
   vol19_blacksand: { title: 'Reynisfjara Black Sand', location: 'Iceland · Vík' },
+  vol20_aranya: { title: 'Aranya Seashore Chapel', location: 'China · Qinhuangdao' },
   vol20_whitsundays_hill_inlet: { title: 'Whitsundays Hill Inlet', location: 'Australia · Whitsunday Islands' },
   vol21_henningsvaer_stadion: { title: 'Henningsvær Stadion', location: 'Norway · Lofoten Islands' },
   vol22_el_capitan: { title: 'El Capitan', location: 'USA · Yosemite National Park' },
   vol23_omuro_fuji: { title: 'Mount Omuro & Fuji', location: 'Japan · Ito, Shizuoka' },
+  vol24_mont_saint_michel: { title: 'Mont-Saint-Michel', location: 'France · Normandy' },
   vol24_serengeti_kilimanjaro: { title: 'Mount Kilimanjaro Reflection', location: 'East Africa · Amboseli & Kilimanjaro' },
   vol25_sayram_lake_overlook: { title: 'Sayram Lake Overlook', location: 'China · Xinjiang' },
   vol26_hakone_ashi_fuji: { title: 'Lake Ashi & Fuji', location: 'Japan · Hakone, Kanagawa' },
@@ -41,6 +45,7 @@ export const WALLPAPER_EN_MAP: Record<string, WallpaperEnMeta> = {
   vol28_oia_santorini_caldera: { title: 'Oia Santorini Caldera', location: 'Greece · Santorini' },
   vol29_morigele_river_steppe: { title: 'Morigele River Steppe', location: 'China · Hulunbuir' },
   vol30_reine_lofoten_bay: { title: 'Reine Fishing Village', location: 'Norway · Reine, Lofoten' },
+  vol30_neuschwanstein_castle: { title: 'Neuschwanstein Castle', location: 'Germany · Bavaria, Neuschwanstein' },
   vol31_dali_erhai_pastoral: { title: 'Erhai Pastoral', location: 'China · Dali, Yunnan' },
   vol32_grindelwald_alpine_pasture: { title: 'Grindelwald Alpine Pasture', location: 'Switzerland · Bernese Oberland' },
   vol33_torres_del_paine_pehoe: { title: 'Torres del Paine & Pehoé', location: 'Chile · Patagonia' },
@@ -118,6 +123,13 @@ export function getLocalizedStageDesc(stage: WallpaperStage, lang: Lang): string
   return 'Quiet starry night · Dark-mode friendly'
 }
 
+export const ZH_SEO_TITLE = '4KBZ 壁纸研究所 — 免费 Mac 4K 动态壁纸软件 & 超清电脑桌面壁纸下载'
+export const EN_SEO_TITLE = '4KBZ — Free 4K Solar Dynamic Wallpaper App for Mac (macOS .heic)'
+export const ZH_SEO_DESC =
+  '4KBZ 壁纸研究所是专为 macOS 打造的免费原生 4K 动态壁纸软件，精选 50+ 套随日升月落自动变幻的苹果原生 .heic 昼夜动态壁纸与 4K 超清桌面壁纸。纯 SwiftUI 构建，仅 6.1 MB，退出 App 零后台耗电，适配 MacBook Retina 与 5K 显示器。'
+export const EN_SEO_DESC =
+  'Free native SwiftUI macOS wallpaper app featuring 50+ original 4K solar-dynamic .heic wallpapers crafted for MacBook Retina & 5K displays. Just 6.1 MB — shifts naturally from dawn to midnight with zero background CPU.'
+
 function detectInitialLang(): Lang {
   if (typeof window === 'undefined') return 'zh'
   try {
@@ -125,12 +137,14 @@ function detectInitialLang(): Lang {
     const q = params.get('lang')?.toLowerCase()
     if (q === 'en' || q === 'zh') return q
 
+    if (/\/en(\/|$)/.test(window.location.pathname)) return 'en'
+
     const saved = window.localStorage.getItem(STORAGE_KEY)
     if (saved === 'en' || saved === 'zh') return saved
 
-    const langs = navigator.languages?.length ? navigator.languages : [navigator.language || 'zh']
-    const primary = (langs[0] || 'zh').toLowerCase()
-    return primary.startsWith('zh') ? 'zh' : 'en'
+    const docLang = (document.documentElement.lang || '').toLowerCase()
+    if (docLang.startsWith('en')) return 'en'
+    return 'zh'
   } catch {
     return 'zh'
   }
@@ -166,18 +180,10 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN'
-    document.title =
-      lang === 'en'
-        ? '4KBZ — 4K Solar-Dynamic Wallpapers for Mac'
-        : '4KBZ — 为 Mac 而生的 4K 昼夜动态壁纸'
+    document.title = lang === 'en' ? EN_SEO_TITLE : ZH_SEO_TITLE
     const metaDesc = document.querySelector('meta[name="description"]')
     if (metaDesc) {
-      metaDesc.setAttribute(
-        'content',
-        lang === 'en'
-          ? 'Native SwiftUI 4K solar-dynamic wallpaper app for macOS. Just 6.1 MB — keeps shifting with sunrise and sunset even after you quit.'
-          : '纯原生 SwiftUI 打造的 macOS 4K 随时间变幻动态壁纸客户端。仅 6.1 MB，退出 App 依然随当地日升月落自然流转。'
-      )
+      metaDesc.setAttribute('content', lang === 'en' ? EN_SEO_DESC : ZH_SEO_DESC)
     }
   }, [lang])
 

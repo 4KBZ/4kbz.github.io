@@ -9,10 +9,13 @@ import {
   DMG_FILENAME,
   DMG_URL,
   RELEASES_URL,
+  SITE_ORIGIN,
   XHS_URL,
   X_URL,
   detectVisitorDevice,
   getSolarPalette,
+  isEnSubpath,
+  publicAsset,
   type CatalogData,
   type SolarPalette,
   type WallpaperItem
@@ -125,7 +128,7 @@ export function App() {
 
   // Fetch catalog.json and resolve CloudBase 2560px CDN URLs
   useEffect(() => {
-    fetch('./catalog.json')
+    fetch(publicAsset('catalog.json'))
       .then((r) => r.json())
       .then((data: CatalogData) => {
         const base = data.baseURL ? (data.baseURL.endsWith('/') ? data.baseURL : data.baseURL + '/') : './'
@@ -174,10 +177,10 @@ export function App() {
         trackEvent('web_nonmac_action', { os: nonMacDesktopOs, action: 'copy_link', section, lang })
       }
       copyText(
-        isEn ? 'https://4kbz.github.io/?lang=en' : 'https://4kbz.github.io',
+        isEn ? `${SITE_ORIGIN}/en/` : SITE_ORIGIN,
         t(
           '已复制 https://4kbz.github.io — 发到 Mac 浏览器打开即可下载',
-          'Copied https://4kbz.github.io — open on your Mac to download'
+          'Copied https://4kbz.github.io/en/ — open on your Mac to download'
         )
       )
     },
@@ -244,8 +247,8 @@ export function App() {
         <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 sm:px-10">
           <a href="#cinema" className="group inline-flex items-center gap-2.5 text-[15.5px] font-semibold tracking-[-0.02em] text-white">
             <img
-              src="./favicon.svg?v=2"
-              alt="4KBZ"
+              src={publicAsset('favicon.svg?v=2')}
+              alt="4KBZ 壁纸研究所"
               width={20}
               height={20}
               className="rounded-[6px] transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110"
@@ -281,18 +284,21 @@ export function App() {
             >
               {t('小红书', 'X @4kbzapp')}
             </a>
-            <button
-              type="button"
-              onClick={() => {
-                trackEvent('web_lang_switch', { to: isEn ? 'zh' : 'en' })
-                toggleLang()
+            <a
+              href={isEn ? (isEnSubpath() ? '../' : './') : isEnSubpath() ? './' : './en/'}
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                  e.preventDefault()
+                  trackEvent('web_lang_switch', { to: isEn ? 'zh' : 'en' })
+                  toggleLang()
+                }
               }}
               aria-label={t('Switch to English', '切换为中文')}
               className="inline-flex items-center gap-1 rounded-full border border-white/15 bg-white/[0.06] px-2.5 py-1 text-[11.5px] font-medium text-white/85 transition hover:border-white/30 hover:bg-white/12 hover:text-white"
             >
               <Globe className="h-3 w-3 opacity-80" />
               <span>{isEn ? '中文' : 'EN'}</span>
-            </button>
+            </a>
             {isMobile || isNonMacDesktop ? (
               <button
                 type="button"
@@ -370,28 +376,25 @@ export function App() {
                 const a = isEn ? item.aEn : item.aZh
                 return (
                   <div key={item.qZh} className="border-b border-white/[0.09] py-5">
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(isOpen ? -1 : idx)}
-                      className="flex w-full items-center justify-between gap-4 text-left text-[17px] font-semibold tracking-[-0.015em] text-[#f5f5f7] transition hover:text-white"
-                    >
-                      <span>{q}</span>
-                      <Plus
-                        className={`h-5 w-5 shrink-0 text-[#a1a1a6] transition-transform duration-300 ${
-                          isOpen ? 'rotate-45 text-white' : ''
-                        }`}
-                      />
-                    </button>
-                    {isOpen && (
-                      <motion.p
-                        initial={{ opacity: 0, y: -6 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.25 }}
+                      <button
+                        type="button"
+                        aria-expanded={isOpen}
+                        onClick={() => setOpenFaq(isOpen ? -1 : idx)}
+                        className="flex w-full items-center justify-between gap-4 text-left text-[17px] font-semibold tracking-[-0.015em] text-[#f5f5f7] transition hover:text-white"
+                      >
+                        <span>{q}</span>
+                        <Plus
+                          className={`h-5 w-5 shrink-0 text-[#a1a1a6] transition-transform duration-300 ${
+                            isOpen ? 'rotate-45 text-white' : ''
+                          }`}
+                        />
+                      </button>
+                      <p
+                        hidden={!isOpen}
                         className="mt-3.5 max-w-[760px] text-[15px] leading-[1.68] text-[#a1a1a6]"
                       >
                         {a}
-                      </motion.p>
-                    )}
+                      </p>
                   </div>
                 )
               })}
@@ -558,10 +561,16 @@ export function App() {
                 </button>
               </>
             )}
-            <a href="./privacy.html" className="transition hover:text-white">
+            <a href={publicAsset('mac-dynamic-wallpaper.html')} className="transition hover:text-white">
+              {t('Mac 动态壁纸指南', 'Mac Dynamic Wallpapers')}
+            </a>
+            <a href={publicAsset('4k-mac-wallpapers.html')} className="transition hover:text-white">
+              {t('4K 超清壁纸图鉴', '4K Wallpaper Catalog')}
+            </a>
+            <a href={publicAsset('privacy.html')} className="transition hover:text-white">
               {t('隐私政策', 'Privacy')}
             </a>
-            <a href="./support.html" className="transition hover:text-white">
+            <a href={publicAsset('support.html')} className="transition hover:text-white">
               {t('技术支持', 'Support')}
             </a>
             <a

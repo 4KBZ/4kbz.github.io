@@ -1,7 +1,18 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, Copy, Download, X } from 'lucide-react'
-import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, formatMB, type NonMacDesktopOS, type WallpaperItem } from '../types'
+import {
+  APP_VERSION,
+  DMG_FILENAME,
+  DMG_URL,
+  XHS_URL,
+  X_URL,
+  formatMB,
+  publicAsset,
+  wallpaperDetailHref,
+  type NonMacDesktopOS,
+  type WallpaperItem
+} from '../types'
 import {
   getLocalizedLocation,
   getLocalizedStageDesc,
@@ -46,6 +57,13 @@ function WallpaperCard({
   }, [hoverIdx !== null, wp.id])
 
   const activeStage = hoverIdx !== null ? wp.stages[hoverIdx] : null
+  const isEn = lang === 'en'
+  const localTitle = getLocalizedTitle(wp, lang)
+  const localLoc = getLocalizedLocation(wp, lang)
+  const detailHref = wallpaperDetailHref(wp.id, isEn)
+  const seoImgAlt = isEn
+    ? `${localTitle}${localLoc ? ` (${localLoc})` : ''} — 4K Mac ${wp.stageCount}-Stage Solar Dynamic Wallpaper | 4KBZ`
+    : `${localTitle}${localLoc ? `（${localLoc}）` : ''} — 4K超清 Mac ${wp.stageCount}时段昼夜动态壁纸 | 4KBZ`
 
   return (
     <motion.article
@@ -61,7 +79,7 @@ function WallpaperCard({
       <div className="relative aspect-[16/10] overflow-hidden rounded-[18px] border border-white/[0.09] bg-[#111113] transition-all duration-500 ease-out group-hover:-translate-y-1.5 group-hover:border-white/25 group-hover:shadow-[0_26px_54px_rgba(0,0,0,0.65)]">
         <img
           src={activeStage ? activeStage.previewURL : wp.thumbURL}
-          alt={getLocalizedTitle(wp, lang)}
+          alt={seoImgAlt}
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         />
@@ -87,13 +105,27 @@ function WallpaperCard({
 
       <div className="mt-3 flex items-baseline justify-between gap-2 px-1">
         <h3 className="text-[15px] font-semibold tracking-[-0.015em] text-[#f5f5f7]">
-          {getLocalizedTitle(wp, lang)}
+          <a
+            href={detailHref}
+            onClick={(e) => {
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                e.preventDefault()
+                e.stopPropagation()
+                onOpen(wp)
+              } else {
+                e.stopPropagation()
+              }
+            }}
+            className="transition hover:text-white"
+          >
+            {localTitle}
+          </a>
         </h3>
         <span className="shrink-0 text-[11.5px] tabular-nums text-[#6e6e73]">
           {wp.vol} · {t(`${wp.stageCount} 时段`, `${wp.stageCount} stages`)}
         </span>
       </div>
-      <p className="mt-0.5 px-1 text-[12.5px] text-[#6e6e73]">{getLocalizedLocation(wp, lang)}</p>
+      <p className="mt-0.5 px-1 text-[12.5px] text-[#6e6e73]">{localLoc}</p>
     </motion.article>
   )
 }
@@ -162,7 +194,11 @@ export function WallpaperGallery({
               >
                 <img
                   src={wp.thumbURL}
-                  alt={wp.title}
+                  alt={
+                    isEn
+                      ? `${getLocalizedTitle(wp, lang)} — 4KBZ 4K Mac Dynamic Wallpaper`
+                      : `${wp.title} — 4KBZ Mac 4K 动态壁纸`
+                  }
                   loading="lazy"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
@@ -183,7 +219,11 @@ export function WallpaperGallery({
               >
                 <img
                   src={wp.thumbURL}
-                  alt={wp.title}
+                  alt={
+                    isEn
+                      ? `${getLocalizedTitle(wp, lang)} — 4KBZ 4K Mac Dynamic Wallpaper`
+                      : `${wp.title} — 4KBZ Mac 4K 动态壁纸`
+                  }
                   loading="lazy"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
@@ -204,7 +244,7 @@ export function WallpaperGallery({
               {t('云端持续免费上新', 'Free Cloud Updates')}
             </p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              {t(`精选 ${wallpapers.length || 32} 套昼夜光影。`, `${wallpapers.length || 32} Solar-Dynamic Scenes.`)}
+              {t(`精选 ${wallpapers.length || 50} 套 Mac 4K 昼夜动态壁纸。`, `${wallpapers.length || 50} 4K Solar-Dynamic Mac Wallpapers.`)}
             </h2>
             <p className="mt-3 text-[16px] text-[#a1a1a6]">
               {t(
@@ -289,8 +329,8 @@ export function WallpaperGallery({
                       </div>
                     ) : (
                       <img
-                        src="./xiaohongshu.png"
-                        alt="小红书"
+                        src={publicAsset('xiaohongshu.png')}
+                        alt="小红书 4KBZ壁纸研究所"
                         width={44}
                         height={44}
                         className="h-11 w-11 shrink-0 rounded-[11px] shadow-[0_8px_24px_rgba(255,36,66,0.35)] transition-transform duration-300 group-hover:scale-105"
@@ -433,6 +473,13 @@ export function WallpaperGallery({
                 </div>
 
                 <div className="flex flex-wrap items-center gap-2">
+                  <a
+                    href={wallpaperDetailHref(lightboxWp.id, isEn)}
+                    className="inline-flex items-center gap-1 rounded-full border border-white/15 px-3.5 py-2 text-[12.5px] font-medium text-[#d2d2d7] transition hover:border-white/30 hover:bg-white/10 hover:text-white"
+                  >
+                    <span>{t('独立图集页', 'Wallpaper Page')}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5 opacity-80" />
+                  </a>
                   <button
                     type="button"
                     onClick={() => {

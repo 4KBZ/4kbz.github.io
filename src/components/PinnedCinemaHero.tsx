@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { ArrowDown, ArrowUpRight, Copy, Download, Sparkles } from 'lucide-react'
-import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, type NonMacDesktopOS, type WallpaperItem } from '../types'
+import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, publicAsset, type NonMacDesktopOS, type WallpaperItem } from '../types'
 import {
   getLocalizedStageDesc,
   getLocalizedStageLabel,
@@ -210,37 +210,41 @@ export function PinnedCinemaHero({
             : `${isHeroInteractive ? 'pointer-events-auto' : 'pointer-events-none'} absolute inset-0 z-30 flex flex-col items-center justify-center px-6`
         } text-center`}
       >
-        <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3.5 py-1.5 text-[12px] font-medium text-white/90 backdrop-blur-xl sm:mb-5 sm:px-4 sm:text-[13px]">
-          <Sparkles className="h-3.5 w-3.5 shrink-0 text-sky-400" />
-          <span>{t('4KBZ 壁纸研究所 · 纯原生 macOS 客户端', '4KBZ Wallpaper Lab · Native macOS App')}</span>
-        </div>
+        <h1 className="flex flex-col items-center">
+          <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3.5 py-1.5 text-[12px] font-medium tracking-normal text-white/90 backdrop-blur-xl sm:mb-5 sm:px-4 sm:text-[13px]">
+            <Sparkles className="h-3.5 w-3.5 shrink-0 text-sky-400" />
+            <span>
+              {t('4KBZ 壁纸研究所 · Mac 原生 4K 动态壁纸软件', '4KBZ Wallpaper Lab · Native 4K Dynamic Wallpapers for Mac')}
+            </span>
+          </span>
 
-        <h1 className="text-aurora mb-4 text-[38px] font-bold leading-[1.06] tracking-[-0.036em] drop-shadow-[0_12px_36px_rgba(0,0,0,0.65)] sm:mb-5 sm:text-[58px] md:text-[76px]">
-          {isEn ? (
-            <>
-              Your Mac Desktop,
-              <br />
-              Alive with Time.
-            </>
-          ) : (
-            <>
-              你的桌面，
-              <br />
-              从此有昼夜。
-            </>
-          )}
+          <span className="text-aurora mb-4 block text-[38px] font-bold leading-[1.06] tracking-[-0.036em] drop-shadow-[0_12px_36px_rgba(0,0,0,0.65)] sm:mb-5 sm:text-[58px] md:text-[76px]">
+            {isEn ? (
+              <>
+                Your Mac Desktop,
+                <br />
+                Alive with Time.
+              </>
+            ) : (
+              <>
+                你的桌面，
+                <br />
+                从此有昼夜。
+              </>
+            )}
+          </span>
         </h1>
 
-        <p className="mx-auto mb-7 max-w-[580px] text-[15px] leading-[1.55] text-white/85 drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)] sm:mb-8 sm:text-[19px]">
+        <p className="mx-auto mb-7 max-w-[600px] text-[15px] leading-[1.55] text-white/85 drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)] sm:mb-8 sm:text-[19px]">
           {isEn ? (
             <>
-              4K solar-dynamic wallpapers crafted for Retina &amp; 5K displays.
+              Free 4K solar-dynamic wallpapers crafted for MacBook Retina &amp; 5K displays.
               <br className="hidden sm:inline" />
               Just 6.1&nbsp;MB — keeps shifting from dawn to midnight even after you quit.
             </>
           ) : (
             <>
-              为 Retina 与 5K 屏幕打造的 4K 随时间变幻动态壁纸。
+              专为 Mac Retina 与 5K 屏幕打造的免费 4K 超清昼夜动态壁纸。
               <br className="hidden sm:inline" />
               轻至 6.1&nbsp;MB，退出 App 依然随日升月落自然流转。
             </>
@@ -414,8 +418,8 @@ export function PinnedCinemaHero({
               {(['finder', 'safari', 'messages', 'photos', 'music', 'terminal', 'settings'] as const).map((icon) => (
                 <img
                   key={icon}
-                  src={`./dock/${icon}.png?v=256`}
-                  alt={icon}
+                  src={publicAsset(`dock/${icon}.png?v=256`)}
+                  alt={`macOS ${icon}`}
                   width={32}
                   height={32}
                   className="h-8 w-8 object-contain drop-shadow-[0_2px_5px_rgba(0,0,0,0.4)]"
@@ -424,8 +428,8 @@ export function PinnedCinemaHero({
               <span className="mx-1 h-5 w-px bg-white/25" />
               <span className="relative flex h-8 w-8 items-center justify-center">
                 <img
-                  src="./favicon.svg?v=2"
-                  alt="4KBZ"
+                  src={publicAsset('favicon.svg?v=2')}
+                  alt="4KBZ macOS App Icon"
                   width={26}
                   height={26}
                   className="h-[26px] w-[26px] rounded-[6.5px] drop-shadow-[0_2px_8px_rgba(60,212,255,0.45)]"
