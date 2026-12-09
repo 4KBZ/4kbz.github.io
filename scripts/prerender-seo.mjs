@@ -903,9 +903,12 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" type="image/svg+xml" href="${rootRel}favicon.svg?v=2" />
-    <link rel="icon" type="image/png" sizes="32x32" href="${rootRel}favicon-32.png?v=2" />
-    <link rel="apple-touch-icon" sizes="180x180" href="${rootRel}apple-touch-icon.png?v=2" />
+    <link rel="icon" href="${rootRel}favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="96x96" href="${rootRel}favicon-96.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="${rootRel}favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="144x144" href="${rootRel}favicon-144.png" />
+    <link rel="icon" type="image/svg+xml" href="${rootRel}favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="${rootRel}apple-touch-icon.png" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script
@@ -1193,9 +1196,12 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./favicon-96.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="144x144" href="./favicon-144.png" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script
@@ -1408,9 +1414,12 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./favicon-96.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="144x144" href="./favicon-144.png" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script
