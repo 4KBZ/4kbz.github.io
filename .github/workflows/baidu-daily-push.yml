@@ -1,0 +1,57 @@
+name: Baidu Daily SEO URL Push
+
+on:
+  schedule:
+    - cron: '25 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  baidu-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout catalog
+        uses: actions/checkout@v4
+      - name: Push rotating canonical URLs within daily Baidu quota
+        env:
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const token = process.env.BAIDU_PUSH_TOKEN;
+            if (!token) { console.log("BAIDU_PUSH_TOKEN not set, skipping."); process.exit(0); }
+            const endpoint = `http://data.zz.baidu.com/urls?site=https://4kbz.com&token=${token}`;
+            const cat = JSON.parse(fs.readFileSync("public/catalog.json", "utf8"));
+            const allUrls = [
+              "https://4kbz.com/",
+              "https://4kbz.com/mac-dynamic-wallpaper.html",
+              "https://4kbz.com/4k-mac-wallpapers.html",
+              "https://4kbz.com/support.html",
+              ...(cat.wallpapers || []).map(w => `https://4kbz.com/wallpapers/${w.id}.html`)
+            ];
+            const dayIndex = Math.floor(Date.now() / 86400000);
+            const offset = (dayIndex * 9) % allUrls.length;
+            const rotated = [...allUrls.slice(offset), ...allUrls.slice(0, offset)];
+            (async () => {
+              const first = rotated[0];
+              const probeRes = await fetch(endpoint, {
+                method: "POST",
+                headers: { "Content-Type": "text/plain" },
+                body: first + "\n"
+              });
+              const probeJson = await probeRes.json().catch(() => ({}));
+              console.log("Baidu daily probe:", probeRes.status, probeJson);
+              const remain = Number(probeJson.remain || 0);
+              if (remain > 0 && rotated.length > 1) {
+                const batch = rotated.slice(1, 1 + Math.min(remain, allUrls.length - 1));
+                const batchRes = await fetch(endpoint, {
+                  method: "POST",
+                  headers: { "Content-Type": "text/plain" },
+                  body: batch.join("\n") + "\n"
+                });
+                console.log("Baidu daily batch (" + batch.length + " URLs):", batchRes.status, await batchRes.text());
+              }
+            })().catch(e => console.log("Baidu daily push skipped:", e.message));
+          '

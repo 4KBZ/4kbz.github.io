@@ -84,3 +84,40 @@ jobs:
               body: payload
             }).then(r => console.log("IndexNow HTTP status:", r.status)).catch(e => console.log("IndexNow skipped:", e.message));
           '
+      - name: Push latest URLs to Baidu Search Resource Platform
+        continue-on-error: true
+        env:
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const token = process.env.BAIDU_PUSH_TOKEN;
+            if (!token) { console.log("BAIDU_PUSH_TOKEN not set, skipping."); process.exit(0); }
+            const endpoint = `http://data.zz.baidu.com/urls?site=https://4kbz.com&token=${token}`;
+            const cat = JSON.parse(fs.readFileSync("public/catalog.json", "utf8"));
+            const latest = (cat.wallpapers || []).slice(-6).reverse();
+            const candidates = [
+              ...latest.map(w => `https://4kbz.com/wallpapers/${w.id}.html`),
+              "https://4kbz.com/mac-dynamic-wallpaper.html",
+              "https://4kbz.com/4k-mac-wallpapers.html"
+            ];
+            (async () => {
+              const probeRes = await fetch(endpoint, {
+                method: "POST",
+                headers: { "Content-Type": "text/plain" },
+                body: "https://4kbz.com/\n"
+              });
+              const probeJson = await probeRes.json().catch(() => ({}));
+              console.log("Baidu probe:", probeRes.status, probeJson);
+              const remain = Number(probeJson.remain || 0);
+              if (remain > 0) {
+                const batch = candidates.slice(0, remain);
+                const batchRes = await fetch(endpoint, {
+                  method: "POST",
+                  headers: { "Content-Type": "text/plain" },
+                  body: batch.join("\n") + "\n"
+                });
+                console.log("Baidu batch:", batchRes.status, await batchRes.text());
+              }
+            })().catch(e => console.log("Baidu push skipped:", e.message));
+          '
