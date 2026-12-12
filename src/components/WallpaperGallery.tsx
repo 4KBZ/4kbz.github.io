@@ -144,13 +144,8 @@ export function WallpaperGallery({
   const [lightboxWp, setLightboxWp] = useState<WallpaperItem | null>(null)
   const [lbStage, setLbStage] = useState(0)
 
-  const openLightbox = (wp: WallpaperItem, source: 'marquee' | 'grid') => {
-    trackEvent('web_wallpaper_preview', {
-      wallpaper_id: wp.id,
-      vol: wp.vol,
-      source,
-      lang
-    })
+  const openLightbox = (wp: WallpaperItem, _source: 'marquee' | 'grid') => {
+    trackEvent('web_wallpaper_preview', { wallpaper_id: wp.id })
     setLightboxWp(wp)
   }
 
@@ -370,7 +365,7 @@ export function WallpaperGallery({
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() =>
-                        trackEvent('web_social_click', { target: isEn ? 'x' : 'rednote', section: 'gallery', lang })
+                        trackEvent('web_social_click', { target: isEn ? 'x' : 'rednote', section: 'gallery' })
                       }
                       className={`btn-shine inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[12.5px] font-semibold text-white transition hover:-translate-y-0.5 ${
                         isEn
@@ -528,9 +523,7 @@ export function WallpaperGallery({
                       onClick={() =>
                         trackEvent('web_download_dmg', {
                           section: 'lightbox',
-                          version: APP_VERSION,
-                          wallpaper_id: lightboxWp.id,
-                          lang
+                          wallpaper_id: lightboxWp.id
                         })
                       }
                       className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-4 py-2 text-[12.5px] font-medium text-white transition hover:bg-[#0077ed]"

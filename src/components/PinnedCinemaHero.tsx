@@ -303,9 +303,7 @@ export function PinnedCinemaHero({
             <a
               href={DMG_URL}
               download={DMG_FILENAME}
-              onClick={() =>
-                trackEvent('web_download_dmg', { section: 'hero', version: APP_VERSION, lang: isEn ? 'en' : 'zh' })
-              }
+              onClick={() => trackEvent('web_download_dmg', { section: 'hero' })}
               className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
             >
               <Download className="h-4 w-4 shrink-0" />

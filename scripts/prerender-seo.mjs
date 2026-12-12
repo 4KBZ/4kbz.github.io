@@ -903,12 +903,9 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" href="${rootRel}favicon.ico" sizes="48x48" />
-    <link rel="icon" type="image/png" sizes="96x96" href="${rootRel}favicon-96.png" />
-    <link rel="icon" type="image/png" sizes="48x48" href="${rootRel}favicon-48.png" />
-    <link rel="icon" type="image/png" sizes="144x144" href="${rootRel}favicon-144.png" />
-    <link rel="icon" type="image/svg+xml" href="${rootRel}favicon.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="${rootRel}apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="${rootRel}favicon.svg?v=2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="${rootRel}favicon-32.png?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="${rootRel}apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script
@@ -929,7 +926,7 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
           <a class="hide-mobile" href="${rootRel}mac-dynamic-wallpaper.html">${isEn ? 'Mac Dynamic Guide' : 'Mac 动态壁纸'}</a>
           <a class="hide-mobile" href="${rootRel}4k-mac-wallpapers.html">${isEn ? 'All 4K Wallpapers' : '4K 壁纸全集'}</a>
           <a class="lang-pill" href="${escapeHtml(altLangHref)}">${isEn ? '中文' : 'EN'}</a>
-          <a class="pill-cta" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_detail_nav',wallpaper_id:'${escapeHtml(wp.id)}',version:'${escapeHtml(appVersion)}'})">${isEn ? 'Download App' : '免费下载'}</a>
+          <a class="pill-cta" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_detail_nav',wallpaper_id:'${escapeHtml(wp.id)}'})">${isEn ? 'Download App' : '免费下载'}</a>
         </nav>
       </div>
     </header>
@@ -957,7 +954,7 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
           class="btn-primary"
           href="${escapeHtml(dmgUrl)}"
           download="${escapeHtml(dmgFilename)}"
-          onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_detail_hero',wallpaper_id:'${escapeHtml(wp.id)}',version:'${escapeHtml(appVersion)}'})"
+          onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_detail_hero',wallpaper_id:'${escapeHtml(wp.id)}'})"
         >
           <span>${isEn ? `Apply Free in 4KBZ for macOS (v${appVersion})` : `下载 4KBZ 客户端免费一键应用 (v${appVersion})`}</span>
         </a>
@@ -1196,12 +1193,9 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" href="./favicon.ico" sizes="48x48" />
-    <link rel="icon" type="image/png" sizes="96x96" href="./favicon-96.png" />
-    <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48.png" />
-    <link rel="icon" type="image/png" sizes="144x144" href="./favicon-144.png" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script
@@ -1222,7 +1216,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
           <a href="./">首页交互体验</a>
           <a href="./4k-mac-wallpapers.html">4K 壁纸全集</a>
           <a class="lang-pill" href="./en/">EN</a>
-          <a class="pill-cta" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_mac_guide_nav',version:'${escapeHtml(appVersion)}'})">免费下载</a>
+          <a class="pill-cta" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_mac_guide_nav'})">免费下载</a>
         </nav>
       </div>
     </header>
@@ -1241,7 +1235,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
       </p>
 
       <div class="cta-row">
-        <a class="btn-primary" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_mac_guide_hero',version:'${escapeHtml(appVersion)}'})">
+        <a class="btn-primary" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_mac_guide_hero'})">
           <span>免费下载 4KBZ for macOS (v${escapeHtml(appVersion)} · 6.1 MB)</span>
         </a>
         <a class="btn-secondary" href="./4k-mac-wallpapers.html">
@@ -1414,12 +1408,9 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" href="./favicon.ico" sizes="48x48" />
-    <link rel="icon" type="image/png" sizes="96x96" href="./favicon-96.png" />
-    <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48.png" />
-    <link rel="icon" type="image/png" sizes="144x144" href="./favicon-144.png" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script
@@ -1440,7 +1431,7 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
           <a href="./">首页交互体验</a>
           <a href="./mac-dynamic-wallpaper.html">Mac 动态壁纸指南</a>
           <a class="lang-pill" href="./en/">EN</a>
-          <a class="pill-cta" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_4k_catalog_nav',version:'${escapeHtml(appVersion)}'})">免费下载</a>
+          <a class="pill-cta" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_4k_catalog_nav'})">免费下载</a>
         </nav>
       </div>
     </header>
@@ -1459,7 +1450,7 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
       </p>
 
       <div class="cta-row">
-        <a class="btn-primary" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_4k_catalog_hero',version:'${escapeHtml(appVersion)}'})">
+        <a class="btn-primary" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_4k_catalog_hero'})">
           <span>下载 4KBZ macOS 客户端一键获取全部壁纸</span>
         </a>
         <a class="btn-secondary" href="./mac-dynamic-wallpaper.html">
