@@ -1,10 +1,2295 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:03:50+08:00",
+  "updatedAt": "2026-12-12T08:32:37+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
-  "latestAppVersion": "1.4.2",
-  "downloadPageURL": "https://4kbz.com",
+  "latestAppVersion": "1.5.0",
+  "downloadPageURL": "https://4kbz.github.io",
+  "featuredIDs": [
+    "vol01_lofoten",
+    "vol25_sayram_lake_overlook",
+    "vol50_big_sur_bixby_bridge",
+    "vol05_fuji",
+    "vol32_grindelwald_alpine_pasture"
+  ],
   "wallpapers": [
+    {
+      "id": "vol51_shanghai_lujiazui",
+      "vol": "Vol.51",
+      "title": "上海 · 陆家嘴外滩",
+      "titleEn": "Shanghai Lujiazui Skyline",
+      "subtitle": "都市光影 · 从浦江晨雾到外滩璀璨夜色",
+      "subtitleEn": "Urban Light · From Huangpu dawn to midnight skyline",
+      "location": "中国 · 上海",
+      "locationEn": "China · Shanghai",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 12720348,
+      "thumbURL": "wallpapers/vol51_shanghai_lujiazui/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol51_shanghai_lujiazui/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol51_shanghai_lujiazui/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol51_shanghai_lujiazui/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol51_shanghai_lujiazui/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol51_shanghai_lujiazui/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol52_tokyo_tower_skyline",
+      "vol": "Vol.52",
+      "title": "东京 · 港区东京塔",
+      "titleEn": "Tokyo Tower Skyline",
+      "subtitle": "都市光影 · 从晴空铁塔到港区蓝调灯海",
+      "subtitleEn": "Urban Light · Tokyo Tower from crisp dawn to glowing midnight",
+      "location": "日本 · 东京",
+      "locationEn": "Japan · Tokyo",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 15818873,
+      "thumbURL": "wallpapers/vol52_tokyo_tower_skyline/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol52_tokyo_tower_skyline/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol52_tokyo_tower_skyline/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol52_tokyo_tower_skyline/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol52_tokyo_tower_skyline/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol52_tokyo_tower_skyline/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol53_hong_kong_victoria_harbour",
+      "vol": "Vol.53",
+      "title": "香港 · 维多利亚港",
+      "titleEn": "Victoria Harbour Peak",
+      "subtitle": "都市光影 · 从太平山晨光到维港璀璨夜景",
+      "subtitleEn": "Urban Light · Victoria Harbour from morning mist to night lights",
+      "location": "中国 · 香港",
+      "locationEn": "China · Hong Kong",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 15403200,
+      "thumbURL": "wallpapers/vol53_hong_kong_victoria_harbour/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol53_hong_kong_victoria_harbour/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol53_hong_kong_victoria_harbour/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol53_hong_kong_victoria_harbour/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol53_hong_kong_victoria_harbour/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol53_hong_kong_victoria_harbour/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol54_new_york_manhattan_dusk",
+      "vol": "Vol.54",
+      "title": "纽约 · 曼哈顿与布鲁克林桥",
+      "titleEn": "Manhattan & Brooklyn Bridge",
+      "subtitle": "都市光影 · 从东河柔光到曼哈顿黄金暮色",
+      "subtitleEn": "Urban Light · Manhattan skyline & Brooklyn Bridge across the day",
+      "location": "美国 · 纽约",
+      "locationEn": "USA · New York",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 14351412,
+      "thumbURL": "wallpapers/vol54_new_york_manhattan_dusk/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol54_new_york_manhattan_dusk/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol54_new_york_manhattan_dusk/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol54_new_york_manhattan_dusk/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol54_new_york_manhattan_dusk/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol54_new_york_manhattan_dusk/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol55_london_thames_shard",
+      "vol": "Vol.55",
+      "title": "伦敦 · 泰晤士河与碎片大厦",
+      "titleEn": "Thames & The Shard",
+      "subtitle": "都市光影 · 从泰晤士晨雾到碎片大厦夜影",
+      "subtitleEn": "Urban Light · London skyline over the Thames from dawn to night",
+      "location": "英国 · 伦敦",
+      "locationEn": "UK · London",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 12486761,
+      "thumbURL": "wallpapers/vol55_london_thames_shard/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol55_london_thames_shard/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol55_london_thames_shard/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol55_london_thames_shard/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol55_london_thames_shard/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol55_london_thames_shard/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol56_iss_orbital_east_asia",
+      "vol": "Vol.56",
+      "title": "国际空间站 · 东亚星轨",
+      "titleEn": "ISS Orbital East Asia",
+      "subtitle": "深空星轨 · 400 公里轨道俯瞰地球昼夜晨昏线",
+      "subtitleEn": "Space Orbital · Earth horizon & glowing city arcs from the ISS",
+      "location": "近地轨道 · 东亚上空",
+      "locationEn": "Low Earth Orbit · East Asia",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 13395003,
+      "thumbURL": "wallpapers/vol56_iss_orbital_east_asia/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol56_iss_orbital_east_asia/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol56_iss_orbital_east_asia/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol56_iss_orbital_east_asia/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol56_iss_orbital_east_asia/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol56_iss_orbital_east_asia/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol57_apollo_lunar_terminator",
+      "vol": "Vol.57",
+      "title": "阿波罗 · 月面明暗界线",
+      "titleEn": "Apollo Lunar Terminator",
+      "subtitle": "深空星轨 · 致敬阿波罗 8 号月面地出与静谧星海",
+      "subtitleEn": "Space Orbital · Iconic Earthrise over lunar cratered horizon",
+      "location": "地月空间 · 月球轨道",
+      "locationEn": "Lunar Orbit · Moon",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 10957161,
+      "thumbURL": "wallpapers/vol57_apollo_lunar_terminator/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol57_apollo_lunar_terminator/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol57_apollo_lunar_terminator/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol57_apollo_lunar_terminator/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol57_apollo_lunar_terminator/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol57_apollo_lunar_terminator/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol58_solar_eclipse_corona",
+      "vol": "Vol.58",
+      "title": "日全食 · 日冕与钻石环",
+      "titleEn": "Solar Eclipse Corona",
+      "subtitle": "深空星轨 · 从初亏柔光到珍珠日冕暗黑护眼",
+      "subtitleEn": "Space Orbital · From diamond ring flare to pearl solar corona",
+      "location": "深空天象 · 日全食",
+      "locationEn": "Deep Space · Total Eclipse",
+      "mode": "solar",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 10332114,
+      "thumbURL": "wallpapers/vol58_solar_eclipse_corona/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol58_solar_eclipse_corona/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol58_solar_eclipse_corona/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol58_solar_eclipse_corona/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol58_solar_eclipse_corona/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol58_solar_eclipse_corona/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol59_saturn_rings_cassini",
+      "vol": "Vol.59",
+      "title": "卡西尼 · 逆光土星环",
+      "titleEn": "Cassini Saturn Rings",
+      "subtitle": "深空星轨 · 卡西尼视角极简逆光行星环",
+      "subtitleEn": "Space Orbital · Backlit Saturn rings inspired by Cassini",
+      "location": "太阳系 · 土星轨道",
+      "locationEn": "Solar System · Saturn Orbit",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 4711912,
+      "thumbURL": "wallpapers/vol59_saturn_rings_cassini/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol59_saturn_rings_cassini/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol59_saturn_rings_cassini/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol59_saturn_rings_cassini/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol59_saturn_rings_cassini/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol59_saturn_rings_cassini/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol60_apple_park_ring",
+      "vol": "Vol.60",
+      "title": "苹果飞船总部 · Apple Park",
+      "titleEn": "Apple Park Ring",
+      "subtitle": "世界建筑 · 库比蒂诺绿林飞船环昼夜流转",
+      "subtitleEn": "Architecture · Cupertino's glass ring from morning sun to night glow",
+      "location": "美国 · 加州库比蒂诺",
+      "locationEn": "USA · Cupertino, California",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 14197703,
+      "thumbURL": "wallpapers/vol60_apple_park_ring/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol60_apple_park_ring/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol60_apple_park_ring/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol60_apple_park_ring/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol60_apple_park_ring/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol60_apple_park_ring/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol61_sydney_opera_house",
+      "vol": "Vol.61",
+      "title": "悉尼歌剧院 · 港湾帆影",
+      "titleEn": "Sydney Opera House",
+      "subtitle": "世界建筑 · 杰克逊港白帆从清晨到港湾星夜",
+      "subtitleEn": "Architecture · Iconic harbour sails from soft dawn to glowing night",
+      "location": "澳大利亚 · 悉尼",
+      "locationEn": "Australia · Sydney",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 12667975,
+      "thumbURL": "wallpapers/vol61_sydney_opera_house/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol61_sydney_opera_house/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol61_sydney_opera_house/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol61_sydney_opera_house/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol61_sydney_opera_house/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol61_sydney_opera_house/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol62_louvre_abu_dhabi_dome",
+      "vol": "Vol.62",
+      "title": "阿布扎比卢浮宫 · 穹顶光雨",
+      "titleEn": "Louvre Abu Dhabi Dome",
+      "subtitle": "世界建筑 · 几何穹顶光雨与平静海面昼夜光影",
+      "subtitleEn": "Architecture · Geometric dome light rain over calm sea waters",
+      "location": "阿联酋 · 阿布扎比",
+      "locationEn": "UAE · Abu Dhabi",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 13629313,
+      "thumbURL": "wallpapers/vol62_louvre_abu_dhabi_dome/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol62_louvre_abu_dhabi_dome/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol62_louvre_abu_dhabi_dome/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol62_louvre_abu_dhabi_dome/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol62_louvre_abu_dhabi_dome/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol62_louvre_abu_dhabi_dome/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol63_paris_louvre_pyramid",
+      "vol": "Vol.63",
+      "title": "巴黎卢浮宫 · 玻璃金字塔",
+      "titleEn": "Louvre Glass Pyramid",
+      "subtitle": "世界建筑 · 拿破仑庭院玻璃金字塔的巴黎黄昏",
+      "subtitleEn": "Architecture · Parisian light across the Louvre courtyard pyramid",
+      "location": "法国 · 巴黎",
+      "locationEn": "France · Paris",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 14844160,
+      "thumbURL": "wallpapers/vol63_paris_louvre_pyramid/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol63_paris_louvre_pyramid/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol63_paris_louvre_pyramid/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol63_paris_louvre_pyramid/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol63_paris_louvre_pyramid/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol63_paris_louvre_pyramid/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol64_forbidden_city_corner_tower",
+      "vol": "Vol.64",
+      "title": "故宫 · 西北角楼流云",
+      "titleEn": "Forbidden City Corner Tower",
+      "subtitle": "东方古建 · 护城河倒影与重檐飞脊的慢门流云",
+      "subtitleEn": "Oriental Heritage · Moat reflections & drifting clouds over the Corner Tower",
+      "location": "中国 · 北京",
+      "locationEn": "China · Beijing",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 10544683,
+      "thumbURL": "wallpapers/vol64_forbidden_city_corner_tower/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol64_forbidden_city_corner_tower/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol64_forbidden_city_corner_tower/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol64_forbidden_city_corner_tower/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol64_forbidden_city_corner_tower/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol64_forbidden_city_corner_tower/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol65_potala_palace_lhasa",
+      "vol": "Vol.65",
+      "title": "拉萨 · 布达拉宫药王山",
+      "titleEn": "Potala Palace Lhasa",
+      "subtitle": "东方古建 · 药王山视角雪域红白宫殿日照金山",
+      "subtitleEn": "Oriental Heritage · Sacred Himalayan fortress bathed in dawn-to-starlight",
+      "location": "中国 · 西藏拉萨",
+      "locationEn": "China · Lhasa, Tibet",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 16655655,
+      "thumbURL": "wallpapers/vol65_potala_palace_lhasa/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol65_potala_palace_lhasa/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol65_potala_palace_lhasa/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol65_potala_palace_lhasa/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol65_potala_palace_lhasa/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol65_potala_palace_lhasa/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol66_west_lake_leifeng_pagoda",
+      "vol": "Vol.66",
+      "title": "杭州 · 西湖长桥雷峰塔",
+      "titleEn": "West Lake & Leifeng Pagoda",
+      "subtitle": "东方古建 · 长桥烟柳与雷峰夕照的江南水墨",
+      "subtitleEn": "Oriental Heritage · Misty West Lake silhouette & sunset pagoda glow",
+      "location": "中国 · 浙江杭州",
+      "locationEn": "China · Hangzhou",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 11214170,
+      "thumbURL": "wallpapers/vol66_west_lake_leifeng_pagoda/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol66_west_lake_leifeng_pagoda/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol66_west_lake_leifeng_pagoda/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol66_west_lake_leifeng_pagoda/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol66_west_lake_leifeng_pagoda/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol66_west_lake_leifeng_pagoda/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol67_uji_byodoin_phoenix_hall",
+      "vol": "Vol.67",
+      "title": "京都 · 宇治平等院凤凰堂",
+      "titleEn": "Byodoin Phoenix Hall",
+      "subtitle": "东方古建 · 阿字池镜面朱檐与静谧京都暮色",
+      "subtitleEn": "Oriental Heritage · Crimson pavilion mirrored in tranquil Uji pond",
+      "location": "日本 · 京都宇治",
+      "locationEn": "Japan · Uji, Kyoto",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 13145957,
+      "thumbURL": "wallpapers/vol67_uji_byodoin_phoenix_hall/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol67_uji_byodoin_phoenix_hall/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol67_uji_byodoin_phoenix_hall/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol67_uji_byodoin_phoenix_hall/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol67_uji_byodoin_phoenix_hall/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol67_uji_byodoin_phoenix_hall/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol68_bora_bora_lagoon",
+      "vol": "Vol.68",
+      "title": "波拉波拉 · 奥特马努礁湖",
+      "titleEn": "Bora Bora Lagoon",
+      "subtitle": "热带海岛 · 蒂芙尼玻璃海与火山峰的南太平洋梦幻日落",
+      "subtitleEn": "Tropical Islands · Glass-clear turquoise lagoon & Mount Otemanu",
+      "location": "法属波利尼西亚 · 波拉波拉",
+      "locationEn": "French Polynesia · Bora Bora",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 12401196,
+      "thumbURL": "wallpapers/vol68_bora_bora_lagoon/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol68_bora_bora_lagoon/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol68_bora_bora_lagoon/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol68_bora_bora_lagoon/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol68_bora_bora_lagoon/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol68_bora_bora_lagoon/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol69_bali_kelingking_cliff",
+      "vol": "Vol.69",
+      "title": "巴厘岛 · 佩尼达精灵崖",
+      "titleEn": "Nusa Penida Cliff",
+      "subtitle": "热带海岛 · 印度洋翡翠浪花与悬崖晚霞",
+      "subtitleEn": "Tropical Islands · Emerald Indian Ocean surf beneath dramatic limestone cliffs",
+      "location": "印度尼西亚 · 巴厘岛",
+      "locationEn": "Indonesia · Nusa Penida, Bali",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 16069012,
+      "thumbURL": "wallpapers/vol69_bali_kelingking_cliff/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol69_bali_kelingking_cliff/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol69_bali_kelingking_cliff/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol69_bali_kelingking_cliff/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol69_bali_kelingking_cliff/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol69_bali_kelingking_cliff/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol70_maldives_coral_lagoon",
+      "vol": "Vol.70",
+      "title": "马尔代夫 · 珊瑚礁湖水屋",
+      "titleEn": "Maldives Coral Lagoon",
+      "subtitle": "热带海岛 · 印度洋浅海珊瑚栈桥与午夜银河",
+      "subtitleEn": "Tropical Islands · Overwater villas on glowing turquoise reef to starlit night",
+      "location": "马尔代夫 · 环礁",
+      "locationEn": "Maldives · Coral Atoll",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 14100119,
+      "thumbURL": "wallpapers/vol70_maldives_coral_lagoon/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol70_maldives_coral_lagoon/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol70_maldives_coral_lagoon/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol70_maldives_coral_lagoon/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol70_maldives_coral_lagoon/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol70_maldives_coral_lagoon/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol71_okinawa_miyako_blue",
+      "vol": "Vol.71",
+      "title": "冲绳 · 宫古岛伊良部大桥",
+      "titleEn": "Miyako Blue Bridge",
+      "subtitle": "热带海岛 · 高空航拍宫古蓝跨海长桥的通透昼夜",
+      "subtitleEn": "Tropical Islands · Aerial Miyako-blue sea bridge across five light stages",
+      "location": "日本 · 冲绳宫古岛",
+      "locationEn": "Japan · Miyakojima, Okinawa",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 13092174,
+      "thumbURL": "wallpapers/vol71_okinawa_miyako_blue/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol71_okinawa_miyako_blue/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol71_okinawa_miyako_blue/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol71_okinawa_miyako_blue/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol71_okinawa_miyako_blue/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol71_okinawa_miyako_blue/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol72_monterey_kelp_cathedral",
+      "vol": "Vol.72",
+      "title": "蒙特雷 · 巨藻森林光殿",
+      "titleEn": "Monterey Kelp Cathedral",
+      "subtitle": "深海光幕 · 阳光穿透太平洋海底巨藻林的静谧光柱",
+      "subtitleEn": "Deep Ocean · Sunbeams streaming through towering Pacific kelp forest",
+      "location": "美国 · 加州蒙特雷湾",
+      "locationEn": "USA · Monterey Bay",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 12130936,
+      "thumbURL": "wallpapers/vol72_monterey_kelp_cathedral/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol72_monterey_kelp_cathedral/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol72_monterey_kelp_cathedral/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol72_monterey_kelp_cathedral/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol72_monterey_kelp_cathedral/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol72_monterey_kelp_cathedral/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol73_open_ocean_whale_light",
+      "vol": "Vol.73",
+      "title": "远洋光幕 · 座头鲸剪影",
+      "titleEn": "Open Ocean Whale Light",
+      "subtitle": "深海光幕 · 蔚蓝远洋丁达尔光幕下的巨鲸巡游",
+      "subtitleEn": "Deep Ocean · Humpback silhouette gliding through sunlit pelagic beams",
+      "location": "太平洋 · 远洋深海",
+      "locationEn": "Pacific · Open Ocean",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 11498405,
+      "thumbURL": "wallpapers/vol73_open_ocean_whale_light/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol73_open_ocean_whale_light/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol73_open_ocean_whale_light/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol73_open_ocean_whale_light/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol73_open_ocean_whale_light/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol73_open_ocean_whale_light/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol74_yucatan_cenote_light",
+      "vol": "Vol.74",
+      "title": "尤卡坦 · 天然井神光柱",
+      "titleEn": "Yucatan Cenote Light",
+      "subtitle": "深海光幕 · 穿透玛雅石灰岩溶洞的翡翠水下光柱",
+      "subtitleEn": "Deep Ocean · Sacred light shafts piercing emerald Yucatan cenote waters",
+      "location": "墨西哥 · 尤卡坦半岛",
+      "locationEn": "Mexico · Yucatan Peninsula",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 15102448,
+      "thumbURL": "wallpapers/vol74_yucatan_cenote_light/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol74_yucatan_cenote_light/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol74_yucatan_cenote_light/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol74_yucatan_cenote_light/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol74_yucatan_cenote_light/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol74_yucatan_cenote_light/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol75_palau_coral_canyon",
+      "vol": "Vol.75",
+      "title": "帕劳 · 深渊珊瑚断崖",
+      "titleEn": "Palau Coral Canyon",
+      "subtitle": "深海光幕 · 西太平洋清澈珊瑚断层与深海幽蓝",
+      "subtitleEn": "Deep Ocean · Crystal coral drop-off fading into tranquil abyssal blue",
+      "location": "帕劳 · 洛克群岛",
+      "locationEn": "Palau · Rock Islands",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 15413573,
+      "thumbURL": "wallpapers/vol75_palau_coral_canyon/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol75_palau_coral_canyon/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol75_palau_coral_canyon/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol75_palau_coral_canyon/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol75_palau_coral_canyon/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol75_palau_coral_canyon/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol76_yoshino_sakura_mist",
+      "vol": "Vol.76",
+      "title": "春 · 奈良吉野山千本樱",
+      "titleEn": "Yoshino Sakura Mist",
+      "subtitle": "四季意境 · 漫山淡粉樱海与晨雾缭绕的温柔春色",
+      "subtitleEn": "Four Seasons · Soft spring clouds drifting over Yoshino cherry blossoms",
+      "location": "日本 · 奈良吉野山",
+      "locationEn": "Japan · Mount Yoshino, Nara",
+      "mode": "solar",
+      "heroIndex": 0,
+      "stageCount": 5,
+      "fileSizeBytes": 12588811,
+      "thumbURL": "wallpapers/vol76_yoshino_sakura_mist/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol76_yoshino_sakura_mist/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol76_yoshino_sakura_mist/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol76_yoshino_sakura_mist/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol76_yoshino_sakura_mist/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol76_yoshino_sakura_mist/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol77_yakushima_ancient_cedar",
+      "vol": "Vol.77",
+      "title": "夏 · 屋久岛原始巨杉秘境",
+      "titleEn": "Yakushima Ancient Cedar",
+      "subtitle": "四季意境 · 青苔森林与幽绿光影的盛夏深呼吸",
+      "subtitleEn": "Four Seasons · Mossy ancient cedars & soft filtered summer forest light",
+      "location": "日本 · 鹿儿岛屋久岛",
+      "locationEn": "Japan · Yakushima",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 17875571,
+      "thumbURL": "wallpapers/vol77_yakushima_ancient_cedar/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol77_yakushima_ancient_cedar/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol77_yakushima_ancient_cedar/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol77_yakushima_ancient_cedar/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol77_yakushima_ancient_cedar/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol77_yakushima_ancient_cedar/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol78_kyoto_eikando_maple_mirror",
+      "vol": "Vol.78",
+      "title": "秋 · 京都永观堂镜面红枫",
+      "titleEn": "Kyoto Eikando Maple",
+      "subtitle": "四季意境 · 放生池红枫镜面与深秋夜枫微光",
+      "subtitleEn": "Four Seasons · Autumn crimson maples mirrored in serene Kyoto pond",
+      "location": "日本 · 京都",
+      "locationEn": "Japan · Kyoto",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 19846215,
+      "thumbURL": "wallpapers/vol78_kyoto_eikando_maple_mirror/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol78_kyoto_eikando_maple_mirror/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol78_kyoto_eikando_maple_mirror/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol78_kyoto_eikando_maple_mirror/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol78_kyoto_eikando_maple_mirror/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol78_kyoto_eikando_maple_mirror/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol79_venice_grand_canal",
+      "vol": "Vol.79",
+      "title": "威尼斯 · 大运河安康圣母堂",
+      "titleEn": "Venice Grand Canal",
+      "subtitle": "欧美浪漫 · 亚得里亚海暮色下的水城穹顶与水道灯影",
+      "subtitleEn": "European Romance · Santa Maria della Salute over shimmering Grand Canal",
+      "location": "意大利 · 威尼斯",
+      "locationEn": "Italy · Venice",
+      "mode": "solar",
+      "heroIndex": 2,
+      "stageCount": 5,
+      "fileSizeBytes": 12732965,
+      "thumbURL": "wallpapers/vol79_venice_grand_canal/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol79_venice_grand_canal/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol79_venice_grand_canal/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol79_venice_grand_canal/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol79_venice_grand_canal/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol79_venice_grand_canal/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol80_positano_amalfi_cliff",
+      "vol": "Vol.80",
+      "title": "波西塔诺 · 阿马尔菲悬崖",
+      "titleEn": "Positano Amalfi Cliff",
+      "subtitle": "欧美浪漫 · 地中海彩色悬崖小镇从暖阳到满山灯火",
+      "subtitleEn": "European Romance · Pastel Amalfi cliffside village glowing at twilight",
+      "location": "意大利 · 阿马尔菲海岸",
+      "locationEn": "Italy · Amalfi Coast",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 16725619,
+      "thumbURL": "wallpapers/vol80_positano_amalfi_cliff/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol80_positano_amalfi_cliff/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol80_positano_amalfi_cliff/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol80_positano_amalfi_cliff/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol80_positano_amalfi_cliff/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol80_positano_amalfi_cliff/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol81_cappadocia_fairy_valleys",
+      "vol": "Vol.81",
+      "title": "卡帕多奇亚 · 精灵烟囱山谷",
+      "titleEn": "Cappadocia Fairy Valleys",
+      "subtitle": "欧美浪漫 · 安纳托利亚火山奇岩与晨曦热气球剪影",
+      "subtitleEn": "European Romance · Sculpted volcanic valleys from rosy dawn to cavern night",
+      "location": "土耳其 · 卡帕多奇亚",
+      "locationEn": "Turkey · Cappadocia",
+      "mode": "solar",
+      "heroIndex": 0,
+      "stageCount": 5,
+      "fileSizeBytes": 15692268,
+      "thumbURL": "wallpapers/vol81_cappadocia_fairy_valleys/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol81_cappadocia_fairy_valleys/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol81_cappadocia_fairy_valleys/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol81_cappadocia_fairy_valleys/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol81_cappadocia_fairy_valleys/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol81_cappadocia_fairy_valleys/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol82_machu_picchu_cloud_sea",
+      "vol": "Vol.82",
+      "title": "马丘比丘 · 云海梯田秘境",
+      "titleEn": "Machu Picchu Cloud Sea",
+      "subtitle": "拉美秘境 · 安第斯山巅印加古城在云雾与星河间流转",
+      "subtitleEn": "Expedition · High Andean Incan citadel emerging from drifting cloud sea",
+      "location": "秘鲁 · 库斯科",
+      "locationEn": "Peru · Cusco",
+      "mode": "solar",
+      "heroIndex": 0,
+      "stageCount": 5,
+      "fileSizeBytes": 15883773,
+      "thumbURL": "wallpapers/vol82_machu_picchu_cloud_sea/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol82_machu_picchu_cloud_sea/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol82_machu_picchu_cloud_sea/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol82_machu_picchu_cloud_sea/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol82_machu_picchu_cloud_sea/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol82_machu_picchu_cloud_sea/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol83_iguazu_falls_aerial",
+      "vol": "Vol.83",
+      "title": "伊瓜苏 · 魔鬼咽喉航拍",
+      "titleEn": "Iguazu Falls Aerial",
+      "subtitle": "拉美秘境 · 热带雨林与大瀑布水雾彩虹的史诗俯瞰",
+      "subtitleEn": "Expedition · Epic aerial view of Devil's Throat canyon & sunlit mist",
+      "location": "阿根廷 / 巴西 · 伊瓜苏",
+      "locationEn": "Argentina / Brazil · Iguazu",
+      "mode": "solar",
+      "heroIndex": 1,
+      "stageCount": 5,
+      "fileSizeBytes": 14154779,
+      "thumbURL": "wallpapers/vol83_iguazu_falls_aerial/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol83_iguazu_falls_aerial/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol83_iguazu_falls_aerial/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol83_iguazu_falls_aerial/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol83_iguazu_falls_aerial/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol83_iguazu_falls_aerial/preview_5.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "vol84_wadi_rum_mars_valley",
+      "vol": "Vol.84",
+      "title": "瓦迪拉姆 · 火星荒漠银河",
+      "titleEn": "Wadi Rum Mars Valley",
+      "subtitle": "旷野秘境 · 红色砂岩峡谷从琥珀落日到深邃银河",
+      "subtitleEn": "Expedition · Red sandstone desert valley from amber dusk to Milky Way",
+      "location": "约旦 · 瓦迪拉姆",
+      "locationEn": "Jordan · Wadi Rum",
+      "mode": "solar",
+      "heroIndex": 4,
+      "stageCount": 5,
+      "fileSizeBytes": 13280507,
+      "thumbURL": "wallpapers/vol84_wadi_rum_mars_valley/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol84_wadi_rum_mars_valley/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol84_wadi_rum_mars_valley/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol84_wadi_rum_mars_valley/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol84_wadi_rum_mars_valley/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol84_wadi_rum_mars_valley/preview_5.jpg?v=2560"
+        }
+      ]
+    },
     {
       "id": "vol01_lofoten",
       "vol": "Vol.01",
@@ -3164,13 +5449,746 @@
       "titleEn": "Bixby Creek Bridge",
       "locationEn": "USA · Big Sur, California",
       "subtitleEn": "5 solar stages · From Pacific coastal mist to starlit ocean arch"
+    },
+    {
+      "id": "classic_01_mojave_dune",
+      "vol": "Mac.01",
+      "title": "莫哈韦沙丘 · 浅深双色",
+      "titleEn": "Mojave Dune · Light & Dark",
+      "subtitle": "致敬 macOS Mojave · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Mojave · Native Light & Dark adaptive",
+      "location": "美国 · 莫哈韦沙漠",
+      "locationEn": "USA · Mojave Desert",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3722925,
+      "thumbURL": "wallpapers/classic_01_mojave_dune/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "金色沙脊与清朗晴空 · 浅色桌面利落通透",
+          "descEn": "Warm sculpted sand ridges under clear sky · Crisp for Light Mode",
+          "previewURL": "wallpapers/classic_01_mojave_dune/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "月光冷调沙丘与清澈星穹 · 深色模式沉静护眼",
+          "descEn": "Moonlit desert ridge beneath crisp starlight · Calm for Dark Mode",
+          "previewURL": "wallpapers/classic_01_mojave_dune/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_02_catalina_coast",
+      "vol": "Mac.02",
+      "title": "卡特琳娜海岸 · 浅深双色",
+      "titleEn": "Catalina Coast · Light & Dark",
+      "subtitle": "致敬 macOS Catalina · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Catalina · Native Light & Dark adaptive",
+      "location": "美国 · 加州卡特琳娜岛",
+      "locationEn": "USA · Santa Catalina Island",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5866148,
+      "thumbURL": "wallpapers/classic_02_catalina_coast/thumb.jpg?v=1200_v3",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "蔚蓝海湾与阳光岛岬 · 清爽通透的加州白昼",
+          "descEn": "Sunlit Pacific cove & rugged coastal headland · Fresh Light Mode",
+          "previewURL": "wallpapers/classic_02_catalina_coast/preview_1.jpg?v=2560_v3"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深海静夜与繁星映水 · 低饱和暗夜护眼配色",
+          "descEn": "Starry coastal midnight over calm dark Pacific · Eye-friendly Dark Mode",
+          "previewURL": "wallpapers/classic_02_catalina_coast/preview_2.jpg?v=2560_v3"
+        }
+      ]
+    },
+    {
+      "id": "classic_03_bigsur_cliffs",
+      "vol": "Mac.03",
+      "title": "大瑟尔悬崖 · 浅深双色",
+      "titleEn": "Big Sur Cliffs · Light & Dark",
+      "subtitle": "致敬 macOS Big Sur · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Big Sur · Native Light & Dark adaptive",
+      "location": "美国 · 加州大瑟尔海岸",
+      "locationEn": "USA · Big Sur, California",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5404572,
+      "thumbURL": "wallpapers/classic_03_bigsur_cliffs/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "太平洋浪花拍岸与晴朗悬崖 · 大气辽阔",
+          "descEn": "Clear coastal cliffs & turquoise Pacific surf · Open Light Mode",
+          "previewURL": "wallpapers/classic_03_bigsur_cliffs/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "夜潮低涌与深邃银河天际 · 静谧沉浸暗色桌面",
+          "descEn": "Deep midnight surf beneath quiet starry cliffs · Immersive Dark Mode",
+          "previewURL": "wallpapers/classic_03_bigsur_cliffs/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_04_sierra_peaks",
+      "vol": "Mac.04",
+      "title": "内华达雪峰 · 浅深双色",
+      "titleEn": "High Sierra Peaks · Light & Dark",
+      "subtitle": "致敬 macOS High Sierra · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS High Sierra · Native Light & Dark adaptive",
+      "location": "美国 · 内华达山脉",
+      "locationEn": "USA · Sierra Nevada",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5040436,
+      "thumbURL": "wallpapers/classic_04_sierra_peaks/thumb.jpg?v=1200_v2",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "花岗岩雪岭与晴蓝高山天空 · 锐利通透",
+          "descEn": "Granite alpine ridges under crisp mountain daylight · Clean Light Mode",
+          "previewURL": "wallpapers/classic_04_sierra_peaks/preview_1.jpg?v=2560_v2"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "冷蓝月照雪峰与璀璨夜空 · 经典硬朗暗色风格",
+          "descEn": "Moonlit alpine silhouettes under deep night sky · Refined Dark Mode",
+          "previewURL": "wallpapers/classic_04_sierra_peaks/preview_2.jpg?v=2560_v2"
+        }
+      ]
+    },
+    {
+      "id": "classic_05_sonoma_hills",
+      "vol": "Mac.05",
+      "title": "索诺玛丘陵 · 浅深双色",
+      "titleEn": "Sonoma Hills · Light & Dark",
+      "subtitle": "致敬 macOS Sonoma · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Sonoma · Native Light & Dark adaptive",
+      "location": "美国 · 加州索诺玛山谷",
+      "locationEn": "USA · Sonoma Valley, California",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3933397,
+      "thumbURL": "wallpapers/classic_05_sonoma_hills/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "柔和酒乡丘陵与暖阳薄雾 · 治愈护眼浅色系",
+          "descEn": "Rolling vineyard hills bathed in soft morning sun · Gentle Light Mode",
+          "previewURL": "wallpapers/classic_05_sonoma_hills/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "暗夜山谷轮廓与静谧星辉 · 柔和低对比深色桌面",
+          "descEn": "Tranquil starlit rolling hills in low-glare indigo · Soft Dark Mode",
+          "previewURL": "wallpapers/classic_05_sonoma_hills/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_06_sequoia_forest",
+      "vol": "Mac.06",
+      "title": "红杉巨木林 · 浅深双色",
+      "titleEn": "Sequoia Forest · Light & Dark",
+      "subtitle": "致敬 macOS Sequoia · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Sequoia · Native Light & Dark adaptive",
+      "location": "美国 · 加州红杉国家公园",
+      "locationEn": "USA · Sequoia National Park",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4185682,
+      "thumbURL": "wallpapers/classic_06_sequoia_forest/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "林间丁达尔晨光穿过红杉林冠 · 温润自然",
+          "descEn": "Sunbeams filtering through giant sequoia canopy · Organic Light Mode",
+          "previewURL": "wallpapers/classic_06_sequoia_forest/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "幽深静谧红杉夜林与树梢微星 · 专注沉浸",
+          "descEn": "Quiet midnight redwood canopy under faint stars · Focused Dark Mode",
+          "previewURL": "wallpapers/classic_06_sequoia_forest/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_19_tahoe_lake",
+      "vol": "Mac.19",
+      "title": "太浩湖晴空 · 浅深双色",
+      "titleEn": "Lake Tahoe · Light & Dark",
+      "subtitle": "致敬 macOS Tahoe · 清澈高山翡翠湖与银河雪峰",
+      "subtitleEn": "Tribute to macOS Tahoe · Crystal alpine lake & starry Sierra peaks",
+      "location": "美国 · 加州太浩湖",
+      "locationEn": "USA · Lake Tahoe, California",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 6494056,
+      "thumbURL": "wallpapers/classic_19_tahoe_lake/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清澈见底的翡翠浅滩、钴蓝湖面与雪顶花岗岩山峰 · 通透惊艳",
+          "descEn": "Crystal-clear turquoise shallows, cobalt lake & snowy Sierra peaks · Crisp Light Mode",
+          "previewURL": "wallpapers/classic_19_tahoe_lake/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "银河星空倒映在静谧雪山湖面与冷月浅滩 · 深邃沉浸",
+          "descEn": "Milky Way & starlight mirrored over tranquil alpine lake · Serene Dark Mode",
+          "previewURL": "wallpapers/classic_19_tahoe_lake/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_20_monterey_coast",
+      "vol": "Mac.20",
+      "title": "蒙特雷海湾 · 浅深双色",
+      "titleEn": "Monterey Coast · Light & Dark",
+      "subtitle": "致敬 macOS Monterey · 柏树花岗岩海岬与星夜潮汐",
+      "subtitleEn": "Tribute to macOS Monterey · Granite cypress cliffs & moonlit Pacific coves",
+      "location": "美国 · 加州蒙特雷湾",
+      "locationEn": "USA · Monterey Bay, California",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 6355606,
+      "thumbURL": "wallpapers/classic_20_monterey_coast/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "阳光花岗岩海岬、加州柏树与澄澈翡翠海湾 · 锐利无雾",
+          "descEn": "Sunlit Point Lobos granite cliffs, cypress trees & emerald cove · Clear Light Mode",
+          "previewURL": "wallpapers/classic_20_monterey_coast/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "繁星夜空下冷月映照的海岸礁石与幽蓝深海 · 护眼暗色",
+          "descEn": "Moonlit rocky headlands and deep midnight Pacific surf under stars · Calm Dark Mode",
+          "previewURL": "wallpapers/classic_20_monterey_coast/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_07_liquid_silk",
+      "vol": "Mac.07",
+      "title": "流光丝绸 · 极简浅深",
+      "titleEn": "Liquid Silk · Light & Dark",
+      "subtitle": "苹果风极简抽象 · 柔和丝绸光影随外观切换",
+      "subtitleEn": "Apple-style minimalist abstract · Silky waves for Light & Dark",
+      "location": "极简抽象 · 流光系列",
+      "locationEn": "Minimalist Abstract · Silk Series",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4639088,
+      "thumbURL": "wallpapers/classic_07_liquid_silk/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "珍珠白与柔和冰蓝丝绸曲面 · 极简不抢图标视觉",
+          "descEn": "Pearl white & soft glacial silk waves · Distraction-free Light Mode",
+          "previewURL": "wallpapers/classic_07_liquid_silk/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深曜黑与靛蓝微光丝绸褶皱 · OLED 级质感暗色",
+          "descEn": "Obsidian silk curves with subtle indigo glow · Rich Dark Mode",
+          "previewURL": "wallpapers/classic_07_liquid_silk/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_08_aurora_glass",
+      "vol": "Mac.08",
+      "title": "极光玻璃 · 极简浅深",
+      "titleEn": "Aurora Glass · Light & Dark",
+      "subtitle": "苹果风极简抽象 · 磨砂光学玻璃随外观切换",
+      "subtitleEn": "Apple-style minimalist abstract · Frosted optical glass for Light & Dark",
+      "location": "极简抽象 · 光学系列",
+      "locationEn": "Minimalist Abstract · Optics Series",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4345890,
+      "thumbURL": "wallpapers/classic_08_aurora_glass/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "通透磨砂玻璃与清浅青粉折射 · 灵动高级",
+          "descEn": "Frosted optical glass with airy pastel refraction · Crisp Light Mode",
+          "previewURL": "wallpapers/classic_08_aurora_glass/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深空墨色玻璃与微光极光棱边 · 高级低噪暗色",
+          "descEn": "Deep space smoked glass with subtle aurora rim · Sleek Dark Mode",
+          "previewURL": "wallpapers/classic_08_aurora_glass/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_09_horizon_dunes",
+      "vol": "Mac.09",
+      "title": "地平沙浪 · 极简浅深",
+      "titleEn": "Horizon Dunes · Light & Dark",
+      "subtitle": "苹果风极简抽象 · 几何柔和色带随外观切换",
+      "subtitleEn": "Apple-style minimalist abstract · Sculpted tonal dunes for Light & Dark",
+      "location": "极简抽象 · 地平系列",
+      "locationEn": "Minimalist Abstract · Horizon Series",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4437154,
+      "thumbURL": "wallpapers/classic_09_horizon_dunes/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "暖杏米白与柔和层叠曲面 · 极简耐看浅色桌面",
+          "descEn": "Warm sand & soft layered horizon bands · Minimalist Light Mode",
+          "previewURL": "wallpapers/classic_09_horizon_dunes/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深暮石板灰与克制暖金微光 · 优雅护眼暗色",
+          "descEn": "Deep slate curves with restrained twilight glow · Calm Dark Mode",
+          "previewURL": "wallpapers/classic_09_horizon_dunes/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_10_prism_arc",
+      "vol": "Mac.10",
+      "title": "棱镜光弧 · 极简浅深",
+      "titleEn": "Prism Arc · Light & Dark",
+      "subtitle": "苹果风极简抽象 · 建筑感弧线光影随外观切换",
+      "subtitleEn": "Apple-style minimalist abstract · Architectural light arc for Light & Dark",
+      "location": "极简抽象 · 棱镜系列",
+      "locationEn": "Minimalist Abstract · Prism Series",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4483426,
+      "thumbURL": "wallpapers/classic_10_prism_arc/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清澈银白建筑弧面与微彩棱镜光晕 · 干练利落",
+          "descEn": "Architectural matte silver arc with delicate prism glow · Clean Light Mode",
+          "previewURL": "wallpapers/classic_10_prism_arc/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深邃钛黑几何光弧与冷暖渐变边光 · 专业生产力风",
+          "descEn": "Deep titanium-black arc with refined rim light · Pro Dark Mode",
+          "previewURL": "wallpapers/classic_10_prism_arc/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_11_1984_pixel_grid",
+      "vol": "Mac.11",
+      "title": "1984 像素点阵 · 复古浅深",
+      "titleEn": "1984 Pixel Grid · Light & Dark",
+      "subtitle": "致敬 Macintosh 128K / System 7 · 细腻 1-bit 像素工艺",
+      "subtitleEn": "Tribute to 1984 Macintosh / System 7 · Tactile 4K pixel craft",
+      "location": "复古麦金塔 · 1984 经典",
+      "locationEn": "Retro Macintosh · 1984 Classic",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5463287,
+      "thumbURL": "wallpapers/classic_11_1984_pixel_grid/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "温暖象牙米白与细腻 1-bit 复古点阵山脊 · 克制极客美学",
+          "descEn": "Warm platinum-ivory with crisp 1-bit dithered geometric ridges · Clean Light Mode",
+          "previewURL": "wallpapers/classic_11_1984_pixel_grid/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深曜黑碳灰与暗夜微光像素网格 · OLED 极客沉浸风",
+          "descEn": "Deep obsidian charcoal with subtle phosphor-slate pixel lines · Sleek Dark Mode",
+          "previewURL": "wallpapers/classic_11_1984_pixel_grid/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_12_bondi_glass",
+      "vol": "Mac.12",
+      "title": "1998 邦迪蓝果冻 · 复古浅深",
+      "titleEn": "1998 Bondi Glass · Light & Dark",
+      "subtitle": "致敬 iMac G3 / Mac OS 8–9 · 半透明邦迪蓝光学玻璃",
+      "subtitleEn": "Tribute to 1998 iMac G3 · Translucent Bondi Blue optical sculpture",
+      "location": "复古麦金塔 · 1998 邦迪蓝",
+      "locationEn": "Retro Macintosh · 1998 Bondi Blue",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3590238,
+      "thumbURL": "wallpapers/classic_12_bondi_glass/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "通透冰白与经典邦迪蓝半透明棱纹玻璃 · 清爽灵动",
+          "descEn": "Translucent Bondi Blue & frosted pearl optical glass waves · Airy Light Mode",
+          "previewURL": "wallpapers/classic_12_bondi_glass/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深海暗黑烟熏玻璃与幽蓝边缘折射 · 高级暗夜工业风",
+          "descEn": "Smoked midnight Bondi-teal glass with subtle cyan rim optics · Rich Dark Mode",
+          "previewURL": "wallpapers/classic_12_bondi_glass/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_13_aqua_wave",
+      "vol": "Mac.13",
+      "title": "2001 液态水波 · 复古浅深",
+      "titleEn": "2001 Aqua Wave · Light & Dark",
+      "subtitle": "致敬 Mac OS X Aqua / Tiger · 4K 重构经典流体蓝波",
+      "subtitleEn": "Tribute to Mac OS X Aqua / Tiger · Flowing 4K liquid silk wave",
+      "location": "复古麦金塔 · 2001 Aqua",
+      "locationEn": "Retro Macintosh · 2001 Aqua",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 2495741,
+      "thumbURL": "wallpapers/classic_13_aqua_wave/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清澈冰蓝与蔚蓝液态丝绸波纹 · 致敬 Aqua 黄金时代",
+          "descEn": "Luminous glacier-cyan & cerulean silk wave ribbons · Timeless Light Mode",
+          "previewURL": "wallpapers/classic_13_aqua_wave/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深靛蓝午夜水波与宝石蓝棱光 · 为经典补齐深色模式",
+          "descEn": "Deep sapphire & royal indigo silk crests under midnight glow · Sleek Dark Mode",
+          "previewURL": "wallpapers/classic_13_aqua_wave/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_14_leopard_aurora",
+      "vol": "Mac.14",
+      "title": "2007 宇宙星云 · 复古浅深",
+      "titleEn": "2007 Cosmic Aurora · Light & Dark",
+      "subtitle": "致敬 Mac OS X Leopard · 补齐浅色晨光的星云极光",
+      "subtitleEn": "Tribute to Mac OS X Leopard · Dawn pastel & cosmic night aurora",
+      "location": "复古麦金塔 · 2007 Leopard",
+      "locationEn": "Retro Macintosh · 2007 Leopard",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 2554603,
+      "thumbURL": "wallpapers/classic_14_leopard_aurora/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晴空冰紫与珍珠粉轻盈光幔 · 苹果当年未做的浅色星云",
+          "descEn": "Airy lavender, pearl-rose & glacier cyan morning veil · Bright Light Mode",
+          "previewURL": "wallpapers/classic_14_leopard_aurora/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深邃宇宙星空与紫蓝霓虹极光 · 4K 重现经典情怀",
+          "descEn": "Deep cosmic starfield with glowing amethyst & sapphire aurora · Iconic Dark Mode",
+          "previewURL": "wallpapers/classic_14_leopard_aurora/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_15_retro_rainbow",
+      "vol": "Mac.15",
+      "title": "1984 复古六色彩虹 · 浅深",
+      "titleEn": "1984 Six-Color Ribbon · Light & Dark",
+      "subtitle": "致敬初代 Macintosh 六色彩虹基因 · 极简斜向光学丝带",
+      "subtitleEn": "Tribute to 1984 six-color heritage · Architectural retro spectrum ribbon",
+      "location": "复古麦金塔 · 1984 六色",
+      "locationEn": "Retro Macintosh · 1984 Heritage",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3784594,
+      "thumbURL": "wallpapers/classic_15_retro_rainbow/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "象牙白哑光背景与莫兰迪绿黄橙红紫蓝六色丝带 · 高级克制",
+          "descEn": "Muted six-color heritage ribbon over warm ivory matte · Gallery Light Mode",
+          "previewURL": "wallpapers/classic_15_retro_rainbow/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "黑曜石暗夜中微光流转的六色光学玻璃丝带 · OLED 惊艳",
+          "descEn": "Luminous smoked-glass six-color spectrum over obsidian black · OLED Dark Mode",
+          "previewURL": "wallpapers/classic_15_retro_rainbow/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_16_candy_prism",
+      "vol": "Mac.16",
+      "title": "1999 五色果冻棱镜 · 浅深",
+      "titleEn": "1999 Candy Prism · Light & Dark",
+      "subtitle": "致敬 iMac G3 五色糖果透明美学 · 光学玻璃柔和折光",
+      "subtitleEn": "Tribute to 1999 five-flavor translucent iMac · Soft optical crystal waves",
+      "location": "复古麦金塔 · 1999 五彩果冻",
+      "locationEn": "Retro Macintosh · 1999 Five Flavors",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3176030,
+      "thumbURL": "wallpapers/classic_16_candy_prism/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "蓝莓青柠橘子草莓葡萄五色半透明果冻玻璃 · 清甜通透",
+          "descEn": "Translucent blueberry, lime, tangerine, strawberry & grape crystal waves · Fresh Light Mode",
+          "previewURL": "wallpapers/classic_16_candy_prism/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "暗黑烟熏玻璃透出柔和五彩折光棱面 · 低噪炫彩",
+          "descEn": "Smoked obsidian crystal with soft five-color refractive glow · Calm Dark Mode",
+          "previewURL": "wallpapers/classic_16_candy_prism/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_17_brushed_aluminum",
+      "vol": "Mac.17",
+      "title": "2003 阳极铝金属 · 复古浅深",
+      "titleEn": "2003 Anodized Aluminum · Light & Dark",
+      "subtitle": "致敬 Power Mac G5 阳极铝工艺 · 银铝与深空黑钛双色",
+      "subtitleEn": "Tribute to 2003 anodized aluminum era · Satin Silver & Space Black Titanium",
+      "location": "复古麦金塔 · 2003 阳极铝",
+      "locationEn": "Retro Macintosh · 2003 Aluminum",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3791164,
+      "thumbURL": "wallpapers/classic_17_brushed_aluminum/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "银白阳极氧化金属微拉丝曲面与建筑感柔光 · 极简工业风",
+          "descEn": "Precision-milled satin silver brushed aluminum planes · Clean Light Mode",
+          "previewURL": "wallpapers/classic_17_brushed_aluminum/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深空黑钛金属细拉丝与冷银高光棱线 · 机身绝配",
+          "descEn": "Deep Space Black brushed titanium curves with silver rim sheen · Pro Dark Mode",
+          "previewURL": "wallpapers/classic_17_brushed_aluminum/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_18_mavericks_wave",
+      "vol": "Mac.18",
+      "title": "2013 翡翠巨浪 · 复古浅深",
+      "titleEn": "2013 Mavericks Wave · Light & Dark",
+      "subtitle": "致敬 OS X Mavericks 经典海浪 · 日光翡翠与月夜星海",
+      "subtitleEn": "Tribute to OS X Mavericks wave · Sunlit jade barrel & moonlit midnight surf",
+      "location": "复古麦金塔 · 2013 太平洋",
+      "locationEn": "Retro Macintosh · 2013 Pacific Wave",
+      "mode": "appearance",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5673983,
+      "thumbURL": "wallpapers/classic_18_mavericks_wave/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晨光穿透半透明翡翠绿卷浪 · 4K 极致水纹与清朗海空",
+          "descEn": "Sunlit translucent emerald-jade Pacific wave barrel · Crisp Light Mode",
+          "previewURL": "wallpapers/classic_18_mavericks_wave/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "清澈星空下冷月映照的深海夜浪 · 沉浸护眼暗夜质感",
+          "descEn": "Moonlit midnight emerald-sapphire curling surf under starry sky · Deep Dark Mode",
+          "previewURL": "wallpapers/classic_18_mavericks_wave/preview_2.jpg?v=2560"
+        }
+      ]
     }
-  ],
-  "featuredIDs": [
-    "vol01_lofoten",
-    "vol25_sayram_lake_overlook",
-    "vol50_big_sur_bixby_bridge",
-    "vol05_fuji",
-    "vol32_grindelwald_alpine_pasture"
   ]
 }

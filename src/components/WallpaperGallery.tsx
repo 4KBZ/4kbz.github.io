@@ -122,7 +122,7 @@ function WallpaperCard({
           </a>
         </h3>
         <span className="shrink-0 text-[11.5px] tabular-nums text-[#6e6e73]">
-          {wp.vol} · {t(`${wp.stageCount} 时段`, `${wp.stageCount} stages`)}
+          {wp.vol} · {wp.mode === 'appearance' ? t('浅/深双色', 'Light & Dark') : t(`${wp.stageCount} 时段`, `${wp.stageCount} stages`)}
         </span>
       </div>
       <p className="mt-0.5 px-1 text-[12.5px] text-[#6e6e73]">{localLoc}</p>
@@ -140,7 +140,7 @@ export function WallpaperGallery({
   onCopyXhsId
 }: Props) {
   const { lang, isEn, t } = useI18n()
-  const [filter, setFilter] = useState<'all' | '5' | '3'>('all')
+  const [filter, setFilter] = useState<'all' | '5' | '3' | 'appearance'>('all')
   const [lightboxWp, setLightboxWp] = useState<WallpaperItem | null>(null)
   const [lbStage, setLbStage] = useState(0)
 
@@ -156,10 +156,12 @@ export function WallpaperGallery({
 
   const row1 = wallpapers.slice(0, 9)
   const row2 = wallpapers.slice(8)
+  const hasAppearance = wallpapers.some((wp) => wp.mode === 'appearance')
 
   const filtered = wallpapers.filter((wp) => {
-    if (filter === '5') return wp.stageCount >= 5
-    if (filter === '3') return wp.stageCount <= 4
+    if (filter === 'appearance') return wp.mode === 'appearance'
+    if (filter === '5') return wp.mode !== 'appearance' && wp.stageCount >= 5
+    if (filter === '3') return wp.mode !== 'appearance' && wp.stageCount <= 4
     return true
   })
 
@@ -244,7 +246,7 @@ export function WallpaperGallery({
               {t('云端持续免费上新', 'Free Cloud Updates')}
             </p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              {t(`精选 ${wallpapers.length || 50} 套 Mac 4K 昼夜动态壁纸。`, `${wallpapers.length || 50} 4K Solar-Dynamic Mac Wallpapers.`)}
+              {t(`精选 ${wallpapers.length || 104} 套 Mac 4K 昼夜动态壁纸。`, `${wallpapers.length || 104} 4K Solar-Dynamic Mac Wallpapers.`)}
             </h2>
             <p className="mt-3 text-[16px] text-[#a1a1a6]">
               {t(
@@ -254,12 +256,13 @@ export function WallpaperGallery({
             </p>
           </div>
 
-          <div className="inline-flex gap-1 rounded-full border border-white/10 bg-[#161618] p-1">
+          <div className="inline-flex flex-wrap gap-1 rounded-full border border-white/10 bg-[#161618] p-1">
             {(
               [
                 ['all', t('全部', 'All')],
                 ['5', t('5 时段昼夜', '5-Stage Solar')],
-                ['3', t('3 时段精选', '3-Stage Curated')]
+                ['3', t('3 时段精选', '3-Stage Curated')],
+                ...(hasAppearance ? ([['appearance', t('经典浅深', 'Light & Dark')]] as const) : [])
               ] as const
             ).map(([val, label]) => (
               <button

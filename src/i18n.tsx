@@ -126,9 +126,9 @@ export function getLocalizedStageDesc(stage: WallpaperStage, lang: Lang): string
 export const ZH_SEO_TITLE = '4KBZ 壁纸研究所 — 免费 Mac 4K 动态壁纸软件 & 超清电脑桌面壁纸下载'
 export const EN_SEO_TITLE = '4KBZ — Free 4K Solar Dynamic Wallpaper App for Mac (macOS .heic)'
 export const ZH_SEO_DESC =
-  '4KBZ 壁纸研究所是专为 macOS 打造的免费原生 4K 动态壁纸软件，精选 50+ 套随日升月落自动变幻的苹果原生 .heic 昼夜动态壁纸与 4K 超清桌面壁纸。纯 SwiftUI 构建，仅 6.1 MB，退出 App 零后台耗电，适配 MacBook Retina 与 5K 显示器。'
+  '4KBZ 壁纸研究所是专为 macOS 打造的免费原生 4K 动态壁纸软件，精选 100+ 套随日升月落与浅深外观自动变幻的苹果原生 .heic 动态壁纸与 4K 超清桌面壁纸。纯 SwiftUI 构建，苹果公证签名，退出 App 零后台耗电，适配 MacBook Retina 与 5K 显示器。'
 export const EN_SEO_DESC =
-  'Free native SwiftUI macOS wallpaper app featuring 50+ original 4K solar-dynamic .heic wallpapers crafted for MacBook Retina & 5K displays. Just 6.1 MB — shifts naturally from dawn to midnight with zero background CPU.'
+  'Free native SwiftUI macOS wallpaper app featuring 100+ original 4K solar-dynamic & Light/Dark .heic wallpapers crafted for MacBook Retina & 5K displays. Shifts naturally from dawn to midnight with zero background CPU.'
 
 function detectInitialLang(): Lang {
   if (typeof window === 'undefined') return 'zh'

@@ -454,7 +454,7 @@ export function PinnedCinemaHero({
               <span className="mx-1 h-5 w-px bg-white/25" />
               <span className="relative flex h-8 w-8 items-center justify-center">
                 <img
-                  src={publicAsset('favicon.svg?v=2')}
+                  src={publicAsset('favicon.svg?v=3')}
                   alt="4KBZ macOS App Icon"
                   width={26}
                   height={26}

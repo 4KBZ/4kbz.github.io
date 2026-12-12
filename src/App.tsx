@@ -247,7 +247,7 @@ export function App() {
         <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 sm:px-10">
           <a href="#cinema" className="group inline-flex items-center gap-2.5 text-[15.5px] font-semibold tracking-[-0.02em] text-white">
             <img
-              src={publicAsset('favicon.svg?v=2')}
+              src={publicAsset('favicon.svg?v=3')}
               alt=""
               width={20}
               height={20}
