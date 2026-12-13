@@ -1,9 +1,37 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-13T11:17:27+08:00",
+  "version": 3,
+  "updatedAt": "2026-12-13T11:20:10+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "latestAppVersion": "1.5.0",
-  "downloadPageURL": "https://4kbz.github.io",
+  "downloadPageURL": "https://4kbz.com",
+  "featuredIDs": [
+    "vol01_lofoten",
+    "vol25_sayram_lake_overlook",
+    "vol50_big_sur_bixby_bridge",
+    "vol05_fuji",
+    "vol32_grindelwald_alpine_pasture"
+  ],
+  "rollouts": {
+    "updateRollout": {
+      "version": "1.5.0",
+      "percent": 100,
+      "sparklePhasedHours": 0,
+      "allowDevices": [
+        "2904e52b-1c6c-486f-a57b-6e6c468a1313",
+        "96a9e3ff-8545-4217-89ef-3cfdedf7566a"
+      ]
+    },
+    "features": {
+      "classic_collection": {
+        "percent": 100,
+        "minAppVersion": "1.5.0",
+        "allowDevices": [
+          "2904e52b-1c6c-486f-a57b-6e6c468a1313",
+          "96a9e3ff-8545-4217-89ef-3cfdedf7566a"
+        ]
+      }
+    }
+  },
   "wallpapers": [
     {
       "id": "vol51_shanghai_lujiazui",
@@ -5375,13 +5403,786 @@
       "titleEn": "Bixby Creek Bridge",
       "locationEn": "USA · Big Sur, California",
       "subtitleEn": "5 solar stages · From Pacific coastal mist to starlit ocean arch"
+    },
+    {
+      "id": "classic_01_mojave_dune",
+      "vol": "Mac.01",
+      "title": "莫哈韦沙丘 · 浅深双色",
+      "titleEn": "Mojave Dune · Light & Dark",
+      "subtitle": "致敬 macOS Mojave · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Mojave · Native Light & Dark adaptive",
+      "location": "美国 · 莫哈韦沙漠",
+      "locationEn": "USA · Mojave Desert",
+      "mode": "appearance",
+      "series": "classic_landmarks",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3722925,
+      "thumbURL": "wallpapers/classic_01_mojave_dune/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "金色沙脊与清朗晴空 · 浅色桌面利落通透",
+          "descEn": "Warm sculpted sand ridges under clear sky · Crisp for Light Mode",
+          "previewURL": "wallpapers/classic_01_mojave_dune/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "月光冷调沙丘与清澈星穹 · 深色模式沉静护眼",
+          "descEn": "Moonlit desert ridge beneath crisp starlight · Calm for Dark Mode",
+          "previewURL": "wallpapers/classic_01_mojave_dune/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_02_catalina_coast",
+      "vol": "Mac.02",
+      "title": "卡特琳娜海岸 · 浅深双色",
+      "titleEn": "Catalina Coast · Light & Dark",
+      "subtitle": "致敬 macOS Catalina · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Catalina · Native Light & Dark adaptive",
+      "location": "美国 · 加州卡特琳娜岛",
+      "locationEn": "USA · Santa Catalina Island",
+      "mode": "appearance",
+      "series": "classic_landmarks",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5866148,
+      "thumbURL": "wallpapers/classic_02_catalina_coast/thumb.jpg?v=1200_v3",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "蔚蓝海湾与阳光岛岬 · 清爽通透的加州白昼",
+          "descEn": "Sunlit Pacific cove & rugged coastal headland · Fresh Light Mode",
+          "previewURL": "wallpapers/classic_02_catalina_coast/preview_1.jpg?v=2560_v3"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深海静夜与繁星映水 · 低饱和暗夜护眼配色",
+          "descEn": "Starry coastal midnight over calm dark Pacific · Eye-friendly Dark Mode",
+          "previewURL": "wallpapers/classic_02_catalina_coast/preview_2.jpg?v=2560_v3"
+        }
+      ]
+    },
+    {
+      "id": "classic_03_bigsur_cliffs",
+      "vol": "Mac.03",
+      "title": "大瑟尔悬崖 · 浅深双色",
+      "titleEn": "Big Sur Cliffs · Light & Dark",
+      "subtitle": "致敬 macOS Big Sur · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Big Sur · Native Light & Dark adaptive",
+      "location": "美国 · 加州大瑟尔海岸",
+      "locationEn": "USA · Big Sur, California",
+      "mode": "appearance",
+      "series": "classic_landmarks",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5404572,
+      "thumbURL": "wallpapers/classic_03_bigsur_cliffs/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "太平洋浪花拍岸与晴朗悬崖 · 大气辽阔",
+          "descEn": "Clear coastal cliffs & turquoise Pacific surf · Open Light Mode",
+          "previewURL": "wallpapers/classic_03_bigsur_cliffs/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "夜潮低涌与深邃银河天际 · 静谧沉浸暗色桌面",
+          "descEn": "Deep midnight surf beneath quiet starry cliffs · Immersive Dark Mode",
+          "previewURL": "wallpapers/classic_03_bigsur_cliffs/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_04_sierra_peaks",
+      "vol": "Mac.04",
+      "title": "内华达雪峰 · 浅深双色",
+      "titleEn": "High Sierra Peaks · Light & Dark",
+      "subtitle": "致敬 macOS High Sierra · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS High Sierra · Native Light & Dark adaptive",
+      "location": "美国 · 内华达山脉",
+      "locationEn": "USA · Sierra Nevada",
+      "mode": "appearance",
+      "series": "classic_landmarks",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5040436,
+      "thumbURL": "wallpapers/classic_04_sierra_peaks/thumb.jpg?v=1200_v2",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "花岗岩雪岭与晴蓝高山天空 · 锐利通透",
+          "descEn": "Granite alpine ridges under crisp mountain daylight · Clean Light Mode",
+          "previewURL": "wallpapers/classic_04_sierra_peaks/preview_1.jpg?v=2560_v2"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "冷蓝月照雪峰与璀璨夜空 · 经典硬朗暗色风格",
+          "descEn": "Moonlit alpine silhouettes under deep night sky · Refined Dark Mode",
+          "previewURL": "wallpapers/classic_04_sierra_peaks/preview_2.jpg?v=2560_v2"
+        }
+      ]
+    },
+    {
+      "id": "classic_05_sonoma_hills",
+      "vol": "Mac.05",
+      "title": "索诺玛丘陵 · 浅深双色",
+      "titleEn": "Sonoma Hills · Light & Dark",
+      "subtitle": "致敬 macOS Sonoma · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Sonoma · Native Light & Dark adaptive",
+      "location": "美国 · 加州索诺玛山谷",
+      "locationEn": "USA · Sonoma Valley, California",
+      "mode": "appearance",
+      "series": "classic_landmarks",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3933397,
+      "thumbURL": "wallpapers/classic_05_sonoma_hills/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "柔和酒乡丘陵与暖阳薄雾 · 治愈护眼浅色系",
+          "descEn": "Rolling vineyard hills bathed in soft morning sun · Gentle Light Mode",
+          "previewURL": "wallpapers/classic_05_sonoma_hills/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "暗夜山谷轮廓与静谧星辉 · 柔和低对比深色桌面",
+          "descEn": "Tranquil starlit rolling hills in low-glare indigo · Soft Dark Mode",
+          "previewURL": "wallpapers/classic_05_sonoma_hills/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_06_sequoia_forest",
+      "vol": "Mac.06",
+      "title": "红杉巨木林 · 浅深双色",
+      "titleEn": "Sequoia Forest · Light & Dark",
+      "subtitle": "致敬 macOS Sequoia · 随系统浅色/深色自动切换",
+      "subtitleEn": "Tribute to macOS Sequoia · Native Light & Dark adaptive",
+      "location": "美国 · 加州红杉国家公园",
+      "locationEn": "USA · Sequoia National Park",
+      "mode": "appearance",
+      "series": "classic_landmarks",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4185682,
+      "thumbURL": "wallpapers/classic_06_sequoia_forest/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "林间丁达尔晨光穿过红杉林冠 · 温润自然",
+          "descEn": "Sunbeams filtering through giant sequoia canopy · Organic Light Mode",
+          "previewURL": "wallpapers/classic_06_sequoia_forest/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "幽深静谧红杉夜林与树梢微星 · 专注沉浸",
+          "descEn": "Quiet midnight redwood canopy under faint stars · Focused Dark Mode",
+          "previewURL": "wallpapers/classic_06_sequoia_forest/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_19_tahoe_lake",
+      "vol": "Mac.19",
+      "title": "太浩湖晴空 · 浅深双色",
+      "titleEn": "Lake Tahoe · Light & Dark",
+      "subtitle": "致敬 macOS Tahoe · 清澈高山翡翠湖与银河雪峰",
+      "subtitleEn": "Tribute to macOS Tahoe · Crystal alpine lake & starry Sierra peaks",
+      "location": "美国 · 加州太浩湖",
+      "locationEn": "USA · Lake Tahoe, California",
+      "mode": "appearance",
+      "series": "classic_landmarks",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 6494056,
+      "thumbURL": "wallpapers/classic_19_tahoe_lake/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清澈见底的翡翠浅滩、钴蓝湖面与雪顶花岗岩山峰 · 通透惊艳",
+          "descEn": "Crystal-clear turquoise shallows, cobalt lake & snowy Sierra peaks · Crisp Light Mode",
+          "previewURL": "wallpapers/classic_19_tahoe_lake/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "银河星空倒映在静谧雪山湖面与冷月浅滩 · 深邃沉浸",
+          "descEn": "Milky Way & starlight mirrored over tranquil alpine lake · Serene Dark Mode",
+          "previewURL": "wallpapers/classic_19_tahoe_lake/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_20_monterey_coast",
+      "vol": "Mac.20",
+      "title": "蒙特雷海湾 · 浅深双色",
+      "titleEn": "Monterey Coast · Light & Dark",
+      "subtitle": "致敬 macOS Monterey · 柏树花岗岩海岬与星夜潮汐",
+      "subtitleEn": "Tribute to macOS Monterey · Granite cypress cliffs & moonlit Pacific coves",
+      "location": "美国 · 加州蒙特雷湾",
+      "locationEn": "USA · Monterey Bay, California",
+      "mode": "appearance",
+      "series": "classic_landmarks",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 6355606,
+      "thumbURL": "wallpapers/classic_20_monterey_coast/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "阳光花岗岩海岬、加州柏树与澄澈翡翠海湾 · 锐利无雾",
+          "descEn": "Sunlit Point Lobos granite cliffs, cypress trees & emerald cove · Clear Light Mode",
+          "previewURL": "wallpapers/classic_20_monterey_coast/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "繁星夜空下冷月映照的海岸礁石与幽蓝深海 · 护眼暗色",
+          "descEn": "Moonlit rocky headlands and deep midnight Pacific surf under stars · Calm Dark Mode",
+          "previewURL": "wallpapers/classic_20_monterey_coast/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_07_liquid_silk",
+      "vol": "Mac.07",
+      "title": "流光丝绸 · 极简浅深",
+      "titleEn": "Liquid Silk · Light & Dark",
+      "subtitle": "苹果风极简抽象 · 柔和丝绸光影随外观切换",
+      "subtitleEn": "Apple-style minimalist abstract · Silky waves for Light & Dark",
+      "location": "极简抽象 · 流光系列",
+      "locationEn": "Minimalist Abstract · Silk Series",
+      "mode": "appearance",
+      "series": "apple_abstract",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4639088,
+      "thumbURL": "wallpapers/classic_07_liquid_silk/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "珍珠白与柔和冰蓝丝绸曲面 · 极简不抢图标视觉",
+          "descEn": "Pearl white & soft glacial silk waves · Distraction-free Light Mode",
+          "previewURL": "wallpapers/classic_07_liquid_silk/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深曜黑与靛蓝微光丝绸褶皱 · OLED 级质感暗色",
+          "descEn": "Obsidian silk curves with subtle indigo glow · Rich Dark Mode",
+          "previewURL": "wallpapers/classic_07_liquid_silk/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_08_aurora_glass",
+      "vol": "Mac.08",
+      "title": "极光玻璃 · 极简浅深",
+      "titleEn": "Aurora Glass · Light & Dark",
+      "subtitle": "苹果风极简抽象 · 磨砂光学玻璃随外观切换",
+      "subtitleEn": "Apple-style minimalist abstract · Frosted optical glass for Light & Dark",
+      "location": "极简抽象 · 光学系列",
+      "locationEn": "Minimalist Abstract · Optics Series",
+      "mode": "appearance",
+      "series": "apple_abstract",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4345890,
+      "thumbURL": "wallpapers/classic_08_aurora_glass/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "通透磨砂玻璃与清浅青粉折射 · 灵动高级",
+          "descEn": "Frosted optical glass with airy pastel refraction · Crisp Light Mode",
+          "previewURL": "wallpapers/classic_08_aurora_glass/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深空墨色玻璃与微光极光棱边 · 高级低噪暗色",
+          "descEn": "Deep space smoked glass with subtle aurora rim · Sleek Dark Mode",
+          "previewURL": "wallpapers/classic_08_aurora_glass/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_09_horizon_dunes",
+      "vol": "Mac.09",
+      "title": "地平沙浪 · 极简浅深",
+      "titleEn": "Horizon Dunes · Light & Dark",
+      "subtitle": "苹果风极简抽象 · 几何柔和色带随外观切换",
+      "subtitleEn": "Apple-style minimalist abstract · Sculpted tonal dunes for Light & Dark",
+      "location": "极简抽象 · 地平系列",
+      "locationEn": "Minimalist Abstract · Horizon Series",
+      "mode": "appearance",
+      "series": "apple_abstract",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4437154,
+      "thumbURL": "wallpapers/classic_09_horizon_dunes/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "暖杏米白与柔和层叠曲面 · 极简耐看浅色桌面",
+          "descEn": "Warm sand & soft layered horizon bands · Minimalist Light Mode",
+          "previewURL": "wallpapers/classic_09_horizon_dunes/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深暮石板灰与克制暖金微光 · 优雅护眼暗色",
+          "descEn": "Deep slate curves with restrained twilight glow · Calm Dark Mode",
+          "previewURL": "wallpapers/classic_09_horizon_dunes/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_10_prism_arc",
+      "vol": "Mac.10",
+      "title": "棱镜光弧 · 极简浅深",
+      "titleEn": "Prism Arc · Light & Dark",
+      "subtitle": "苹果风极简抽象 · 建筑感弧线光影随外观切换",
+      "subtitleEn": "Apple-style minimalist abstract · Architectural light arc for Light & Dark",
+      "location": "极简抽象 · 棱镜系列",
+      "locationEn": "Minimalist Abstract · Prism Series",
+      "mode": "appearance",
+      "series": "apple_abstract",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 4483426,
+      "thumbURL": "wallpapers/classic_10_prism_arc/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清澈银白建筑弧面与微彩棱镜光晕 · 干练利落",
+          "descEn": "Architectural matte silver arc with delicate prism glow · Clean Light Mode",
+          "previewURL": "wallpapers/classic_10_prism_arc/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深邃钛黑几何光弧与冷暖渐变边光 · 专业生产力风",
+          "descEn": "Deep titanium-black arc with refined rim light · Pro Dark Mode",
+          "previewURL": "wallpapers/classic_10_prism_arc/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_11_1984_pixel_grid",
+      "vol": "Mac.11",
+      "title": "1984 像素点阵 · 复古浅深",
+      "titleEn": "1984 Pixel Grid · Light & Dark",
+      "subtitle": "致敬 Macintosh 128K / System 7 · 细腻 1-bit 像素工艺",
+      "subtitleEn": "Tribute to 1984 Macintosh / System 7 · Tactile 4K pixel craft",
+      "location": "复古麦金塔 · 1984 经典",
+      "locationEn": "Retro Macintosh · 1984 Classic",
+      "mode": "appearance",
+      "series": "retro_macintosh",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5463287,
+      "thumbURL": "wallpapers/classic_11_1984_pixel_grid/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "温暖象牙米白与细腻 1-bit 复古点阵山脊 · 克制极客美学",
+          "descEn": "Warm platinum-ivory with crisp 1-bit dithered geometric ridges · Clean Light Mode",
+          "previewURL": "wallpapers/classic_11_1984_pixel_grid/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深曜黑碳灰与暗夜微光像素网格 · OLED 极客沉浸风",
+          "descEn": "Deep obsidian charcoal with subtle phosphor-slate pixel lines · Sleek Dark Mode",
+          "previewURL": "wallpapers/classic_11_1984_pixel_grid/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_12_bondi_glass",
+      "vol": "Mac.12",
+      "title": "1998 邦迪蓝果冻 · 复古浅深",
+      "titleEn": "1998 Bondi Glass · Light & Dark",
+      "subtitle": "致敬 iMac G3 / Mac OS 8–9 · 半透明邦迪蓝光学玻璃",
+      "subtitleEn": "Tribute to 1998 iMac G3 · Translucent Bondi Blue optical sculpture",
+      "location": "复古麦金塔 · 1998 邦迪蓝",
+      "locationEn": "Retro Macintosh · 1998 Bondi Blue",
+      "mode": "appearance",
+      "series": "retro_macintosh",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3590238,
+      "thumbURL": "wallpapers/classic_12_bondi_glass/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "通透冰白与经典邦迪蓝半透明棱纹玻璃 · 清爽灵动",
+          "descEn": "Translucent Bondi Blue & frosted pearl optical glass waves · Airy Light Mode",
+          "previewURL": "wallpapers/classic_12_bondi_glass/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深海暗黑烟熏玻璃与幽蓝边缘折射 · 高级暗夜工业风",
+          "descEn": "Smoked midnight Bondi-teal glass with subtle cyan rim optics · Rich Dark Mode",
+          "previewURL": "wallpapers/classic_12_bondi_glass/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_13_aqua_wave",
+      "vol": "Mac.13",
+      "title": "2001 液态水波 · 复古浅深",
+      "titleEn": "2001 Aqua Wave · Light & Dark",
+      "subtitle": "致敬 Mac OS X Aqua / Tiger · 4K 重构经典流体蓝波",
+      "subtitleEn": "Tribute to Mac OS X Aqua / Tiger · Flowing 4K liquid silk wave",
+      "location": "复古麦金塔 · 2001 Aqua",
+      "locationEn": "Retro Macintosh · 2001 Aqua",
+      "mode": "appearance",
+      "series": "retro_macintosh",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 2495741,
+      "thumbURL": "wallpapers/classic_13_aqua_wave/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清澈冰蓝与蔚蓝液态丝绸波纹 · 致敬 Aqua 黄金时代",
+          "descEn": "Luminous glacier-cyan & cerulean silk wave ribbons · Timeless Light Mode",
+          "previewURL": "wallpapers/classic_13_aqua_wave/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深靛蓝午夜水波与宝石蓝棱光 · 为经典补齐深色模式",
+          "descEn": "Deep sapphire & royal indigo silk crests under midnight glow · Sleek Dark Mode",
+          "previewURL": "wallpapers/classic_13_aqua_wave/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_14_leopard_aurora",
+      "vol": "Mac.14",
+      "title": "2007 宇宙星云 · 复古浅深",
+      "titleEn": "2007 Cosmic Aurora · Light & Dark",
+      "subtitle": "致敬 Mac OS X Leopard · 补齐浅色晨光的星云极光",
+      "subtitleEn": "Tribute to Mac OS X Leopard · Dawn pastel & cosmic night aurora",
+      "location": "复古麦金塔 · 2007 Leopard",
+      "locationEn": "Retro Macintosh · 2007 Leopard",
+      "mode": "appearance",
+      "series": "retro_macintosh",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 2554603,
+      "thumbURL": "wallpapers/classic_14_leopard_aurora/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晴空冰紫与珍珠粉轻盈光幔 · 苹果当年未做的浅色星云",
+          "descEn": "Airy lavender, pearl-rose & glacier cyan morning veil · Bright Light Mode",
+          "previewURL": "wallpapers/classic_14_leopard_aurora/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深邃宇宙星空与紫蓝霓虹极光 · 4K 重现经典情怀",
+          "descEn": "Deep cosmic starfield with glowing amethyst & sapphire aurora · Iconic Dark Mode",
+          "previewURL": "wallpapers/classic_14_leopard_aurora/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_15_retro_rainbow",
+      "vol": "Mac.15",
+      "title": "1984 复古六色彩虹 · 浅深",
+      "titleEn": "1984 Six-Color Ribbon · Light & Dark",
+      "subtitle": "致敬初代 Macintosh 六色彩虹基因 · 极简斜向光学丝带",
+      "subtitleEn": "Tribute to 1984 six-color heritage · Architectural retro spectrum ribbon",
+      "location": "复古麦金塔 · 1984 六色",
+      "locationEn": "Retro Macintosh · 1984 Heritage",
+      "mode": "appearance",
+      "series": "retro_macintosh",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3784594,
+      "thumbURL": "wallpapers/classic_15_retro_rainbow/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "象牙白哑光背景与莫兰迪绿黄橙红紫蓝六色丝带 · 高级克制",
+          "descEn": "Muted six-color heritage ribbon over warm ivory matte · Gallery Light Mode",
+          "previewURL": "wallpapers/classic_15_retro_rainbow/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "黑曜石暗夜中微光流转的六色光学玻璃丝带 · OLED 惊艳",
+          "descEn": "Luminous smoked-glass six-color spectrum over obsidian black · OLED Dark Mode",
+          "previewURL": "wallpapers/classic_15_retro_rainbow/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_16_candy_prism",
+      "vol": "Mac.16",
+      "title": "1999 五色果冻棱镜 · 浅深",
+      "titleEn": "1999 Candy Prism · Light & Dark",
+      "subtitle": "致敬 iMac G3 五色糖果透明美学 · 光学玻璃柔和折光",
+      "subtitleEn": "Tribute to 1999 five-flavor translucent iMac · Soft optical crystal waves",
+      "location": "复古麦金塔 · 1999 五彩果冻",
+      "locationEn": "Retro Macintosh · 1999 Five Flavors",
+      "mode": "appearance",
+      "series": "retro_macintosh",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3176030,
+      "thumbURL": "wallpapers/classic_16_candy_prism/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "蓝莓青柠橘子草莓葡萄五色半透明果冻玻璃 · 清甜通透",
+          "descEn": "Translucent blueberry, lime, tangerine, strawberry & grape crystal waves · Fresh Light Mode",
+          "previewURL": "wallpapers/classic_16_candy_prism/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "暗黑烟熏玻璃透出柔和五彩折光棱面 · 低噪炫彩",
+          "descEn": "Smoked obsidian crystal with soft five-color refractive glow · Calm Dark Mode",
+          "previewURL": "wallpapers/classic_16_candy_prism/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_17_brushed_aluminum",
+      "vol": "Mac.17",
+      "title": "2003 阳极铝金属 · 复古浅深",
+      "titleEn": "2003 Anodized Aluminum · Light & Dark",
+      "subtitle": "致敬 Power Mac G5 阳极铝工艺 · 银铝与深空黑钛双色",
+      "subtitleEn": "Tribute to 2003 anodized aluminum era · Satin Silver & Space Black Titanium",
+      "location": "复古麦金塔 · 2003 阳极铝",
+      "locationEn": "Retro Macintosh · 2003 Aluminum",
+      "mode": "appearance",
+      "series": "retro_macintosh",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 3791164,
+      "thumbURL": "wallpapers/classic_17_brushed_aluminum/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "银白阳极氧化金属微拉丝曲面与建筑感柔光 · 极简工业风",
+          "descEn": "Precision-milled satin silver brushed aluminum planes · Clean Light Mode",
+          "previewURL": "wallpapers/classic_17_brushed_aluminum/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深空黑钛金属细拉丝与冷银高光棱线 · 机身绝配",
+          "descEn": "Deep Space Black brushed titanium curves with silver rim sheen · Pro Dark Mode",
+          "previewURL": "wallpapers/classic_17_brushed_aluminum/preview_2.jpg?v=2560"
+        }
+      ]
+    },
+    {
+      "id": "classic_18_mavericks_wave",
+      "vol": "Mac.18",
+      "title": "2013 翡翠巨浪 · 复古浅深",
+      "titleEn": "2013 Mavericks Wave · Light & Dark",
+      "subtitle": "致敬 OS X Mavericks 经典海浪 · 日光翡翠与月夜星海",
+      "subtitleEn": "Tribute to OS X Mavericks wave · Sunlit jade barrel & moonlit midnight surf",
+      "location": "复古麦金塔 · 2013 太平洋",
+      "locationEn": "Retro Macintosh · 2013 Pacific Wave",
+      "mode": "appearance",
+      "series": "retro_macintosh",
+      "unlockPack": "classic_mac_pack",
+      "heroIndex": 0,
+      "stageCount": 2,
+      "fileSizeBytes": 5673983,
+      "thumbURL": "wallpapers/classic_18_mavericks_wave/thumb.jpg?v=1200",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晨光穿透半透明翡翠绿卷浪 · 4K 极致水纹与清朗海空",
+          "descEn": "Sunlit translucent emerald-jade Pacific wave barrel · Crisp Light Mode",
+          "previewURL": "wallpapers/classic_18_mavericks_wave/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "清澈星空下冷月映照的深海夜浪 · 沉浸护眼暗夜质感",
+          "descEn": "Moonlit midnight emerald-sapphire curling surf under starry sky · Deep Dark Mode",
+          "previewURL": "wallpapers/classic_18_mavericks_wave/preview_2.jpg?v=2560"
+        }
+      ]
     }
-  ],
-  "featuredIDs": [
-    "vol01_lofoten",
-    "vol25_sayram_lake_overlook",
-    "vol50_big_sur_bixby_bridge",
-    "vol05_fuji",
-    "vol32_grindelwald_alpine_pasture"
   ]
 }
