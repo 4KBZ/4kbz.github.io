@@ -75,7 +75,7 @@ export function App() {
   useEffect(() => {
     if (!nonMacDesktopOs || nonMacTrackedRef.current) return
     nonMacTrackedRef.current = true
-    trackEvent('web_nonmac_visit', { os: nonMacDesktopOs })
+    trackEvent('web_nonmac_visit', { os: nonMacDesktopOs, lang: isEn ? 'en' : 'zh' })
   }, [nonMacDesktopOs, isEn])
 
   useEffect(() => {
@@ -170,7 +170,12 @@ export function App() {
 
   const copyPageLink = useCallback(
     (section = 'unknown') => {
-      trackEvent('web_copy_link', { section })
+      const lang = isEn ? 'en' : 'zh'
+      const platform = nonMacDesktopOs ?? (isMobile ? 'mobile' : 'mac')
+      trackEvent('web_copy_link', { section, platform, lang })
+      if (nonMacDesktopOs) {
+        trackEvent('web_nonmac_action', { os: nonMacDesktopOs, action: 'copy_link', section, lang })
+      }
       copyText(
         isEn ? `${SITE_ORIGIN}/en/` : SITE_ORIGIN,
         t(
@@ -179,36 +184,53 @@ export function App() {
         )
       )
     },
-    [copyText, isEn, t]
+    [copyText, isEn, isMobile, nonMacDesktopOs, t]
   )
 
   const trackNonMacSocial = useCallback(
     (section: string) => {
+      const lang = isEn ? 'en' : 'zh'
       const target = isEn ? 'x' : 'rednote'
-      trackEvent('web_social_click', { target, section })
+      trackEvent('web_social_click', { target, section, platform: nonMacDesktopOs ?? 'desktop', lang })
+      if (nonMacDesktopOs) {
+        trackEvent('web_nonmac_action', { os: nonMacDesktopOs, action: 'open_social', section, target, lang })
+      }
     },
-    [isEn]
+    [isEn, nonMacDesktopOs]
   )
 
   const trackNonMacDmgAnyway = useCallback(
     (section: string, wallpaperId?: string) => {
+      const lang = isEn ? 'en' : 'zh'
       trackEvent('web_download_dmg', {
         section: `${section}_nonmac`,
-        wallpaper_id: wallpaperId
+        platform: nonMacDesktopOs ?? 'nonmac',
+        version: APP_VERSION,
+        wallpaper_id: wallpaperId,
+        lang
       })
+      if (nonMacDesktopOs) {
+        trackEvent('web_nonmac_action', {
+          os: nonMacDesktopOs,
+          action: 'download_dmg_anyway',
+          section,
+          wallpaper_id: wallpaperId,
+          lang
+        })
+      }
     },
-    []
+    [isEn, nonMacDesktopOs]
   )
 
   const copyXhsId = useCallback(
     (section = 'unknown') => {
-      trackEvent('web_social_click', { target: 'rednote_id', section })
+      trackEvent('web_social_click', { target: 'rednote_id', section, lang: isEn ? 'en' : 'zh' })
       copyText(
         '6472745886',
         t('已复制小红书号 6472745886，去小红书搜索即可关注', 'Copied RedNote ID 6472745886 — search in app to follow')
       )
     },
-    [copyText, t]
+    [copyText, isEn, t]
   )
 
   const handleStageChange = useCallback((time: string, label: string) => {
@@ -254,7 +276,8 @@ export function App() {
               onClick={() =>
                 trackEvent('web_social_click', {
                   target: isEn ? 'x' : 'rednote',
-                  section: 'nav'
+                  section: 'nav',
+                  lang: isEn ? 'en' : 'zh'
                 })
               }
               className="hidden transition hover:text-white sm:inline"
@@ -288,7 +311,9 @@ export function App() {
               <a
                 href={DMG_URL}
                 download={DMG_FILENAME}
-                onClick={() => trackEvent('web_download_dmg', { section: 'nav' })}
+                onClick={() =>
+                  trackEvent('web_download_dmg', { section: 'nav', version: APP_VERSION, lang: isEn ? 'en' : 'zh' })
+                }
                 className="rounded-full bg-[#0071e3] px-3.5 py-1 text-[12px] font-medium text-white transition hover:bg-[#0077ed]"
               >
                 {t('免费下载', 'Download')}
@@ -454,7 +479,9 @@ export function App() {
                   <a
                     href={DMG_URL}
                     download={DMG_FILENAME}
-                    onClick={() => trackEvent('web_download_dmg', { section: 'cta' })}
+                    onClick={() =>
+                      trackEvent('web_download_dmg', { section: 'cta', version: APP_VERSION, lang: isEn ? 'en' : 'zh' })
+                    }
                     className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)] transition hover:-translate-y-0.5 hover:bg-[#0077ed]"
                   >
                     <Download className="h-4 w-4" />
@@ -467,7 +494,8 @@ export function App() {
                     onClick={() =>
                       trackEvent('web_social_click', {
                         target: isEn ? 'x' : 'rednote',
-                        section: 'cta'
+                        section: 'cta',
+                        lang: isEn ? 'en' : 'zh'
                       })
                     }
                     className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/[0.04] px-6 py-3.5 text-[15px] font-medium text-white transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10"
@@ -508,7 +536,9 @@ export function App() {
                 href={X_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackEvent('web_social_click', { target: 'x', section: 'footer' })}
+                onClick={() =>
+                  trackEvent('web_social_click', { target: 'x', section: 'footer', lang: 'en' })
+                }
                 className="transition hover:text-white"
               >
                 X @4kbzapp
@@ -519,7 +549,9 @@ export function App() {
                   href={XHS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={() => trackEvent('web_social_click', { target: 'rednote', section: 'footer' })}
+                  onClick={() =>
+                    trackEvent('web_social_click', { target: 'rednote', section: 'footer', lang: 'zh' })
+                  }
                   className="transition hover:text-white"
                 >
                   小红书 @4KBZ壁纸研究所
@@ -535,6 +567,9 @@ export function App() {
             <a href={publicAsset('4k-mac-wallpapers.html')} className="transition hover:text-white">
               {t('4K 超清壁纸图鉴', '4K Wallpaper Catalog')}
             </a>
+            <a href={publicAsset('terms.html')} className="transition hover:text-white">
+              {t('使用条款', 'Terms')}
+            </a>
             <a href={publicAsset('privacy.html')} className="transition hover:text-white">
               {t('隐私政策', 'Privacy')}
             </a>
@@ -545,7 +580,9 @@ export function App() {
               href={RELEASES_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackEvent('web_social_click', { target: 'github_releases', section: 'footer' })}
+              onClick={() =>
+                trackEvent('web_social_click', { target: 'github_releases', section: 'footer', lang: isEn ? 'en' : 'zh' })
+              }
               className="transition hover:text-white"
             >
               {t('GitHub Releases 备用下载', 'GitHub Releases')}
