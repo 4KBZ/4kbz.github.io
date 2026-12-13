@@ -399,7 +399,26 @@ export function App() {
                         hidden={!isOpen}
                         className="mt-3.5 pr-10 text-[15px] leading-[1.68] text-[#a1a1a6]"
                       >
-                        {a}
+                        {(() => {
+                          const handle = isEn ? '@4kbzapp' : '@4KBZ壁纸研究所'
+                          const href = isEn ? X_URL : XHS_URL
+                          if (!a.includes(handle)) return a
+                          const [before, after] = a.split(handle)
+                          return (
+                            <>
+                              {before}
+                              <a
+                                href={href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="font-medium text-[#2997ff] underline-offset-4 transition hover:underline"
+                              >
+                                {handle}
+                              </a>
+                              {after}
+                            </>
+                          )
+                        })()}
                       </p>
                   </div>
                 )
