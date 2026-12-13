@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-12T00:31:38Z",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
-  "latestAppVersion": "1.5.0",
+  "latestAppVersion": "1.5.1",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
     "vol01_lofoten",
@@ -14,7 +14,7 @@
   ],
   "rollouts": {
     "updateRollout": {
-      "version": "1.5.0",
+      "version": "1.5.1",
       "percent": 100,
       "sparklePhasedHours": 0,
       "allowDevices": [
