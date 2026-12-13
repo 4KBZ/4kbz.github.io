@@ -43,7 +43,7 @@ export interface SolarPalette {
 }
 
 export const SITE_ORIGIN = 'https://4kbz.com'
-export const APP_VERSION = '1.5.2'
+export const APP_VERSION = '1.5.3'
 export const DMG_FILENAME = `4KBZ-v${APP_VERSION}.dmg`
 export const DMG_URL = `${SITE_ORIGIN}/releases/${DMG_FILENAME}`
 export const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834'
