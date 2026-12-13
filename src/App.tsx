@@ -386,7 +386,7 @@ export function App() {
                         type="button"
                         aria-expanded={isOpen}
                         onClick={() => setOpenFaq(isOpen ? -1 : idx)}
-                        className="flex w-full items-center justify-between gap-4 text-left text-[17px] font-semibold tracking-[-0.015em] text-[#f5f5f7] transition hover:text-white"
+                        className="flex w-full items-center justify-between gap-4 rounded-md text-left text-[17px] font-semibold tracking-[-0.015em] text-[#f5f5f7] transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2997ff]/70"
                       >
                         <span>{q}</span>
                         <Plus
@@ -397,7 +397,7 @@ export function App() {
                       </button>
                       <p
                         hidden={!isOpen}
-                        className="mt-3.5 max-w-[760px] text-[15px] leading-[1.68] text-[#a1a1a6]"
+                        className="mt-3.5 pr-10 text-[15px] leading-[1.68] text-[#a1a1a6]"
                       >
                         {a}
                       </p>
