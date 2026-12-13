@@ -43,6 +43,12 @@ const FAQS = [
     aEn: 'No. By default, 4KBZ hands the native solar .heic wallpaper directly to macOS. You can quit with ⌘Q right after applying — your desktop keeps shifting from dawn to midnight with zero background CPU or memory usage.'
   },
   {
+    qZh: '为什么 4KBZ 完全免费且无广告？安全吗？',
+    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。客户端已通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ壁纸研究所 支持一下或留言许愿新风景，就是给作者最大的动力。',
+    qEn: 'Why is 4KBZ free with no ads? Is it safe?',
+    aEn: '4KBZ is an independently crafted native Mac app built on static .heic delivery and local caching, keeping server costs low so it stays free with zero ads or bundled bloat. Every release is Apple-notarized, requires no account, collects no personal data, and leaves zero background processes once you quit — if you enjoy it, following @4kbzapp on X or sharing it with a friend is the best way to support the project.'
+  },
+  {
     qZh: '如果发现壁纸没有按时间自动变化怎么办？',
     aZh: 'macOS 原生动态壁纸依据定位计算当地日出日落时刻，请确认「系统设置 → 隐私与安全性 → 定位服务」处于开启状态；如果你不希望开启定位，也可在 4KBZ 设置中切换为「App 时钟切换」模式。',
     qEn: "What if my wallpaper isn't shifting automatically?",
