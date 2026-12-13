@@ -63,9 +63,9 @@ const FAQS = [
   },
   {
     qZh: '可以商用或用于公司、门店展示吗？',
-    aZh: '4KBZ 所有壁纸免费授权用于个人计算机桌面显示（个人日常办公电脑自用没问题）。如涉及企业/门店大屏展陈、软件或网站商业素材、品牌定制动态壁纸及商业分发，请联系 4kbz.app@gmail.com 获取商业授权。',
+    aZh: '4KBZ 所有壁纸免费授权用于个人计算机桌面显示（个人日常办公电脑自用没问题）。如涉及企业/门店大屏展陈、软件或网站商业素材、品牌定制动态壁纸及商业分发，请查看《商务授权说明》获取授权与联系方式。',
     qEn: 'Can I use 4KBZ wallpapers for commercial projects or store displays?',
-    aEn: 'All 4KBZ wallpapers are licensed free for personal computer desktop display (personal use on your own work Mac is totally fine). For retail or office big-screen displays, commercial media/web assets, custom brand wallpapers, or commercial redistribution, please contact 4kbz.app@gmail.com for licensing.'
+    aEn: 'All 4KBZ wallpapers are licensed free for personal computer desktop display (personal use on your own work Mac is totally fine). For retail or office displays, commercial assets, custom brand wallpapers, or enterprise deployment, please see our Commercial Licensing page.'
   }
 ]
 
@@ -409,10 +409,8 @@ export function App() {
                           const links: Array<{ token: string; href: string; external?: boolean }> = [
                             { token: isEn ? '@4kbzapp' : '@4KBZ壁纸研究所', href: isEn ? X_URL : XHS_URL, external: true },
                             {
-                              token: '4kbz.app@gmail.com',
-                              href: isEn
-                                ? 'mailto:4kbz.app@gmail.com?subject=4KBZ%20Commercial%20Licensing%20Inquiry'
-                                : 'mailto:4kbz.app@gmail.com?subject=4KBZ%20%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83%E4%B8%8E%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2'
+                              token: isEn ? 'Commercial Licensing' : '《商务授权说明》',
+                              href: publicAsset('licensing.html')
                             }
                           ]
                           const matched = links.find((l) => a.includes(l.token))
@@ -615,14 +613,7 @@ export function App() {
             <a href={publicAsset('support.html')} className="transition hover:text-white">
               {t('技术支持', 'Support')}
             </a>
-            <a
-              href={
-                isEn
-                  ? 'mailto:4kbz.app@gmail.com?subject=4KBZ%20Commercial%20Licensing%20Inquiry'
-                  : 'mailto:4kbz.app@gmail.com?subject=4KBZ%20%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83%E4%B8%8E%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2'
-              }
-              className="transition hover:text-white"
-            >
+            <a href={publicAsset('licensing.html')} className="transition hover:text-white">
               {t('商务授权', 'Licensing')}
             </a>
             <a

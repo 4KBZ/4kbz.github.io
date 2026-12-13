@@ -68,9 +68,9 @@ const FAQS = [
   },
   {
     qZh: '可以商用或用于公司、门店展示吗？',
-    aZh: '4KBZ 所有壁纸免费授权用于个人计算机桌面显示（个人日常办公电脑自用没问题）。如涉及企业/门店大屏展陈、软件或网站商业素材、品牌定制动态壁纸及商业分发，请联系 4kbz.app@gmail.com 获取商业授权。',
+    aZh: '4KBZ 所有壁纸免费授权用于个人计算机桌面显示（个人日常办公电脑自用没问题）。如涉及企业/门店大屏展陈、软件或网站商业素材、品牌定制动态壁纸及商业分发，请查看《商务授权说明》获取授权与联系方式。',
     qEn: 'Can I use 4KBZ wallpapers for commercial projects or store displays?',
-    aEn: 'All 4KBZ wallpapers are licensed free for personal computer desktop display (personal use on your own work Mac is totally fine). For retail or office big-screen displays, commercial media/web assets, custom brand wallpapers, or commercial redistribution, please contact 4kbz.app@gmail.com for licensing.'
+    aEn: 'All 4KBZ wallpapers are licensed free for personal computer desktop display (personal use on your own work Mac is totally fine). For retail or office displays, commercial assets, custom brand wallpapers, or enterprise deployment, please see our Commercial Licensing page.'
   }
 ]
 
@@ -1630,6 +1630,7 @@ function generateSitemapXml(catalog) {
 
   // 4. Support & Privacy
   urls.push({ loc: `${SITE_ORIGIN}/support.html`, lastmod, changefreq: 'monthly', priority: '0.4' })
+  urls.push({ loc: `${SITE_ORIGIN}/licensing.html`, lastmod, changefreq: 'monthly', priority: '0.5' })
   urls.push({ loc: `${SITE_ORIGIN}/privacy.html`, lastmod, changefreq: 'yearly', priority: '0.3' })
 
   const xmlBody = urls
@@ -1699,6 +1700,7 @@ function generateLlmsTxt(catalog, appVersion, dmgUrl) {
     `- [Mac 原生 .heic 动态壁纸技术指南](${SITE_ORIGIN}/mac-dynamic-wallpaper.html): Comparison of native .heic solar dynamic wallpapers vs video wallpaper apps on macOS`,
     `- [免费 4K 超清桌面壁纸全集（${count} 套）](${SITE_ORIGIN}/4k-mac-wallpapers.html): Full thematic index of all ${count} 4K desktop & Mac wallpapers`,
     `- [技术支持 / FAQ](${SITE_ORIGIN}/support.html)`,
+    `- [商务合作与商业授权 / Commercial Licensing](${SITE_ORIGIN}/licensing.html)`,
     `- [隐私政策 / Privacy Policy](${SITE_ORIGIN}/privacy.html)`,
     '',
     `## Complete 4K Solar-Dynamic Wallpaper Catalog (${count} Sets)`,
