@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { ArrowDown, ArrowUpRight, Copy, Download, Sparkles } from 'lucide-react'
-import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, publicAsset, type NonMacDesktopOS, type WallpaperItem } from '../types'
+import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, type NonMacDesktopOS, type WallpaperItem } from '../types'
 import {
   getLocalizedStageDesc,
   getLocalizedStageLabel,
@@ -45,7 +45,6 @@ export function PinnedCinemaHero({
   const hardwareFrameRef = useRef<HTMLDivElement | null>(null)
   const bezelRef = useRef<HTMLDivElement | null>(null)
   const baseRef = useRef<HTMLDivElement | null>(null)
-  const dockRef = useRef<HTMLDivElement | null>(null)
   const hudRef = useRef<HTMLDivElement | null>(null)
 
   const [scrollProgress, setScrollProgress] = useState(0)
@@ -183,12 +182,6 @@ export function PinnedCinemaHero({
         0.12
       )
       tl.fromTo(
-        dockRef.current,
-        { opacity: 0, y: 16 },
-        { opacity: 1, y: 0, duration: 0.16, ease: 'power2.out' },
-        0.16
-      )
-      tl.fromTo(
         hudRef.current,
         { opacity: 0, y: 26 },
         { opacity: 1, y: 0, duration: 0.18, ease: 'power2.out' },
@@ -303,7 +296,9 @@ export function PinnedCinemaHero({
             <a
               href={DMG_URL}
               download={DMG_FILENAME}
-              onClick={() => trackEvent('web_download_dmg', { section: 'hero' })}
+              onClick={() =>
+                trackEvent('web_download_dmg', { section: 'hero', version: APP_VERSION, lang: isEn ? 'en' : 'zh' })
+              }
               className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
             >
               <Download className="h-4 w-4 shrink-0" />
@@ -410,56 +405,22 @@ export function PinnedCinemaHero({
               )
             })}
 
-            {/* Subtle top notch + authentic macOS menu bar (reveals as camera zooms out into MacBook Pro) */}
+            {/* Minimalist 4KBZ ambient status bar (zero third-party OS icons or trademarks) */}
             <div
               className="pointer-events-none absolute inset-x-0 top-0 z-20 flex h-5 items-center justify-between rounded-t-[11px] bg-black/28 px-2.5 text-[9px] font-medium text-white/95 backdrop-blur-md transition-opacity duration-300 sm:h-6 sm:rounded-t-[13px] sm:px-3.5 sm:text-[10.5px]"
               style={{ opacity: isCompactViewport ? 1 : Math.min(1, scrollProgress * 6) }}
             >
-              <div className="flex items-center gap-2.5 sm:gap-3">
-                <span></span>
-                <span className="font-semibold">{t('访达', 'Finder')}</span>
-                <span className="hidden sm:inline">{t('文件', 'File')}</span>
-                <span className="hidden sm:inline">{t('编辑', 'Edit')}</span>
-                <span className="hidden sm:inline">{t('显示', 'View')}</span>
+              <div className="flex items-center gap-2 sm:gap-2.5">
+                <span className="inline-block h-2 w-2 rounded-full bg-gradient-to-tr from-sky-400 to-emerald-300" />
+                <span className="font-semibold">4KBZ</span>
+                <span className="hidden text-white/75 sm:inline">{t('画廊', 'Gallery')}</span>
+                <span className="hidden text-white/75 sm:inline">{t('排班', 'Schedule')}</span>
+                <span className="hidden text-white/75 sm:inline">{t('显示', 'Display')}</span>
               </div>
               <div className="flex items-center gap-2 tabular-nums sm:gap-2.5">
-                <span className="text-white/75">4KBZ</span>
+                <span className="text-white/70">{currentStage ? getLocalizedStageLabel(currentStage, lang) : ''}</span>
                 <span className="font-semibold">{currentStage?.time ?? '00:00'}</span>
               </div>
-            </div>
-            <div
-              className="pointer-events-none absolute left-1/2 top-0 z-30 hidden h-[20px] w-[112px] -translate-x-1/2 place-items-center rounded-b-[9px] bg-[#0c0c0f] transition-opacity duration-300 sm:grid"
-              style={{ opacity: isCompactViewport ? 1 : Math.min(1, scrollProgress * 6) }}
-            >
-              <div className="h-1.5 w-1.5 rounded-full bg-[#1e3148] ring-1 ring-white/10" />
-            </div>
-
-            {/* Authentic macOS Glass Dock using real macOS system icons */}
-            <div
-              ref={dockRef}
-              className="pointer-events-none absolute bottom-2.5 left-1/2 z-20 hidden -translate-x-1/2 items-center gap-1.5 rounded-[16px] border border-white/22 bg-[#161820]/38 px-2.5 py-1.5 shadow-[0_12px_32px_rgba(0,0,0,0.48)] backdrop-blur-2xl sm:flex"
-            >
-              {(['finder', 'safari', 'messages', 'photos', 'music', 'terminal', 'settings'] as const).map((icon) => (
-                <img
-                  key={icon}
-                  src={publicAsset(`dock/${icon}.png?v=256`)}
-                  alt={`macOS ${icon}`}
-                  width={32}
-                  height={32}
-                  className="h-8 w-8 object-contain drop-shadow-[0_2px_5px_rgba(0,0,0,0.4)]"
-                />
-              ))}
-              <span className="mx-1 h-5 w-px bg-white/25" />
-              <span className="relative flex h-8 w-8 items-center justify-center">
-                <img
-                  src={publicAsset('favicon.svg?v=3')}
-                  alt="4KBZ macOS App Icon"
-                  width={26}
-                  height={26}
-                  className="h-[26px] w-[26px] rounded-[6.5px] drop-shadow-[0_2px_8px_rgba(60,212,255,0.45)]"
-                />
-                <span className="absolute -bottom-[3px] left-1/2 h-[3px] w-[3px] -translate-x-1/2 rounded-full bg-white/95" />
-              </span>
             </div>
 
             {/* Opening Cinema Vignette (fades away as camera zooms out) */}
@@ -469,12 +430,6 @@ export function PinnedCinemaHero({
                 style={{ opacity: Math.max(0, 1 - scrollProgress * 4.5) }}
               />
             )}
-          </div>
-          <div
-            className="pointer-events-none absolute bottom-[2px] left-1/2 -translate-x-1/2 text-[8px] font-medium tracking-[0.14em] text-white/25 transition-opacity duration-300 sm:bottom-[3px] sm:text-[9px]"
-            style={{ opacity: isCompactViewport ? 1 : Math.min(1, scrollProgress * 5) }}
-          >
-            MacBook Pro
           </div>
         </div>
 
