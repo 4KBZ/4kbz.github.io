@@ -149,8 +149,16 @@ export function WallpaperGallery({
     setLightboxWp(wp)
   }
 
-  const row1 = wallpapers.slice(0, 9)
-  const row2 = wallpapers.slice(8)
+  const marqueeItems = (() => {
+    const maxItems = 24
+    if (wallpapers.length <= maxItems) return wallpapers
+    const step = wallpapers.length / maxItems
+    return Array.from({ length: maxItems }, (_, i) => wallpapers[Math.floor(i * step)])
+  })()
+  const row1 = marqueeItems.filter((_, i) => i % 2 === 0)
+  const row2 = marqueeItems.filter((_, i) => i % 2 === 1)
+  const row1Duration = `${Math.max(36, Math.round(row1.length * 5.2))}s`
+  const row2Duration = `${Math.max(40, Math.round(row2.length * 5.8))}s`
   const hasAppearance = wallpapers.some((wp) => wp.mode === 'appearance')
 
   const filtered = wallpapers.filter((wp) => {
@@ -181,7 +189,10 @@ export function WallpaperGallery({
       {/* Dual-Track Cinema Marquee Ribbon */}
       {wallpapers.length > 0 && (
         <div className="marquee-wrap mb-20 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
-          <div className="mb-3.5 flex w-max gap-3.5 animate-marquee-left">
+          <div
+            className="mb-3.5 flex w-max gap-3.5 animate-marquee-left"
+            style={{ animationDuration: row1Duration }}
+          >
             {[...row1, ...row1].map((wp, i) => (
               <button
                 key={`r1-${wp.id}-${i}`}
@@ -206,7 +217,10 @@ export function WallpaperGallery({
             ))}
           </div>
 
-          <div className="flex w-max gap-3.5 animate-marquee-right">
+          <div
+            className="flex w-max gap-3.5 animate-marquee-right"
+            style={{ animationDuration: row2Duration }}
+          >
             {[...row2, ...row2].map((wp, i) => (
               <button
                 key={`r2-${wp.id}-${i}`}
