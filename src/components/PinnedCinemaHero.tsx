@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { ArrowDown, ArrowUpRight, Copy, Download, Sparkles } from 'lucide-react'
@@ -92,7 +92,7 @@ export function PinnedCinemaHero({
   }, [currentStage?.time, currentStage?.label])
 
   // GSAP Apple Keynote Pinned Scroll-Scrubbing Timeline (desktop >= 900px only; compact/mobile uses clean vertical stack)
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = sectionRef.current
     if (!el || isCompactViewport) {
       setScrollProgress(0)

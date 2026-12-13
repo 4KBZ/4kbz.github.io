@@ -328,7 +328,7 @@ function buildHomeStaticRootHtml({ catalog, lang, appVersion, dmgUrl }) {
 
   if (isEn) {
     return `
-      <div class="mx-auto max-w-[1200px] px-6 py-16 text-[#f5f5f7]">
+      <div id="seo-fallback" class="mx-auto max-w-[1200px] px-6 py-16 text-[#f5f5f7]">
         <header class="mb-12">
           <p class="text-sm font-medium text-sky-400">4KBZ Wallpaper Lab · Native macOS App v${escapeHtml(appVersion)}</p>
           <h1 class="mt-2 text-4xl font-bold tracking-tight">4KBZ — Free 4K Solar Dynamic Wallpapers for Mac</h1>
@@ -368,7 +368,7 @@ function buildHomeStaticRootHtml({ catalog, lang, appVersion, dmgUrl }) {
   }
 
   return `
-    <div class="mx-auto max-w-[1200px] px-6 py-16 text-[#f5f5f7]">
+    <div id="seo-fallback" class="mx-auto max-w-[1200px] px-6 py-16 text-[#f5f5f7]">
       <header class="mb-12">
         <p class="text-sm font-medium text-sky-400">4KBZ 壁纸研究所 · 纯原生 macOS 客户端 v${escapeHtml(appVersion)}</p>
         <h1 class="mt-2 text-4xl font-bold tracking-tight">4KBZ 壁纸研究所 — 免费 Mac 4K 动态壁纸软件与超清电脑桌面壁纸</h1>
@@ -1710,7 +1710,26 @@ function main() {
   const dmgFilename = `4KBZ-v${appVersion}.dmg`
   const dmgUrl = `${SITE_ORIGIN}/releases/${dmgFilename}`
 
-  const baseIndexHtml = fs.readFileSync(distIndexPath, 'utf8')
+  const rawIndexHtml = fs.readFileSync(distIndexPath, 'utf8')
+  // Hoist Vite-injected stylesheet / modulepreload / module script tags above the 34KB JSON-LD
+  // so the browser discovers & fetches CSS in the first ~1.5KB packet (zero FOUC).
+  const viteAssetLines = []
+  const strippedHtml = rawIndexHtml.replace(
+    /^[ \t]*(?:<link\s+rel="(?:stylesheet|modulepreload)"[^>]*>|<script\s+type="module"[^>]*><\/script>)[ \t]*\r?\n?/gm,
+    (m) => {
+      viteAssetLines.push(m.trim())
+      return ''
+    }
+  )
+  // Place stylesheet first, then modulepreload, then module script
+  viteAssetLines.sort((a, b) => {
+    const rank = (s) => (s.includes('rel="stylesheet"') ? 0 : s.includes('rel="modulepreload"') ? 1 : 2)
+    return rank(a) - rank(b)
+  })
+  const baseIndexHtml =
+    viteAssetLines.length && strippedHtml.includes('<!-- CRITICAL_ASSETS_SLOT -->')
+      ? strippedHtml.replace('<!-- CRITICAL_ASSETS_SLOT -->', viteAssetLines.join('\n    '))
+      : rawIndexHtml
 
   // 1. Pre-render Root Chinese dist/index.html
   const zhJsonLd = renderJsonLdScript(buildHomeJsonLd({ catalog, lang: 'zh', appVersion, dmgUrl }))
