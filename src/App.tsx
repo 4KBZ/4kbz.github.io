@@ -60,6 +60,12 @@ const FAQS = [
     aZh: '表示该套壁纸由 AI 原创渲染生成，并经过人工多时段光影一致性重绘与低饱和护眼柔光调校。',
     qEn: 'What does the four-point star badge in the top-left corner mean?',
     aEn: 'It marks original AI-rendered 4K artwork that has been manually aligned across every lighting stage and color-graded with a low-glare, eye-comfort palette.'
+  },
+  {
+    qZh: '可以商用或用于公司、门店展示吗？',
+    aZh: '4KBZ 所有壁纸免费授权用于个人计算机桌面显示（个人日常办公电脑自用没问题）。如涉及企业/门店大屏展陈、软件或网站商业素材、品牌定制动态壁纸及商业分发，请联系 4kbz.app@gmail.com 获取商业授权。',
+    qEn: 'Can I use 4KBZ wallpapers for commercial projects or store displays?',
+    aEn: 'All 4KBZ wallpapers are licensed free for personal computer desktop display (personal use on your own work Mac is totally fine). For retail or office big-screen displays, commercial media/web assets, custom brand wallpapers, or commercial redistribution, please contact 4kbz.app@gmail.com for licensing.'
   }
 ]
 
@@ -400,20 +406,28 @@ export function App() {
                         className="mt-3.5 pr-10 text-[15px] leading-[1.68] text-[#a1a1a6]"
                       >
                         {(() => {
-                          const handle = isEn ? '@4kbzapp' : '@4KBZ壁纸研究所'
-                          const href = isEn ? X_URL : XHS_URL
-                          if (!a.includes(handle)) return a
-                          const [before, after] = a.split(handle)
+                          const links: Array<{ token: string; href: string; external?: boolean }> = [
+                            { token: isEn ? '@4kbzapp' : '@4KBZ壁纸研究所', href: isEn ? X_URL : XHS_URL, external: true },
+                            {
+                              token: '4kbz.app@gmail.com',
+                              href: isEn
+                                ? 'mailto:4kbz.app@gmail.com?subject=4KBZ%20Commercial%20Licensing%20Inquiry'
+                                : 'mailto:4kbz.app@gmail.com?subject=4KBZ%20%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83%E4%B8%8E%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2'
+                            }
+                          ]
+                          const matched = links.find((l) => a.includes(l.token))
+                          if (!matched) return a
+                          const [before, after] = a.split(matched.token)
                           return (
                             <>
                               {before}
                               <a
-                                href={href}
-                                target="_blank"
-                                rel="noopener noreferrer"
+                                href={matched.href}
+                                target={matched.external ? '_blank' : undefined}
+                                rel={matched.external ? 'noopener noreferrer' : undefined}
                                 className="font-medium text-[#2997ff] underline-offset-4 transition hover:underline"
                               >
-                                {handle}
+                                {matched.token}
                               </a>
                               {after}
                             </>
@@ -600,6 +614,16 @@ export function App() {
             </a>
             <a href={publicAsset('support.html')} className="transition hover:text-white">
               {t('技术支持', 'Support')}
+            </a>
+            <a
+              href={
+                isEn
+                  ? 'mailto:4kbz.app@gmail.com?subject=4KBZ%20Commercial%20Licensing%20Inquiry'
+                  : 'mailto:4kbz.app@gmail.com?subject=4KBZ%20%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83%E4%B8%8E%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2'
+              }
+              className="transition hover:text-white"
+            >
+              {t('商务授权', 'Licensing')}
             </a>
             <a
               href={RELEASES_URL}
