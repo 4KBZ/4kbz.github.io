@@ -46,10 +46,16 @@ export const SITE_ORIGIN = 'https://4kbz.com'
 export const APP_VERSION = '1.6.1'
 export const DMG_FILENAME = `4KBZ-v${APP_VERSION}.dmg`
 export const DMG_URL = `${SITE_ORIGIN}/releases/${DMG_FILENAME}`
+export const MAS_URL_CN = 'https://apps.apple.com/cn/app/4kbz/id6840560862?mt=12'
+export const MAS_URL_US = 'https://apps.apple.com/us/app/4kbz/id6840560862?mt=12'
 export const XHS_URL = 'https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834'
 export const X_URL = 'https://x.com/4kbzapp'
 export const RELEASES_URL = 'https://github.com/4KBZ/4kbz.github.io/releases/latest'
 export const GITHUB_ORG_URL = 'https://github.com/4KBZ'
+
+export function getMasUrl(isEn: boolean): string {
+  return isEn ? MAS_URL_US : MAS_URL_CN
+}
 
 export function isEnSubpath(): boolean {
   if (typeof window === 'undefined') return false

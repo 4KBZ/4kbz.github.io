@@ -13,6 +13,7 @@ import {
   XHS_URL,
   X_URL,
   detectVisitorDevice,
+  getMasUrl,
   getSolarPalette,
   isEnSubpath,
   publicAsset,
@@ -22,6 +23,7 @@ import {
 } from './types'
 import { useI18n } from './i18n'
 import { trackEvent } from './analytics'
+import { AppleLogoIcon } from './components/AppleLogoIcon'
 import { AuroraShaderCanvas } from './components/AuroraShaderCanvas'
 import { PinnedCinemaHero } from './components/PinnedCinemaHero'
 import { DayNightCurtain } from './components/DayNightCurtain'
@@ -39,9 +41,9 @@ const FAQS = [
   },
   {
     qZh: '为什么 4KBZ 完全免费且无广告？安全吗？',
-    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。客户端已通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ壁纸研究所 支持一下或留言许愿新风景，就是给作者最大的动力。',
+    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。软件已正式上架 Mac App Store，官网 .dmg 安装包亦通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ壁纸研究所 支持一下或留言许愿新风景，就是给作者最大的动力。',
     qEn: 'Why is 4KBZ free with no ads? Is it safe?',
-    aEn: '4KBZ is an independently crafted native Mac app built on static .heic delivery and local caching, keeping server costs low so it stays free with zero ads or bundled bloat. Every release is Apple-notarized, requires no account, collects no personal data, and leaves zero background processes once you quit — if you enjoy it, following @4kbzapp on X or sharing it with a friend is the best way to support the project.'
+    aEn: '4KBZ is an independently crafted native Mac app built on static .heic delivery and local caching, keeping server costs low so it stays free with zero ads or bundled bloat. It is officially listed on the Mac App Store and every direct .dmg release is Apple-notarized — requiring no account, collecting no personal data, and leaving zero background processes once you quit. If you enjoy it, following @4kbzapp on X or sharing it with a friend is the best way to support the project.'
   },
   {
     qZh: '如果发现壁纸没有按时间自动变化怎么办？',
@@ -498,6 +500,16 @@ export function App() {
                     {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
                   </a>
                   <a
+                    href={getMasUrl(isEn)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackEvent('web_download_mas', { section: 'cta' })}
+                    className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#f5f5f7] px-6 py-3.5 text-[15px] font-semibold text-[#111113] shadow-[0_12px_34px_rgba(255,255,255,0.16)] transition hover:-translate-y-0.5 hover:bg-white"
+                  >
+                    <AppleLogoIcon className="-mt-[1.5px] h-[16px] w-auto shrink-0" />
+                    <span>{t('Mac App Store 下载', 'Mac App Store')}</span>
+                  </a>
+                  <a
                     href={isEn ? X_URL : XHS_URL}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -524,6 +536,16 @@ export function App() {
                   className="text-white/70 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white/70"
                 >
                   {t('仍要下载 Mac 版 .dmg', 'Download macOS .dmg anyway')}
+                </a>
+                <span className="mx-1.5 text-white/35">·</span>
+                <a
+                  href={getMasUrl(isEn)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackEvent('web_download_mas', { section: 'cta_nonmac' })}
+                  className="text-white/70 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white/70"
+                >
+                  {t('Mac App Store 页面', 'View on Mac App Store')}
                 </a>
               </p>
             )}
@@ -583,6 +605,16 @@ export function App() {
             </a>
             <a href={publicAsset('licensing.html')} className="transition hover:text-white">
               {t('商务授权', 'Licensing')}
+            </a>
+            <a
+              href={getMasUrl(isEn)}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackEvent('web_download_mas', { section: 'footer' })}
+              className="inline-flex items-center gap-1.5 transition hover:text-white"
+            >
+              <AppleLogoIcon className="-mt-[1px] h-[12px] w-auto shrink-0" />
+              <span>{t('Mac App Store 下载', 'Mac App Store')}</span>
             </a>
             <a
               href={RELEASES_URL}

@@ -2,7 +2,17 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { ArrowDown, ArrowUpRight, Copy, Download, Sparkles } from 'lucide-react'
-import { APP_VERSION, DMG_FILENAME, DMG_URL, XHS_URL, X_URL, type NonMacDesktopOS, type WallpaperItem } from '../types'
+import {
+  APP_VERSION,
+  DMG_FILENAME,
+  DMG_URL,
+  XHS_URL,
+  X_URL,
+  getMasUrl,
+  type NonMacDesktopOS,
+  type WallpaperItem
+} from '../types'
+import { AppleLogoIcon } from './AppleLogoIcon'
 import {
   getLocalizedStageDesc,
   getLocalizedStageLabel,
@@ -261,7 +271,7 @@ export function PinnedCinemaHero({
           )}
         </p>
 
-        <div className="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-3.5">
+        <div className="flex flex-col flex-wrap items-center justify-center gap-3 sm:flex-row sm:gap-3.5">
           {isMobile ? (
             <button
               type="button"
@@ -293,15 +303,27 @@ export function PinnedCinemaHero({
               </a>
             </>
           ) : (
-            <a
-              href={DMG_URL}
-              download={DMG_FILENAME}
-              onClick={() => trackEvent('web_download_dmg', { section: 'hero' })}
-              className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
-            >
-              <Download className="h-4 w-4 shrink-0" />
-              {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
-            </a>
+            <>
+              <a
+                href={DMG_URL}
+                download={DMG_FILENAME}
+                onClick={() => trackEvent('web_download_dmg', { section: 'hero' })}
+                className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
+              >
+                <Download className="h-4 w-4 shrink-0" />
+                {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
+              </a>
+              <a
+                href={getMasUrl(isEn)}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent('web_download_mas', { section: 'hero' })}
+                className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#f5f5f7] px-6 py-3.5 text-[15px] font-semibold text-[#111113] shadow-[0_12px_34px_rgba(255,255,255,0.16)] transition hover:-translate-y-0.5 hover:bg-white sm:w-auto"
+              >
+                <AppleLogoIcon className="-mt-[1.5px] h-[16px] w-auto shrink-0" />
+                <span>{t('Mac App Store 下载', 'Mac App Store')}</span>
+              </a>
+            </>
           )}
           {!isNonMacDesktop && (
             <a
@@ -333,13 +355,23 @@ export function PinnedCinemaHero({
               >
                 {t(`仍要下载 Mac 版 .dmg (v${APP_VERSION})`, `Download macOS .dmg anyway (v${APP_VERSION})`)}
               </a>
+              <span className="mx-1.5 text-white/35">·</span>
+              <a
+                href={getMasUrl(isEn)}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent('web_download_mas', { section: 'hero_nonmac' })}
+                className="text-white/75 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white/75"
+              >
+                {t('Mac App Store 页面', 'View on Mac App Store')}
+              </a>
             </p>
           </div>
         ) : (
           <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
             {t(
-              `v${APP_VERSION} · 兼容 Apple Silicon 与 Intel · 需 macOS 13+ · 完全免费`,
-              `v${APP_VERSION} · Apple Silicon & Intel · macOS 13+ · Completely Free`
+              `v${APP_VERSION} · Mac App Store 与官网直装均免费 · 兼容 Apple Silicon 与 Intel · 需 macOS 13+`,
+              `v${APP_VERSION} · Free on Mac App Store & Direct DMG · Apple Silicon & Intel · macOS 13+`
             )}
           </p>
         )}

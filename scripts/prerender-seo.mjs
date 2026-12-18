@@ -33,7 +33,16 @@ const GITHUB_ORG_URL = 'https://github.com/4KBZ'
 const GITHUB_REPO_URL = 'https://github.com/4KBZ/4kbz.github.io'
 const GITHUB_STUDIO_URL = 'https://github.com/4KBZ/wallpaper-studio'
 const RELEASES_URL = 'https://github.com/4KBZ/4kbz.github.io/releases/latest'
+const MAS_URL_CN = 'https://apps.apple.com/cn/app/4kbz/id6840560862?mt=12'
+const MAS_URL_US = 'https://apps.apple.com/us/app/4kbz/id6840560862?mt=12'
 const UMAMI_WEBSITE_ID = 'dcc2b58e-9444-4478-8a66-c0c48493c877'
+
+function getMasUrl(isEn) {
+  return isEn ? MAS_URL_US : MAS_URL_CN
+}
+
+const APPLE_LOGO_SVG =
+  '<svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" style="height:15px;width:auto;flex-shrink:0;margin-top:-1.5px"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>'
 
 const FAQS = [
   {
@@ -44,9 +53,9 @@ const FAQS = [
   },
   {
     qZh: '为什么 4KBZ 完全免费且无广告？安全吗？',
-    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。客户端已通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ壁纸研究所 支持一下或留言许愿新风景，就是给作者最大的动力。',
+    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。软件已正式上架 Mac App Store，官网 .dmg 安装包亦通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ壁纸研究所 支持一下或留言许愿新风景，就是给作者最大的动力。',
     qEn: 'Why is 4KBZ free with no ads? Is it safe?',
-    aEn: '4KBZ is an independently crafted native Mac app built on static .heic delivery and local caching, keeping server costs low so it stays free with zero ads or bundled bloat. Every release is Apple-notarized, requires no account, collects no personal data, and leaves zero background processes once you quit — if you enjoy it, following @4kbzapp on X or sharing it with a friend is the best way to support the project.'
+    aEn: '4KBZ is an independently crafted native Mac app built on static .heic delivery and local caching, keeping server costs low so it stays free with zero ads or bundled bloat. It is officially listed on the Mac App Store and every direct .dmg release is Apple-notarized — requiring no account, collecting no personal data, and leaving zero background processes once you quit. If you enjoy it, following @4kbzapp on X or sharing it with a friend is the best way to support the project.'
   },
   {
     qZh: '如果发现壁纸没有按时间自动变化怎么办？',
@@ -193,7 +202,8 @@ const THEME_GROUPS = [
 function loadCatalog() {
   const candidates = [
     path.join(DIST_DIR, 'catalog.json'),
-    path.join(PUBLIC_DIR, 'catalog.json')
+    path.join(PUBLIC_DIR, 'catalog.json'),
+    path.join(ROOT_DIR, '..', 'dist', 'site', 'catalog.json')
   ]
   for (const p of candidates) {
     if (fs.existsSync(p)) {
@@ -247,7 +257,7 @@ function buildHomeJsonLd({ catalog, lang, appVersion, dmgUrl }) {
         description: isEn
           ? 'Independent macOS studio crafting native SwiftUI 4K solar-dynamic .heic wallpapers for MacBook Retina and 5K displays.'
           : '专注 Mac 原生 4K 随时间变幻动态壁纸（.heic 太阳轨迹）与极简护眼桌面美学的独立工作室。',
-        sameAs: [GITHUB_ORG_URL, GITHUB_REPO_URL, GITHUB_STUDIO_URL, XHS_URL, X_URL]
+        sameAs: [GITHUB_ORG_URL, GITHUB_REPO_URL, GITHUB_STUDIO_URL, XHS_URL, X_URL, MAS_URL_CN, MAS_URL_US]
       },
       {
         '@type': 'WebSite',
@@ -270,7 +280,7 @@ function buildHomeJsonLd({ catalog, lang, appVersion, dmgUrl }) {
         operatingSystem: 'macOS 13.0+',
         softwareVersion: appVersion,
         downloadUrl: dmgUrl,
-        installUrl: pageUrl,
+        installUrl: getMasUrl(isEn),
         fileSize: '6.1 MB',
         isAccessibleForFree: true,
         inLanguage: ['zh-CN', 'en'],
@@ -349,6 +359,7 @@ function buildHomeStaticRootHtml({ catalog, lang, appVersion, dmgUrl }) {
           </p>
           <p class="mt-5 flex flex-wrap gap-4 text-sm">
             <a href="${escapeHtml(dmgUrl)}">Download 4KBZ for macOS (.dmg)</a>
+            <a href="${escapeHtml(MAS_URL_US)}" target="_blank" rel="noopener noreferrer">Download on Mac App Store</a>
             <a href="../">中文版官网 (4KBZ 壁纸研究所)</a>
             <a href="../mac-dynamic-wallpaper.html">Mac Dynamic Wallpaper Guide</a>
             <a href="../4k-mac-wallpapers.html">4K Wallpaper Catalog</a>
@@ -389,6 +400,7 @@ function buildHomeStaticRootHtml({ catalog, lang, appVersion, dmgUrl }) {
         </p>
         <nav class="mt-5 flex flex-wrap gap-4 text-sm" aria-label="核心栏目导航">
           <a href="${escapeHtml(dmgUrl)}">免费下载 4KBZ macOS 客户端 (.dmg)</a>
+          <a href="${escapeHtml(MAS_URL_CN)}" target="_blank" rel="noopener noreferrer">Mac App Store 下载</a>
           <a href="${prefix}mac-dynamic-wallpaper.html">Mac 原生动态壁纸指南</a>
           <a href="${prefix}4k-mac-wallpapers.html">4K 超清桌面壁纸全集（${count} 套）</a>
           <a href="./en/">English Version</a>
@@ -566,6 +578,22 @@ function sharedEditorialCss() {
       transition: transform 0.2s ease, background 0.2s ease;
     }
     .btn-primary:hover { background: var(--blue-hover); transform: translateY(-1px); }
+    .btn-mas {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #f5f5f7;
+      color: #111113;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 600;
+      box-shadow: 0 12px 32px rgba(255, 255, 255, 0.14);
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .btn-mas:hover { background: #ffffff; transform: translateY(-1px); }
     .btn-secondary {
       display: inline-flex;
       align-items: center;
@@ -970,6 +998,16 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
         >
           <span>${isEn ? `Apply Free in 4KBZ for macOS (v${appVersion})` : `下载 4KBZ 客户端免费一键应用 (v${appVersion})`}</span>
         </a>
+        <a
+          class="btn-mas"
+          href="${escapeHtml(getMasUrl(isEn))}"
+          target="_blank"
+          rel="noopener noreferrer"
+          onclick="window.umami&&window.umami.track('web_download_mas',{section:'seo_detail_hero',wallpaper_id:'${escapeHtml(wp.id)}'})"
+        >
+          ${APPLE_LOGO_SVG}
+          <span>${isEn ? 'Mac App Store' : 'Mac App Store 下载'}</span>
+        </a>
         <a class="btn-secondary" href="${isEn ? enHomeHref : homeHref}#gallery">
           <span>${isEn ? 'Interactive MacBook Preview' : '回首页体验 24h 昼夜交互预览'}</span>
         </a>
@@ -1065,8 +1103,8 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
         <h3>${isEn ? 'How to Use This 4K Dynamic Wallpaper on Your Mac' : `如何在 Mac 上设置「${escapeHtml(wp.title)}」4K 动态壁纸？`}</h3>
         <p>${
           isEn
-            ? `1. Download and open <strong>4KBZ for macOS</strong> (${escapeHtml(dmgFilename)}, 6.1 MB universal SwiftUI app, Apple notarized for macOS 13 Ventura and later).`
-            : `1. 免费下载并打开 <strong>4KBZ macOS 客户端</strong>（${escapeHtml(dmgFilename)}，纯原生 SwiftUI 构建仅 6.1 MB，已通过 Apple 公证签名，支持 macOS 13.0 Ventura 及以上系统）。`
+            ? `1. Install <strong>4KBZ for macOS</strong> free from the <a href="${escapeHtml(getMasUrl(true))}" target="_blank" rel="noopener noreferrer" onclick="window.umami&&window.umami.track('web_download_mas',{section:'seo_detail_howto',wallpaper_id:'${escapeHtml(wp.id)}'})" style="color:#7dd3fc;text-decoration:underline;text-underline-offset:3px">Mac App Store</a> or download the direct Apple-notarized installer (${escapeHtml(dmgFilename)}, 6.1 MB universal SwiftUI app for macOS 13 Ventura and later).`
+            : `1. 前往 <a href="${escapeHtml(getMasUrl(false))}" target="_blank" rel="noopener noreferrer" onclick="window.umami&&window.umami.track('web_download_mas',{section:'seo_detail_howto',wallpaper_id:'${escapeHtml(wp.id)}'})" style="color:#7dd3fc;text-decoration:underline;text-underline-offset:3px">Mac App Store</a> 免费安装 <strong>4KBZ</strong>，或直接下载官网 Apple 公证安装包（${escapeHtml(dmgFilename)}，纯原生 SwiftUI 构建仅 6.1 MB，支持 macOS 13.0 Ventura 及以上系统）。`
         }</p>
         <p>${
           isEn
@@ -1125,6 +1163,7 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
           <a href="${rootRel}4k-mac-wallpapers.html">${isEn ? '4K Wallpaper Index' : '4K 壁纸全集'}</a>
           <a href="${rootRel}privacy.html">${isEn ? 'Privacy' : '隐私政策'}</a>
           <a href="${rootRel}support.html">${isEn ? 'Support' : '技术支持'}</a>
+          <a href="${escapeHtml(getMasUrl(isEn))}" target="_blank" rel="noopener noreferrer" onclick="window.umami&&window.umami.track('web_download_mas',{section:'seo_detail_footer',wallpaper_id:'${escapeHtml(wp.id)}'})">${isEn ? 'Mac App Store' : 'Mac App Store 下载'}</a>
           <a href="${RELEASES_URL}" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
         </div>
       </div>
@@ -1250,6 +1289,10 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
         <a class="btn-primary" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_mac_guide_hero'})">
           <span>免费下载 4KBZ for macOS (v${escapeHtml(appVersion)} · 6.1 MB)</span>
         </a>
+        <a class="btn-mas" href="${escapeHtml(MAS_URL_CN)}" target="_blank" rel="noopener noreferrer" onclick="window.umami&&window.umami.track('web_download_mas',{section:'seo_mac_guide_hero'})">
+          ${APPLE_LOGO_SVG}
+          <span>Mac App Store 下载</span>
+        </a>
         <a class="btn-secondary" href="./4k-mac-wallpapers.html">
           <span>浏览全部 ${count} 套 4K 超清壁纸 →</span>
         </a>
@@ -1306,7 +1349,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
         <h3>4KBZ 客户端专为 Mac 打造的实用细节</h3>
         <p>• <strong>双引擎自由切换</strong>：默认开启「系统原生太阳轨迹（零后台）」，由 macOS 根据当地日出日落自动切换；若你关闭了系统定位服务，也可一键切为「App 时钟定时切换」。</p>
         <p>• <strong>每周 7 天桌面排班 & 多屏独立壁纸</strong>：支持为周一至周日预设不同风景（例如周一雪山提神、周五海岸度假），支持 MacBook 内屏与外接 4K/5K 显示器分别应用不同动态壁纸，并支持导入本地自制 <code>.heic</code> 壁纸。</p>
-        <p>• <strong>Apple 公证装订与隐私零收集</strong>：通过 Apple Developer ID 签名与公证（Notarized），无广告、无账号登录、不收集任何个人身份数据。</p>
+        <p>• <strong>Mac App Store 上架 & Apple 官方公证</strong>：已正式上架 Mac App Store，官网直装版同样通过 Apple Developer ID 签名与公证（Notarized），无广告、无账号登录、不收集任何个人身份数据。</p>
       </div>
 
       <section aria-labelledby="five-stage-list">
@@ -1344,6 +1387,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
           <a href="./en/">English</a>
           <a href="./privacy.html">隐私政策</a>
           <a href="./support.html">技术支持</a>
+          <a href="${escapeHtml(MAS_URL_CN)}" target="_blank" rel="noopener noreferrer" onclick="window.umami&&window.umami.track('web_download_mas',{section:'seo_mac_guide_footer'})">Mac App Store 下载</a>
           <a href="${XHS_URL}" target="_blank" rel="noopener noreferrer">小红书 @4KBZ壁纸研究所</a>
         </div>
       </div>
@@ -1465,6 +1509,10 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
         <a class="btn-primary" href="${escapeHtml(dmgUrl)}" download="${escapeHtml(dmgFilename)}" onclick="window.umami&&window.umami.track('web_download_dmg',{section:'seo_4k_catalog_hero'})">
           <span>下载 4KBZ macOS 客户端一键获取全部壁纸</span>
         </a>
+        <a class="btn-mas" href="${escapeHtml(MAS_URL_CN)}" target="_blank" rel="noopener noreferrer" onclick="window.umami&&window.umami.track('web_download_mas',{section:'seo_4k_catalog_hero'})">
+          ${APPLE_LOGO_SVG}
+          <span>Mac App Store 下载</span>
+        </a>
         <a class="btn-secondary" href="./mac-dynamic-wallpaper.html">
           <span>了解 .heic 零耗电动态壁纸原理</span>
         </a>
@@ -1513,6 +1561,7 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
           <a href="./en/">English</a>
           <a href="./privacy.html">隐私政策</a>
           <a href="./support.html">技术支持</a>
+          <a href="${escapeHtml(MAS_URL_CN)}" target="_blank" rel="noopener noreferrer" onclick="window.umami&&window.umami.track('web_download_mas',{section:'seo_4k_catalog_footer'})">Mac App Store 下载</a>
           <a href="${XHS_URL}" target="_blank" rel="noopener noreferrer">小红书 @4KBZ壁纸研究所</a>
         </div>
       </div>
@@ -1689,6 +1738,7 @@ function generateLlmsTxt(catalog, appVersion, dmgUrl) {
     '## Core Facts & Product Highlights',
     `- **Product Name**: 4KBZ / 4KBZ 壁纸研究所 (4KBZ Wallpaper Lab)`,
     `- **Official Website**: ${SITE_ORIGIN}/ (Chinese) · ${SITE_ORIGIN}/en/ (English)`,
+    `- **Mac App Store (Official)**: ${MAS_URL_CN} (CN) · ${MAS_URL_US} (US/Global)`,
     `- **Direct macOS Download (.dmg)**: ${dmgUrl} (v${appVersion}, Free, Apple Notarized Universal Binary for Apple Silicon & Intel Macs)`,
     '- **Zero Background Drain**: Uses native macOS `.heic` solar altitude metadata (5 stages / 22 seasonal solar anchors). Users can quit 4KBZ (`⌘Q`) after applying and the desktop continues transitioning automatically from sunrise to midnight.',
     '- **Key Features**: 50+ cloud-updated original 4K dynamic wallpapers, low-glare eye-comfort color grading for Retina & 5K Studio Display, 7-day weekly wallpaper scheduler, independent multi-monitor wallpaper assignment, and local `.heic` dynamic wallpaper import.',
