@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T10:31:24Z",
+  "updatedAt": "2026-12-18T18:57:12+08:00",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
-  "latestAppVersion": "1.6.0",
+  "latestAppVersion": "1.6.1",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
     "vol01_lofoten",
@@ -14,7 +14,7 @@
   ],
   "rollouts": {
     "updateRollout": {
-      "version": "1.6.0",
+      "version": "1.6.1",
       "percent": 100,
       "sparklePhasedHours": 0,
       "allowDevices": [
@@ -100,7 +100,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol127_nyc_empire_loft_window/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol122_seoul_namsan_tower",
@@ -168,7 +169,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol122_seoul_namsan_tower/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol123_taipei_101_xiangshan",
@@ -236,7 +238,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol123_taipei_101_xiangshan/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol124_singapore_marina_bay_aerial",
@@ -304,7 +307,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol124_singapore_marina_bay_aerial/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol125_bangkok_mahanakhon_aerial",
@@ -372,7 +376,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol125_bangkok_mahanakhon_aerial/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol126_kuala_lumpur_petronas_aerial",
@@ -440,7 +445,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol126_kuala_lumpur_petronas_aerial/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol106_shimonada_seaside_station",
@@ -508,7 +514,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol106_shimonada_seaside_station/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol107_lake_brienz_wooden_jetty",
@@ -576,7 +583,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol107_lake_brienz_wooden_jetty/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol108_airplane_window_cloud_sea",
@@ -644,7 +652,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol108_airplane_window_cloud_sea/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol109_alpine_cloud_sea_tent",
@@ -712,7 +721,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol109_alpine_cloud_sea_tent/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol110_fanjingshan_golden_summit",
@@ -780,7 +790,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol110_fanjingshan_golden_summit/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol111_dunhuang_crescent_lake",
@@ -848,7 +859,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol111_dunhuang_crescent_lake/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol112_barcelona_sagrada_familia",
@@ -916,7 +928,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol112_barcelona_sagrada_familia/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol114_glenfinnan_viaduct",
@@ -984,7 +997,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol114_glenfinnan_viaduct/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol115_meteora_sky_monasteries",
@@ -1052,7 +1066,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol115_meteora_sky_monasteries/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol116_giza_great_pyramids",
@@ -1120,7 +1135,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol116_giza_great_pyramids/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol117_iceland_cliff_hot_spring",
@@ -1188,7 +1204,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol117_iceland_cliff_hot_spring/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol118_iceland_budakirkja_church",
@@ -1256,7 +1273,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol118_iceland_budakirkja_church/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol119_iceland_diamond_beach",
@@ -1324,7 +1342,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol119_iceland_diamond_beach/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol120_norway_atlantic_road_bridge",
@@ -1392,7 +1411,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol120_norway_atlantic_road_bridge/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol121_sahara_s_curve_dune",
@@ -1460,7 +1480,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol121_sahara_s_curve_dune/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol103_central_park_aerial",
@@ -1528,7 +1549,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol103_central_park_aerial/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol104_queenstown_lakeside_bench",
@@ -1596,7 +1618,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol104_queenstown_lakeside_bench/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol105_faroe_drangarnir_arch",
@@ -1664,7 +1687,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol105_faroe_drangarnir_arch/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol85_chongqing_hongyadong",
@@ -1732,7 +1756,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol85_chongqing_hongyadong/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol86_shenzhen_talent_park",
@@ -1800,7 +1825,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol86_shenzhen_talent_park/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol87_guangzhou_canton_tower",
@@ -1868,7 +1894,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol87_guangzhou_canton_tower/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol88_beijing_guomao_cbd",
@@ -1936,7 +1963,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol88_beijing_guomao_cbd/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol89_san_francisco_golden_gate",
@@ -2004,7 +2032,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol89_san_francisco_golden_gate/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol90_chengdu_snow_peak_skyline",
@@ -2072,7 +2101,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol90_chengdu_snow_peak_skyline/preview_5.jpg?v=2560_v3"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol91_paris_haussmann_window",
@@ -2140,7 +2170,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol92_kyoto_machiya_window",
@@ -2208,7 +2239,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol92_kyoto_machiya_window/preview_5.jpg?v=2560_v3"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol93_nyc_loft_window",
@@ -2276,7 +2308,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol93_nyc_loft_window/preview_5.jpg?v=2560_v3"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol94_tokyo_tower_fuji_window",
@@ -2344,7 +2377,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol94_tokyo_tower_fuji_window/preview_5.jpg?v=2560_v3"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol95_swiss_chalet_window",
@@ -2412,7 +2446,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol95_swiss_chalet_window/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol96_santorini_arch_window",
@@ -2480,7 +2515,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol96_santorini_arch_window/preview_5.jpg?v=2560_v3"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol97_nordic_aurora_cabin_window",
@@ -2548,7 +2584,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol97_nordic_aurora_cabin_window/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol98_kamakura_enoden_window",
@@ -2616,7 +2653,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol98_kamakura_enoden_window/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol99_shanghai_bund_window",
@@ -2684,7 +2722,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol99_shanghai_bund_window/preview_5.jpg?v=2560_v4"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol100_orbital_earth_terminator",
@@ -2752,7 +2791,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol100_orbital_earth_terminator/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol101_minimalist_concrete_pavilion",
@@ -2820,7 +2860,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol101_minimalist_concrete_pavilion/preview_5.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol102_shirahige_water_torii",
@@ -2888,7 +2929,8 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol102_shirahige_water_torii/preview_5.jpg?v=2560"
         }
-      ]
+      ],
+      "addedAt": "2026-12-18"
     },
     {
       "id": "vol51_shanghai_lujiazui",
