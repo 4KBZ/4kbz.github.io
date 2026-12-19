@@ -257,7 +257,7 @@ export function WallpaperGallery({
               {t('云端持续免费上新', 'Free Cloud Updates')}
             </p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              {t(`精选 ${wallpapers.length || 145} 套 Mac 4K 昼夜动态壁纸。`, `${wallpapers.length || 145} 4K Solar-Dynamic Mac Wallpapers.`)}
+              {t(`精选 ${wallpapers.length || 150} 套 Mac 4K 昼夜动态壁纸。`, `${wallpapers.length || 150} 4K Solar-Dynamic Mac Wallpapers.`)}
             </h2>
             <p className="mt-3 text-[16px] text-[#a1a1a6]">
               {t(

@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T18:57:12+08:00",
+  "updatedAt": "2026-12-19T12:46:36Z",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
-  "latestAppVersion": "1.6.1",
+  "latestAppVersion": "1.6.2",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
     "vol01_lofoten",
@@ -14,7 +14,7 @@
   ],
   "rollouts": {
     "updateRollout": {
-      "version": "1.6.1",
+      "version": "1.6.2",
       "percent": 100,
       "sparklePhasedHours": 0,
       "allowDevices": [
@@ -34,6 +34,356 @@
     }
   },
   "wallpapers": [
+    {
+      "id": "vol128_nyc_rockefeller_christmas",
+      "vol": "Vol.128",
+      "title": "纽约 · 洛克菲勒圣诞树",
+      "titleEn": "New York · Rockefeller Center Tree",
+      "subtitle": "海峡花园长焦峡谷 · 摩天楼、星芒水池与璀璨巨树昼夜",
+      "subtitleEn": "Channel Gardens Canyon · Soaring 30 Rock, starburst pool & Christmas tree",
+      "location": "纽约",
+      "locationEn": "New York",
+      "category": "city",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 23118809,
+      "thumbURL": "wallpapers/vol128_nyc_rockefeller_christmas/thumb.jpg?v=1202",
+      "heicURL": "wallpapers/vol128_nyc_rockefeller_christmas/NYCRockefellerChristmas_5Stage_4K.heic",
+      "addedAt": "2026-12-19",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol128_nyc_rockefeller_christmas/preview_1.jpg?v=2562"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol128_nyc_rockefeller_christmas/preview_2.jpg?v=2562"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol128_nyc_rockefeller_christmas/preview_3.jpg?v=2562"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol128_nyc_rockefeller_christmas/preview_4.jpg?v=2562"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol128_nyc_rockefeller_christmas/preview_5.jpg?v=2562"
+        }
+      ]
+    },
+    {
+      "id": "vol134_san_diego_coronado_christmas",
+      "vol": "Vol.131",
+      "title": "圣地亚哥 · 科罗纳多海滨圣诞",
+      "titleEn": "San Diego · Coronado Beachfront Tree",
+      "subtitle": "太平洋海岸 · 红顶维多利亚城堡、海滩溜冰场与棕榈圣诞树",
+      "subtitleEn": "Pacific Coast · Red-turreted Victorian castle, beachfront rink & palm Christmas tree",
+      "location": "圣地亚哥",
+      "locationEn": "San Diego",
+      "category": "coast",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 18733657,
+      "thumbURL": "wallpapers/vol134_san_diego_coronado_christmas/thumb.jpg?v=1202",
+      "heicURL": "wallpapers/vol134_san_diego_coronado_christmas/SanDiegoCoronadoChristmas_5Stage_4K.heic",
+      "addedAt": "2026-12-19",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol134_san_diego_coronado_christmas/preview_1.jpg?v=2562"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol134_san_diego_coronado_christmas/preview_2.jpg?v=2562"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol134_san_diego_coronado_christmas/preview_3.jpg?v=2562"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol134_san_diego_coronado_christmas/preview_4.jpg?v=2562"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol134_san_diego_coronado_christmas/preview_5.jpg?v=2562"
+        }
+      ]
+    },
+    {
+      "id": "vol130_vienna_rathaus_christmas",
+      "vol": "Vol.130",
+      "title": "维也纳 · 市政厅广场圣诞树",
+      "titleEn": "Vienna · Rathausplatz Christmas",
+      "subtitle": "市政厅广场 · 五尖塔哥特城堡与雪夜圣诞集市昼夜",
+      "subtitleEn": "Rathausplatz · Five-spired Neo-Gothic castle & winter Christmas market from dawn to midnight",
+      "location": "维也纳",
+      "locationEn": "Vienna",
+      "category": "architecture",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 18476284,
+      "thumbURL": "wallpapers/vol130_vienna_rathaus_christmas/thumb.jpg?v=1202",
+      "heicURL": "wallpapers/vol130_vienna_rathaus_christmas/ViennaRathausChristmas_5Stage_4K.heic",
+      "addedAt": "2026-12-19",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol130_vienna_rathaus_christmas/preview_1.jpg?v=2562"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol130_vienna_rathaus_christmas/preview_2.jpg?v=2562"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol130_vienna_rathaus_christmas/preview_3.jpg?v=2562"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol130_vienna_rathaus_christmas/preview_4.jpg?v=2562"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol130_vienna_rathaus_christmas/preview_5.jpg?v=2562"
+        }
+      ]
+    },
+    {
+      "id": "vol129_london_somerset_house_christmas",
+      "vol": "Vol.129",
+      "title": "伦敦 · 萨默塞特府溜冰场",
+      "titleEn": "London · Somerset House Ice Rink",
+      "subtitle": "新古典庭院 · 冬季露天溜冰场与巨型圣诞树昼夜",
+      "subtitleEn": "Neoclassical Courtyard · Winter skating rink & towering Christmas tree from dawn to midnight",
+      "location": "伦敦",
+      "locationEn": "London",
+      "category": "architecture",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 16530892,
+      "thumbURL": "wallpapers/vol129_london_somerset_house_christmas/thumb.jpg?v=1202",
+      "heicURL": "wallpapers/vol129_london_somerset_house_christmas/LondonSomersetChristmas_5Stage_4K.heic",
+      "addedAt": "2026-12-19",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol129_london_somerset_house_christmas/preview_1.jpg?v=2562"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol129_london_somerset_house_christmas/preview_2.jpg?v=2562"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol129_london_somerset_house_christmas/preview_3.jpg?v=2562"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol129_london_somerset_house_christmas/preview_4.jpg?v=2562"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol129_london_somerset_house_christmas/preview_5.jpg?v=2562"
+        }
+      ]
+    },
+    {
+      "id": "vol132_rovaniemi_aurora_christmas",
+      "vol": "Vol.132",
+      "title": "罗瓦涅米 · 极光圣诞木屋",
+      "titleEn": "Rovaniemi · Arctic Christmas Cabins",
+      "subtitle": "北极圈雪林 · 暖灯北欧原木屋、野雪云杉与微光极光",
+      "subtitleEn": "Arctic Circle · Snow-laden Nordic log cabins, lit wild spruce & subtle aurora",
+      "location": "罗瓦涅米",
+      "locationEn": "Rovaniemi",
+      "category": "nature",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 12872592,
+      "thumbURL": "wallpapers/vol132_rovaniemi_aurora_christmas/thumb.jpg?v=1202",
+      "heicURL": "wallpapers/vol132_rovaniemi_aurora_christmas/RovaniemiAuroraChristmas_5Stage_4K.heic",
+      "addedAt": "2026-12-19",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol132_rovaniemi_aurora_christmas/preview_1.jpg?v=2562"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol132_rovaniemi_aurora_christmas/preview_2.jpg?v=2562"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol132_rovaniemi_aurora_christmas/preview_3.jpg?v=2562"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol132_rovaniemi_aurora_christmas/preview_4.jpg?v=2562"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol132_rovaniemi_aurora_christmas/preview_5.jpg?v=2562"
+        }
+      ]
+    },
     {
       "id": "vol127_nyc_empire_loft_window",
       "vol": "Vol.127",
@@ -9185,6 +9535,25 @@
           "previewURL": "wallpapers/classic_18_mavericks_wave/preview_2.jpg?v=2560"
         }
       ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "christmas_2026",
+      "title": "圣诞限定",
+      "titleEn": "Christmas",
+      "emoji": "🎄",
+      "icon": "sparkles",
+      "accentHex": "#E2B86B",
+      "wallpaperIds": [
+        "vol128_nyc_rockefeller_christmas",
+        "vol134_san_diego_coronado_christmas",
+        "vol130_vienna_rathaus_christmas",
+        "vol129_london_somerset_house_christmas",
+        "vol132_rovaniemi_aurora_christmas"
+      ],
+      "startsAt": "2026-12-18",
+      "expiresAt": "2027-01-05"
     }
   ]
 }
