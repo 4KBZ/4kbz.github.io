@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-19T12:46:36Z",
+  "updatedAt": "2026-12-19T13:19:54Z",
   "baseURL": "https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
   "latestAppVersion": "1.6.2",
@@ -101,6 +101,148 @@
           "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol128_nyc_rockefeller_christmas/preview_5.jpg?v=2562"
+        }
+      ],
+      "wishedBy": "@koxims",
+      "wishedByEn": "@koxims"
+    },
+    {
+      "id": "vol134_shanghai_bund_source_christmas",
+      "vol": "Vol.134",
+      "title": "上海 · 外滩源圣诞市集",
+      "titleEn": "Shanghai · Bund Source Christmas Market",
+      "subtitle": "新天安堂与洛克外滩源 · 德式木屋市集与雨后倒影昼夜",
+      "subtitleEn": "Former Union Church & Rockbund · Wooden chalets & rain-wet courtyard from dawn to midnight",
+      "location": "上海",
+      "locationEn": "Shanghai",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 19245831,
+      "thumbURL": "wallpapers/vol134_shanghai_bund_source_christmas/thumb.jpg?v=1201",
+      "heicURL": "wallpapers/vol134_shanghai_bund_source_christmas/ShanghaiBundSourceChristmas_5Stage_4K.heic",
+      "addedAt": "2026-12-20",
+      "category": "architecture",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和粉蓝晨曦与湿润石板 · 低饱和护眼",
+          "descEn": "Pastel peach-blue dawn over damp slate roofs · Eye-comfort palette",
+          "previewURL": "wallpapers/vol134_shanghai_bund_source_christmas/preview_1.jpg?v=2561"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "晴朗冬日自然光影 · 红砖教堂通透不刺眼",
+          "descEn": "Crisp winter daylight over red-brick Gothic arches · Balanced & glare-free",
+          "previewURL": "wallpapers/vol134_shanghai_bund_source_christmas/preview_2.jpg?v=2561"
+        },
+        {
+          "index": 2,
+          "time": "17:00",
+          "hour": 17.0,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "琥珀金晖掠过尖塔 · 木屋暖灯温柔亮起",
+          "descEn": "Honey-gold sunset grazing the spire · Warm chalet lanterns igniting",
+          "previewURL": "wallpapers/vol134_shanghai_bund_source_christmas/preview_3.jpg?v=2561"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调与雨后倒影 · 香槟金灯火防过曝",
+          "descEn": "Deep blue hour with rain-wet courtyard reflections · Glare-free champagne gold",
+          "previewURL": "wallpapers/vol134_shanghai_bund_source_christmas/preview_4.jpg?v=2561"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "静谧都市暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Calm urban midnight without glare · Restful dark workspace",
+          "previewURL": "wallpapers/vol134_shanghai_bund_source_christmas/preview_5.jpg?v=2561"
+        }
+      ]
+    },
+    {
+      "id": "vol135_hk_westk_christmas",
+      "vol": "Vol.135",
+      "title": "香港 · 西九海滨圣诞树",
+      "titleEn": "Hong Kong · West Kowloon Christmas Tree",
+      "subtitle": "维港天际线与西九草坪 · 中银、IFC 与巨树无遮挡昼夜",
+      "subtitleEn": "Victoria Harbour & WestK Lawn · BoC Tower, Two IFC & waterfront tree from dawn to midnight",
+      "location": "香港",
+      "locationEn": "Hong Kong",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 14317180,
+      "thumbURL": "wallpapers/vol135_hk_westk_christmas/thumb.jpg?v=1201",
+      "heicURL": "wallpapers/vol135_hk_westk_christmas/HongKongWestKChristmas_5Stage_4K.heic",
+      "addedAt": "2026-12-20",
+      "category": "city",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "浅粉晨曦笼罩维港 · 柔和薄雾低饱和护眼",
+          "descEn": "Blush-peach morning haze across Victoria Harbour · Soft eye-comfort tones",
+          "previewURL": "wallpapers/vol135_hk_westk_christmas/preview_1.jpg?v=2561"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "晴空碧海与金属金球 · 清爽通透不刺眼",
+          "descEn": "Clear azure sky & turquoise harbour · Metallic ornaments in crisp daylight",
+          "previewURL": "wallpapers/vol135_hk_westk_christmas/preview_2.jpg?v=2561"
+        },
+        {
+          "index": 2,
+          "time": "17:15",
+          "hour": 17.25,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "暖橘晚霞映照太平山 · 树灯与华灯初上",
+          "descEn": "Apricot-gold dusk behind Victoria Peak · Tree & skyline softly igniting",
+          "previewURL": "wallpapers/vol135_hk_westk_christmas/preview_3.jpg?v=2561"
+        },
+        {
+          "index": 3,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "维港蓝调天际倒影 · 无栏杆纯净海滨前景",
+          "descEn": "Harbour blue-hour reflections · Unobstructed waterfront promenade",
+          "previewURL": "wallpapers/vol135_hk_westk_christmas/preview_4.jpg?v=2561"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "克制都市深夜海景 · 低眩光护眼沉浸",
+          "descEn": "Restrained midnight harbour skyline · Calm low-glare dark workspace",
+          "previewURL": "wallpapers/vol135_hk_westk_christmas/preview_5.jpg?v=2561"
         }
       ]
     },
@@ -381,6 +523,76 @@
           "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol132_rovaniemi_aurora_christmas/preview_5.jpg?v=2562"
+        }
+      ]
+    },
+    {
+      "id": "vol133_nyc_empire_skyline",
+      "vol": "Vol.133",
+      "title": "纽约 · 曼哈顿中城天际线",
+      "titleEn": "New York · Midtown Manhattan Skyline",
+      "subtitle": "无边框满屏视角 · 曼哈顿中城、帝国大厦与水塔屋顶昼夜",
+      "subtitleEn": "Borderless View · Midtown Manhattan & Empire State Building from dawn to midnight",
+      "location": "纽约",
+      "locationEn": "New York",
+      "category": "city",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 13280609,
+      "thumbURL": "wallpapers/vol133_nyc_empire_skyline/thumb.jpg?v=1200",
+      "heicURL": "wallpapers/vol133_nyc_empire_skyline/NYCEmpireSkylineOpen_5Stage_4K.heic",
+      "addedAt": "2026-12-19",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol133_nyc_empire_skyline/preview_1.jpg?v=2560"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol133_nyc_empire_skyline/preview_2.jpg?v=2560"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol133_nyc_empire_skyline/preview_3.jpg?v=2560"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol133_nyc_empire_skyline/preview_4.jpg?v=2560"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol133_nyc_empire_skyline/preview_5.jpg?v=2560"
         }
       ]
     },
@@ -9547,6 +9759,8 @@
       "accentHex": "#E2B86B",
       "wallpaperIds": [
         "vol128_nyc_rockefeller_christmas",
+        "vol134_shanghai_bund_source_christmas",
+        "vol135_hk_westk_christmas",
         "vol134_san_diego_coronado_christmas",
         "vol130_vienna_rathaus_christmas",
         "vol129_london_somerset_house_christmas",
