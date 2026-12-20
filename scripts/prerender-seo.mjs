@@ -948,7 +948,7 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
     <link rel="apple-touch-icon" sizes="180x180" href="${rootRel}apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
-    <script defer src="/track.js?v=2" data-app="4kbz"></script>
+    <script defer src="/track.js?v=3" data-app="4kbz"></script>
   </head>
   <body>
     <header class="topbar">
@@ -1244,7 +1244,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
-    <script defer src="/track.js?v=2" data-app="4kbz"></script>
+    <script defer src="/track.js?v=3" data-app="4kbz"></script>
   </head>
   <body>
     <header class="topbar">
@@ -1459,7 +1459,7 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
-    <script defer src="/track.js?v=2" data-app="4kbz"></script>
+    <script defer src="/track.js?v=3" data-app="4kbz"></script>
   </head>
   <body>
     <header class="topbar">
@@ -1835,7 +1835,7 @@ function main() {
     )
     .replace(`<link rel="canonical" href="${SITE_ORIGIN}/" />`, `<link rel="canonical" href="${SITE_ORIGIN}/en/" />`)
     // Rewrite Vite root-relative './' asset URLs in <head>/<body> to '../' for /en/index.html
-    .replace(/(href|src)="\.\/(assets\/|favicon|apple-touch-icon)/g, '$1="../$2')
+    .replace(/(href|src)="\.\/(assets\/|favicon|apple-touch-icon|track\.js)/g, '$1="../$2')
     .replace('<!-- SEO_JSON_LD -->', enJsonLd)
     .replace('<!-- SEO_PRERENDER_ROOT -->', enStaticRoot)
 

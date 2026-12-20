@@ -54,12 +54,12 @@
       });
 
       if (navigator.sendBeacon) {
-        var blob = new Blob([payload], { type: 'application/json' });
+        var blob = new Blob([payload], { type: 'text/plain;charset=UTF-8' });
         if (navigator.sendBeacon(ENDPOINT, blob)) return;
       }
       fetch(ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
         body: payload,
         keepalive: true,
         mode: 'cors'

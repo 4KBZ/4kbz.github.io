@@ -52,12 +52,12 @@ export function trackEvent(
     })
 
     if (navigator.sendBeacon) {
-      const blob = new Blob([payload], { type: 'application/json' })
+      const blob = new Blob([payload], { type: 'text/plain;charset=UTF-8' })
       if (navigator.sendBeacon(TRACK_ENDPOINT, blob)) return
     }
     fetch(TRACK_ENDPOINT, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
       body: payload,
       keepalive: true,
       mode: 'cors'
