@@ -948,12 +948,7 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
     <link rel="apple-touch-icon" sizes="180x180" href="${rootRel}apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
-    <script
-      defer
-      src="https://cloud.umami.is/script.js"
-      data-website-id="${UMAMI_WEBSITE_ID}"
-      data-domains="${UMAMI_DOMAINS}"
-    ></script>
+    <script defer src="/track.js?v=1" data-app="4kbz"></script>
   </head>
   <body>
     <header class="topbar">
@@ -1249,12 +1244,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
-    <script
-      defer
-      src="https://cloud.umami.is/script.js"
-      data-website-id="${UMAMI_WEBSITE_ID}"
-      data-domains="${UMAMI_DOMAINS}"
-    ></script>
+    <script defer src="/track.js?v=1" data-app="4kbz"></script>
   </head>
   <body>
     <header class="topbar">
@@ -1469,12 +1459,7 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
-    <script
-      defer
-      src="https://cloud.umami.is/script.js"
-      data-website-id="${UMAMI_WEBSITE_ID}"
-      data-domains="${UMAMI_DOMAINS}"
-    ></script>
+    <script defer src="/track.js?v=1" data-app="4kbz"></script>
   </head>
   <body>
     <header class="topbar">
