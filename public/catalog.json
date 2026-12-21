@@ -2678,8 +2678,8 @@
       "mode": "solar",
       "heroIndex": 3,
       "stageCount": 5,
-      "fileSizeBytes": 10389681,
-      "thumbURL": "wallpapers/vol91_paris_haussmann_window/thumb.jpg?v=1200_v2",
+      "fileSizeBytes": 11374977,
+      "thumbURL": "wallpapers/vol91_paris_haussmann_window/thumb.jpg?v=1200_v3",
       "heicURL": "wallpapers/vol91_paris_haussmann_window/ParisHaussmannWindow_5Stage_4K.heic",
       "stages": [
         {
@@ -2690,7 +2690,7 @@
           "labelEn": "Soft Dawn",
           "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
           "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
-          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_1.jpg?v=2560_v2"
+          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_1.jpg?v=2560_v3"
         },
         {
           "index": 1,
@@ -2700,7 +2700,7 @@
           "labelEn": "Crisp Midday",
           "desc": "通透自然日间光影 · 清爽克制不刺眼",
           "descEn": "Balanced natural daylight · Clear, understated & glare-free",
-          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_2.jpg?v=2560_v2"
+          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_2.jpg?v=2560_v3"
         },
         {
           "index": 2,
@@ -2710,7 +2710,7 @@
           "labelEn": "Golden Sunset",
           "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
           "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
-          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_3.jpg?v=2560_v2"
+          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_3.jpg?v=2560_v3"
         },
         {
           "index": 3,
@@ -2720,7 +2720,7 @@
           "labelEn": "Blue Hour",
           "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
           "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
-          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_4.jpg?v=2560_v2"
+          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_4.jpg?v=2560_v3"
         },
         {
           "index": 4,
@@ -2730,10 +2730,11 @@
           "labelEn": "Quiet Midnight",
           "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
-          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_5.jpg?v=2560_v2"
+          "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_5.jpg?v=2560_v3"
         }
       ],
-      "addedAt": "2026-12-18"
+      "addedAt": "2026-12-18",
+      "assetVersion": 3
     },
     {
       "id": "vol92_kyoto_machiya_window",
