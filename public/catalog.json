@@ -107,6 +107,76 @@
       "wishedByEn": "@koxims"
     },
     {
+      "id": "vol136_nyc_rockefeller_rink",
+      "vol": "Vol.136",
+      "title": "纽约 · 洛克菲勒滑冰场圣诞树",
+      "titleEn": "New York · Rockefeller Rink & Tree",
+      "subtitle": "下沉冰场与飘雪暮色 · 复古 Art Deco 大楼与金色巨树昼夜",
+      "subtitleEn": "Sunken ice rink & falling snow · Art Deco tower & golden tree from dawn to midnight",
+      "location": "纽约",
+      "locationEn": "New York",
+      "category": "city",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 16320650,
+      "thumbURL": "wallpapers/vol136_nyc_rockefeller_rink/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol136_nyc_rockefeller_rink/NYCRockefellerRink_5Stage_4K.heic",
+      "addedAt": "2026-12-21",
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Eye-comfort palette",
+          "previewURL": "wallpapers/vol136_nyc_rockefeller_rink/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol136_nyc_rockefeller_rink/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol136_nyc_rockefeller_rink/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol136_nyc_rockefeller_rink/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol136_nyc_rockefeller_rink/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
       "id": "vol134_shanghai_bund_source_christmas",
       "vol": "Vol.134",
       "title": "上海 · 外滩源圣诞市集",
@@ -9830,6 +9900,7 @@
       "accentHex": "#E2B86B",
       "wallpaperIds": [
         "vol128_nyc_rockefeller_christmas",
+        "vol136_nyc_rockefeller_rink",
         "vol134_shanghai_bund_source_christmas",
         "vol135_hk_westk_christmas",
         "vol134_san_diego_coronado_christmas",
