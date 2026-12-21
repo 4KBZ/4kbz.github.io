@@ -43,7 +43,7 @@ export interface SolarPalette {
 }
 
 export const SITE_ORIGIN = 'https://4kbz.com'
-export const APP_VERSION = '1.6.3'
+export const APP_VERSION = '1.6.4'
 export const DMG_FILENAME = `4KBZ-v${APP_VERSION}.dmg`
 export const DMG_URL = `${SITE_ORIGIN}/releases/${DMG_FILENAME}`
 export const MAS_URL_CN = 'https://apps.apple.com/cn/app/4kbz/id6840560862?mt=12'
