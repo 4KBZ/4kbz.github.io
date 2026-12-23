@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-19T13:19:54Z",
   "baseURL": "https://4kbz-cdn.shijialab.cn/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
-  "latestAppVersion": "1.6.4",
+  "latestAppVersion": "1.6.5",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
     "vol01_lofoten",
@@ -34,6 +34,645 @@
     }
   },
   "wallpapers": [
+    {
+      "id": "vol141_north_atlantic_sea_stack_lighthouse",
+      "vol": "Vol.141",
+      "title": "北大西洋 · 孤礁灯塔",
+      "titleEn": "North Atlantic · Sea-Stack Lighthouse",
+      "subtitle": "百米玄武岩孤礁 · 雾海昼夜与守夜金光柱",
+      "subtitleEn": "Solitary basalt sea stack · Misty twilight & golden beacon",
+      "location": "北大西洋孤礁",
+      "locationEn": "North Atlantic",
+      "category": "coast",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 15628898,
+      "thumbURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/NorthAtlanticLighthouse_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol142_north_sea_wind_turbine",
+      "vol": "Vol.142",
+      "title": "北海 · 雾海风电巨塔",
+      "titleEn": "North Sea · Solitary Wind Turbine",
+      "subtitle": "苍茫雾海单柱巨塔 · 昼夜微雾与红色航标微光",
+      "subtitleEn": "Lone offshore spire · Shifting sea mist & red warning beacon",
+      "location": "北海海域",
+      "locationEn": "North Sea",
+      "category": "architecture",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 12219467,
+      "thumbURL": "wallpapers/vol142_north_sea_wind_turbine/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol142_north_sea_wind_turbine/NorthSeaWindTurbine_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol142_north_sea_wind_turbine/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol142_north_sea_wind_turbine/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol142_north_sea_wind_turbine/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol142_north_sea_wind_turbine/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol142_north_sea_wind_turbine/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol143_greenland_tabular_iceberg",
+      "vol": "Vol.143",
+      "title": "格陵兰 · 平顶冰山与科考船",
+      "titleEn": "Greenland · Tabular Iceberg & Vessel",
+      "subtitle": "百米垂直冰墙与一叶孤舟 · 极地昼夜与守夜船灯",
+      "subtitleEn": "Monumental ice wall & lone vessel · Arctic dusk to starlight",
+      "location": "格陵兰冰海",
+      "locationEn": "Greenland",
+      "category": "nature",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 11922339,
+      "thumbURL": "wallpapers/vol143_greenland_tabular_iceberg/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol143_greenland_tabular_iceberg/GreenlandIcebergShip_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol143_greenland_tabular_iceberg/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol143_greenland_tabular_iceberg/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol143_greenland_tabular_iceberg/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol143_greenland_tabular_iceberg/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol143_greenland_tabular_iceberg/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol144_iceland_black_aframe_tundra",
+      "vol": "Vol.144",
+      "title": "苔原高地 · 纯黑三角屋",
+      "titleEn": "Highland Tundra · Black A-Frame",
+      "subtitle": "旷野纯黑极简建筑 · 霜原昼夜与一扇守夜暖窗",
+      "subtitleEn": "Stark dark cabin on frost plains · One warm amber window at dusk",
+      "location": "极北苔原",
+      "locationEn": "Subarctic Tundra",
+      "category": "architecture",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 17568431,
+      "thumbURL": "wallpapers/vol144_iceland_black_aframe_tundra/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol144_iceland_black_aframe_tundra/IcelandBlackAFrame_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol144_iceland_black_aframe_tundra/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol144_iceland_black_aframe_tundra/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol144_iceland_black_aframe_tundra/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol144_iceland_black_aframe_tundra/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol144_iceland_black_aframe_tundra/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol145_misty_basalt_pier",
+      "vol": "Vol.145",
+      "title": "静海孤堤 · 雾中玄武岩长堤",
+      "titleEn": "Quiet Horizon · Misty Basalt Pier",
+      "subtitle": "长曝光丝滑静海 · 银白晨雾到墨蓝月夜的五段色温",
+      "subtitleEn": "Long-exposure silk ocean · Minimalist stone jetty fading into mist",
+      "location": "北境静海",
+      "locationEn": "Northern Coast",
+      "category": "coast",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 9201165,
+      "thumbURL": "wallpapers/vol145_misty_basalt_pier/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol145_misty_basalt_pier/MistyBasaltPier_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol145_misty_basalt_pier/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol145_misty_basalt_pier/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol145_misty_basalt_pier/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol145_misty_basalt_pier/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol145_misty_basalt_pier/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol146_misty_highland_road",
+      "vol": "Vol.146",
+      "title": "雾海孤路 · 高地黑色公路",
+      "titleEn": "Misty Highlands · Solitary Road",
+      "subtitle": "雨湿黑路直入海雾尽头 · 苍茫苔原昼夜与远处孤灯",
+      "subtitleEn": "Rain-slicked black road into sea fog · Solitary distant coastal light",
+      "location": "火山苔原海岸",
+      "locationEn": "Coastal Highlands",
+      "category": "nature",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 15142845,
+      "thumbURL": "wallpapers/vol146_misty_highland_road/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol146_misty_highland_road/MistyHighlandRoad_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol146_misty_highland_road/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol146_misty_highland_road/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol146_misty_highland_road/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol146_misty_highland_road/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol146_misty_highland_road/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol137_heavy_rocket_engines",
+      "vol": "Vol.137",
+      "title": "重型火箭 · 引擎阵列点火",
+      "titleEn": "Heavy Rocket · Engine Cluster",
+      "subtitle": "33 机并联尾焰 · 蓝紫马赫环与钢铁塔架昼夜",
+      "subtitleEn": "33-engine ignition plume · Violet-blue Mach diamonds & steel tower from dawn to midnight",
+      "location": "滨海发射场",
+      "locationEn": "Coastal Launchpad",
+      "category": "space",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 18471046,
+      "thumbURL": "wallpapers/vol137_heavy_rocket_engines/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol137_heavy_rocket_engines/HeavyRocketEngines_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol137_heavy_rocket_engines/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol137_heavy_rocket_engines/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol137_heavy_rocket_engines/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol137_heavy_rocket_engines/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol137_heavy_rocket_engines/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol138_heavy_rocket_liftoff",
+      "vol": "Vol.138",
+      "title": "重型火箭 · 发射塔架升空",
+      "titleEn": "Heavy Rocket · Tower Liftoff",
+      "subtitle": "离架瞬间 · 炙热蒸汽墙与桁架发射塔昼夜",
+      "subtitleEn": "Liftoff moment · Firelit steam wall & lattice launch tower from dawn to midnight",
+      "location": "滨海发射场",
+      "locationEn": "Coastal Launchpad",
+      "category": "space",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 14158948,
+      "thumbURL": "wallpapers/vol138_heavy_rocket_liftoff/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol138_heavy_rocket_liftoff/HeavyRocketLiftoff_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "柔和晨光与轻薄雾气 · 低饱和护眼",
+          "descEn": "Muted early-morning light & subtle mist · Gentle eye-comfort palette",
+          "previewURL": "wallpapers/vol138_heavy_rocket_liftoff/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "通透自然日间光影 · 清爽克制不刺眼",
+          "descEn": "Balanced natural daylight · Clear, understated & glare-free",
+          "previewURL": "wallpapers/vol138_heavy_rocket_liftoff/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "低角度琥珀晚霞 · 温柔治愈的黄昏过渡",
+          "descEn": "Warm low-angle evening glow · Calm golden-hour transition",
+          "previewURL": "wallpapers/vol138_heavy_rocket_liftoff/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃蓝调暮色 · 静谧克制适配暗色桌面",
+          "descEn": "Deep indigo twilight · Refined, quiet & dark-mode ready",
+          "previewURL": "wallpapers/vol138_heavy_rocket_liftoff/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "纯净低噪暗夜光影 · 深夜办公护眼沉浸",
+          "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
+          "previewURL": "wallpapers/vol138_heavy_rocket_liftoff/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol140_spacecraft_reentry_plasma",
+      "vol": "Vol.140",
+      "title": "重返大气层 · 等离子翼缘",
+      "titleEn": "Orbital Reentry · Plasma Edge",
+      "subtitle": "热盾翼缘与地球弧光 · 从轨日晴空到暮色电离光晕",
+      "subtitleEn": "Heat-shield flap & Earth limb · From crisp orbital daylight to twilight plasma glow",
+      "location": "近地轨道",
+      "locationEn": "Low Earth Orbit",
+      "category": "space",
+      "mode": "solar",
+      "heroIndex": 3,
+      "stageCount": 5,
+      "fileSizeBytes": 13222174,
+      "thumbURL": "wallpapers/vol140_spacecraft_reentry_plasma/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol140_spacecraft_reentry_plasma/SpacecraftReentryPlasma_5Stage_4K.heic",
+      "addedAt": "2026-12-22",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "06:30",
+          "hour": 6.5,
+          "label": "清晨柔光",
+          "labelEn": "Soft Dawn",
+          "desc": "玫瑰金晨曦地球弧线 · 翼缘微暖初光",
+          "descEn": "Golden-rose dawn Earth limb · Whisper-soft warm glow on flap edge",
+          "previewURL": "wallpapers/vol140_spacecraft_reentry_plasma/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "12:00",
+          "hour": 12.0,
+          "label": "澄澈正午",
+          "labelEn": "Crisp Midday",
+          "desc": "蔚蓝地球云海与阳光舰体 · 零电离纯净轨日",
+          "descEn": "Crisp blue Earth clouds & sunlit steel hull · Pure orbital daylight",
+          "previewURL": "wallpapers/vol140_spacecraft_reentry_plasma/preview_2.jpg?v=2560_v1"
+        },
+        {
+          "index": 2,
+          "time": "18:30",
+          "hour": 18.5,
+          "label": "日落晚霞",
+          "labelEn": "Golden Sunset",
+          "desc": "琥珀日落大气弧光 · 前缘热盾初现橙晕",
+          "descEn": "Burning amber sunset limb · Subtle orange ionization along leading tiles",
+          "previewURL": "wallpapers/vol140_spacecraft_reentry_plasma/preview_3.jpg?v=2560_v1"
+        },
+        {
+          "index": 3,
+          "time": "20:30",
+          "hour": 20.5,
+          "label": "入夜蓝调",
+          "labelEn": "Blue Hour",
+          "desc": "深邃太空与暮色地球 · 琥珀紫罗兰等离子翼缘",
+          "descEn": "Twilight Earth horizon & starry void · Amber-violet reentry plasma edge",
+          "previewURL": "wallpapers/vol140_spacecraft_reentry_plasma/preview_4.jpg?v=2560_v1"
+        },
+        {
+          "index": 4,
+          "time": "00:00",
+          "hour": 0.0,
+          "label": "午夜静谧",
+          "labelEn": "Quiet Midnight",
+          "desc": "深空星海与微光夜半球 · 克制暗紫等离子余辉",
+          "descEn": "Deep starry space & dark Earth limb · Restrained violet-amber plasma afterglow",
+          "previewURL": "wallpapers/vol140_spacecraft_reentry_plasma/preview_5.jpg?v=2560_v1"
+        }
+      ]
+    },
     {
       "id": "vol128_nyc_rockefeller_christmas",
       "vol": "Vol.128",
