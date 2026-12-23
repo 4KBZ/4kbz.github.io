@@ -236,10 +236,11 @@ function renderJsonLdScript(data) {
   return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`
 }
 
-function buildHomeJsonLd({ catalog, lang, appVersion, dmgUrl }) {
+function buildHomeJsonLd({ catalog, showcaseWallpapers, lang, appVersion, dmgUrl }) {
   const isEn = lang === 'en'
   const pageUrl = isEn ? `${SITE_ORIGIN}/en/` : `${SITE_ORIGIN}/`
   const count = catalog.wallpapers.length
+  const showcaseList = showcaseWallpapers || selectHomepageShowcase(catalog.wallpapers)
 
   return {
     '@context': 'https://schema.org',
@@ -327,10 +328,10 @@ function buildHomeJsonLd({ catalog, lang, appVersion, dmgUrl }) {
         '@type': 'ItemList',
         '@id': `${pageUrl}#catalog`,
         name: isEn
-          ? `${count} Original 4K Solar-Dynamic Mac Wallpapers`
-          : `${count} 套原创 Mac 4K 昼夜动态壁纸精选目录`,
-        numberOfItems: count,
-        itemListElement: catalog.wallpapers.map((wp, idx) => ({
+          ? `Curated Highlights from ${count} Original 4K Solar-Dynamic Mac Wallpapers`
+          : `${count} 套原创 Mac 4K 昼夜动态壁纸精选代表作`,
+        numberOfItems: showcaseList.length,
+        itemListElement: showcaseList.map((wp, idx) => ({
           '@type': 'ListItem',
           position: idx + 1,
           name: isEn ? `${wp.vol} ${getEnTitle(wp)}` : `${wp.vol} ${wp.title}`,
@@ -342,9 +343,63 @@ function buildHomeJsonLd({ catalog, lang, appVersion, dmgUrl }) {
   }
 }
 
-function buildHomeStaticRootHtml({ catalog, lang, appVersion, dmgUrl }) {
+function selectHomepageShowcase(wallpapers = []) {
+  if (wallpapers.length <= 24) return wallpapers
+  const picked = []
+  const seen = new Set()
+  const add = (wp) => {
+    if (wp && !seen.has(wp.id)) {
+      seen.add(wp.id)
+      picked.push(wp)
+    }
+  }
+
+  // 1. Always preserve first 6 sets for Hero featured pills & DayNightCurtain parity
+  wallpapers.slice(0, 6).forEach(add)
+
+  // 2. Include signature iconic sets by ID substring if present
+  const signatureTokens = [
+    'shanghai_lujiazui',
+    'forbidden_city',
+    'apple_park',
+    'jiuzhaigou',
+    'sayram',
+    'dolomites_funes',
+    'shirakawago',
+    'lenggacuo',
+    'hemu',
+    'huangshan'
+  ]
+  for (const tok of signatureTokens) {
+    if (picked.length >= 16) break
+    const hit = wallpapers.find((w) => w.id.includes(tok))
+    if (hit) add(hit)
+  }
+
+  // 3. Include 4 Classic Light & Dark appearance sets so the tab works immediately
+  wallpapers
+    .filter((w) => w.mode === 'appearance')
+    .slice(0, 4)
+    .forEach(add)
+
+  // 4. Include 4 3-stage sets so the 3-stage tab works immediately
+  wallpapers
+    .filter((w) => w.mode !== 'appearance' && (w.stageCount || 5) <= 4)
+    .slice(0, 4)
+    .forEach(add)
+
+  // 5. Top up to 24 with remaining 5-stage solar sets
+  for (const wp of wallpapers) {
+    if (picked.length >= 24) break
+    add(wp)
+  }
+  return picked
+}
+
+function buildHomeStaticRootHtml({ catalog, showcaseWallpapers, lang, appVersion, dmgUrl }) {
   const isEn = lang === 'en'
   const count = catalog.wallpapers.length
+  const list = showcaseWallpapers || selectHomepageShowcase(catalog.wallpapers)
   const prefix = isEn ? '../' : './'
   const wpPrefix = './wallpapers/'
 
@@ -362,26 +417,21 @@ function buildHomeStaticRootHtml({ catalog, lang, appVersion, dmgUrl }) {
             <a href="${escapeHtml(MAS_URL_US)}" target="_blank" rel="noopener noreferrer">Download on Mac App Store</a>
             <a href="../">中文版官网 (4KBZ 壁纸研究所)</a>
             <a href="../mac-dynamic-wallpaper.html">Mac Dynamic Wallpaper Guide</a>
-            <a href="../4k-mac-wallpapers.html">4K Wallpaper Catalog</a>
+            <a href="../4k-mac-wallpapers.html">Browse Full 4K Wallpaper Catalog (${count} Sets)</a>
           </p>
         </header>
-        <section aria-label="4K Solar-Dynamic Wallpaper Collection">
-          <h2 class="mb-6 text-2xl font-semibold">${count} Original 4K Solar-Dynamic Mac Wallpapers</h2>
-          <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            ${catalog.wallpapers
+        <section aria-label="Curated 4K Solar-Dynamic Wallpaper Highlights">
+          <h2 class="mb-6 text-2xl font-semibold">Curated Highlights from ${count} Original 4K Solar-Dynamic Mac Wallpapers</h2>
+          <ul>
+            ${list
               .map((wp) => {
                 const title = getEnTitle(wp)
                 const loc = getEnLocation(wp)
-                return `<article>
-                  <a href="${wpPrefix}${escapeHtml(wp.id)}.html">
-                    <img src="${escapeHtml(wp.absThumbURL)}" alt="${escapeHtml(`${title} (${loc}) — 4K Mac ${wp.stageCount}-Stage Solar Dynamic Wallpaper | 4KBZ`)}" loading="lazy" />
-                    <h3>${escapeHtml(wp.vol)} · ${escapeHtml(title)}</h3>
-                  </a>
-                  <p>${escapeHtml(loc)} · ${wp.stageCount} solar stages (${formatMB(wp.fileSizeBytes)})</p>
-                </article>`
+                return `<li><a href="${wpPrefix}${escapeHtml(wp.id)}.html">${escapeHtml(wp.vol)} · ${escapeHtml(title)}</a> — ${escapeHtml(loc)} (${wp.stageCount} solar stages)</li>`
               })
               .join('\n')}
-          </div>
+          </ul>
+          <p><a href="../4k-mac-wallpapers.html">View all ${count} 4K Mac dynamic wallpapers →</a></p>
         </section>
         <section aria-label="Frequently Asked Questions" class="mt-14">
           <h2 class="mb-4 text-2xl font-semibold">Frequently Asked Questions</h2>
@@ -408,21 +458,17 @@ function buildHomeStaticRootHtml({ catalog, lang, appVersion, dmgUrl }) {
           <a href="${prefix}support.html">技术支持</a>
         </nav>
       </header>
-      <section aria-label="精选 Mac 4K 昼夜动态壁纸库">
+      <section aria-label="精选 Mac 4K 昼夜动态壁纸代表作">
         <h2 class="mb-6 text-2xl font-semibold">精选 ${count} 套原创 Mac 4K 昼夜动态壁纸与超清桌面壁纸</h2>
-        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          ${catalog.wallpapers
+        <ul>
+          ${list
             .map(
-              (wp) => `<article>
-                <a href="${wpPrefix}${escapeHtml(wp.id)}.html">
-                  <img src="${escapeHtml(wp.absThumbURL)}" alt="${escapeHtml(`${wp.title}（${wp.location}）— 4K超清 Mac ${wp.stageCount}时段昼夜动态壁纸 | 4KBZ`)}" loading="lazy" />
-                  <h3>${escapeHtml(wp.vol)} · ${escapeHtml(wp.title)} 4K Mac 动态壁纸</h3>
-                </a>
-                <p>${escapeHtml(wp.location)} · ${escapeHtml(wp.subtitle)}</p>
-              </article>`
+              (wp) =>
+                `<li><a href="${wpPrefix}${escapeHtml(wp.id)}.html">${escapeHtml(wp.vol)} · ${escapeHtml(wp.title)} 4K Mac 动态壁纸</a> — ${escapeHtml(wp.location)} · ${escapeHtml(wp.subtitle)}</li>`
             )
             .join('\n')}
-        </div>
+        </ul>
+        <p><a href="${prefix}4k-mac-wallpapers.html">浏览全部 ${count} 套 4K 超清壁纸完整图鉴 →</a></p>
       </section>
       <section aria-label="常见问题" class="mt-14">
         <h2 class="mb-4 text-2xl font-semibold">关于 4KBZ 与 Mac 动态壁纸的常见问题</h2>
@@ -1755,13 +1801,29 @@ function main() {
   }
 
   const catalog = loadCatalog()
+  const showcaseWallpapers = selectHomepageShowcase(catalog.wallpapers)
   const appVersion = catalog.latestAppVersion || '1.4.1'
   const dmgFilename = `4KBZ-v${appVersion}.dmg`
   const dmgUrl = `${SITE_ORIGIN}/releases/${dmgFilename}`
 
+  const bootItems = showcaseWallpapers.map(({ absThumbURL, stages, ...rest }) => ({
+    ...rest,
+    thumbURL: absThumbURL,
+    stages: (stages || []).map(({ absPreviewURL, ...st }) => ({
+      ...st,
+      previewURL: absPreviewURL
+    }))
+  }))
+  const bootScriptTag = `<script id="4kbz-boot" type="application/json">${JSON.stringify({
+    totalCount: catalog.wallpapers.length,
+    wallpapers: bootItems
+  }).replace(/</g, '\\u003c')}</script>`
+  const firstHeroPreviewUrl =
+    showcaseWallpapers[0]?.stages?.[0]?.absPreviewURL || showcaseWallpapers[0]?.absThumbURL || ''
+
   const rawIndexHtml = fs.readFileSync(distIndexPath, 'utf8')
-  // Hoist Vite-injected stylesheet / modulepreload / module script tags above the 34KB JSON-LD
-  // so the browser discovers & fetches CSS in the first ~1.5KB packet (zero FOUC).
+  // Hoist Vite-injected stylesheet / modulepreload / module script tags above the JSON-LD
+  // and preload the primary visible hero frame immediately at t=0ms (zero JS/catalog waterfall).
   const viteAssetLines = []
   const strippedHtml = rawIndexHtml.replace(
     /^[ \t]*(?:<link\s+rel="(?:stylesheet|modulepreload)"[^>]*>|<script\s+type="module"[^>]*><\/script>)[ \t]*\r?\n?/gm,
@@ -1770,27 +1832,49 @@ function main() {
       return ''
     }
   )
-  // Place stylesheet first, then modulepreload, then module script
+  // Place stylesheet first, then primary hero image preload, then modulepreload, then module script
   viteAssetLines.sort((a, b) => {
     const rank = (s) => (s.includes('rel="stylesheet"') ? 0 : s.includes('rel="modulepreload"') ? 1 : 2)
     return rank(a) - rank(b)
   })
-  const baseIndexHtml =
+  if (firstHeroPreviewUrl) {
+    const preloadHeroLine = `<link rel="preload" as="image" href="${escapeHtml(firstHeroPreviewUrl)}" fetchpriority="high" />`
+    const cssIdx = viteAssetLines.findIndex((l) => l.includes('rel="stylesheet"'))
+    viteAssetLines.splice(cssIdx >= 0 ? cssIdx + 1 : 0, 0, preloadHeroLine)
+  }
+  const baseIndexHtml = (
     viteAssetLines.length && strippedHtml.includes('<!-- CRITICAL_ASSETS_SLOT -->')
       ? strippedHtml.replace('<!-- CRITICAL_ASSETS_SLOT -->', viteAssetLines.join('\n    '))
       : rawIndexHtml
+  ).replace('<!-- BOOT_DATA_SLOT -->', bootScriptTag)
 
   // 1. Pre-render Root Chinese dist/index.html
-  const zhJsonLd = renderJsonLdScript(buildHomeJsonLd({ catalog, lang: 'zh', appVersion, dmgUrl }))
-  const zhStaticRoot = buildHomeStaticRootHtml({ catalog, lang: 'zh', appVersion, dmgUrl })
+  const zhJsonLd = renderJsonLdScript(
+    buildHomeJsonLd({ catalog, showcaseWallpapers, lang: 'zh', appVersion, dmgUrl })
+  )
+  const zhStaticRoot = buildHomeStaticRootHtml({
+    catalog,
+    showcaseWallpapers,
+    lang: 'zh',
+    appVersion,
+    dmgUrl
+  })
   const zhHtml = baseIndexHtml
     .replace('<!-- SEO_JSON_LD -->', zhJsonLd)
     .replace('<!-- SEO_PRERENDER_ROOT -->', zhStaticRoot)
   fs.writeFileSync(distIndexPath, zhHtml, 'utf8')
 
   // 2. Generate English Canonical dist/en/index.html
-  const enJsonLd = renderJsonLdScript(buildHomeJsonLd({ catalog, lang: 'en', appVersion, dmgUrl }))
-  const enStaticRoot = buildHomeStaticRootHtml({ catalog, lang: 'en', appVersion, dmgUrl })
+  const enJsonLd = renderJsonLdScript(
+    buildHomeJsonLd({ catalog, showcaseWallpapers, lang: 'en', appVersion, dmgUrl })
+  )
+  const enStaticRoot = buildHomeStaticRootHtml({
+    catalog,
+    showcaseWallpapers,
+    lang: 'en',
+    appVersion,
+    dmgUrl
+  })
   const enHeroImg =
     catalog.wallpapers[0]?.stages?.[4]?.absPreviewURL ||
     'https://4kbz-cdn.shijialab.cn/4kbz/wallpapers/vol01_lofoten/preview_5.jpg?v=2560'

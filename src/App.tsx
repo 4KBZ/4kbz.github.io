@@ -32,6 +32,30 @@ import { WallpaperGallery } from './components/WallpaperGallery'
 
 gsap.registerPlugin(ScrollTrigger)
 
+interface BootCatalogPayload {
+  totalCount: number
+  wallpapers: WallpaperItem[]
+}
+
+function readBootCatalog(): { wallpapers: WallpaperItem[]; totalCount: number; hasBoot: boolean } {
+  if (typeof document === 'undefined') return { wallpapers: [], totalCount: 164, hasBoot: false }
+  try {
+    const el = document.getElementById('4kbz-boot')
+    if (!el || !el.textContent) return { wallpapers: [], totalCount: 164, hasBoot: false }
+    const parsed = JSON.parse(el.textContent) as BootCatalogPayload
+    if (Array.isArray(parsed.wallpapers) && parsed.wallpapers.length > 0) {
+      return {
+        wallpapers: parsed.wallpapers,
+        totalCount: parsed.totalCount || parsed.wallpapers.length,
+        hasBoot: true
+      }
+    }
+  } catch {
+    // fall back to runtime catalog.json fetch
+  }
+  return { wallpapers: [], totalCount: 164, hasBoot: false }
+}
+
 const FAQS = [
   {
     qZh: '设置完壁纸后，需要一直开着 4KBZ 吗？',
@@ -73,14 +97,24 @@ const FAQS = [
 
 export function App() {
   const { isEn, toggleLang, t } = useI18n()
-  const [wallpapers, setWallpapers] = useState<WallpaperItem[]>([])
-  const [activeWp, setActiveWp] = useState<WallpaperItem | null>(null)
-  const [palette, setPalette] = useState<SolarPalette>(() => getSolarPalette('00:00', '午夜极光'))
+  const initialBoot = useMemo(() => readBootCatalog(), [])
+  const [wallpapers, setWallpapers] = useState<WallpaperItem[]>(() => initialBoot.wallpapers)
+  const [totalCount, setTotalCount] = useState<number>(() => initialBoot.totalCount)
+  const [fullLoaded, setFullLoaded] = useState<boolean>(
+    () => initialBoot.hasBoot && initialBoot.wallpapers.length >= initialBoot.totalCount
+  )
+  const [loadingFull, setLoadingFull] = useState<boolean>(false)
+  const [activeWp, setActiveWp] = useState<WallpaperItem | null>(() => initialBoot.wallpapers[0] ?? null)
+  const [palette, setPalette] = useState<SolarPalette>(() => {
+    const firstStage = initialBoot.wallpapers[0]?.stages?.[0]
+    return firstStage ? getSolarPalette(firstStage.time, firstStage.label) : getSolarPalette('00:00', '午夜极光')
+  })
   const [scrollPct, setScrollPct] = useState(0)
   const [openFaq, setOpenFaq] = useState<number>(0)
   const [toast, setToast] = useState<string | null>(null)
   const [isCompactViewport, setIsCompactViewport] = useState<boolean>(() => window.innerWidth < 900)
   const lenisRef = useRef<Lenis | null>(null)
+  const fullCatalogPromiseRef = useRef<Promise<void> | null>(null)
 
   const { isMobile, nonMacDesktopOs } = useMemo(() => detectVisitorDevice(), [])
   const isNonMacDesktop = nonMacDesktopOs !== null
@@ -140,9 +174,11 @@ export function App() {
     }
   }, [])
 
-  // Fetch catalog.json and resolve CloudBase 2560px CDN URLs
-  useEffect(() => {
-    fetch(publicAsset('catalog.json'))
+  const loadFullCatalog = useCallback(() => {
+    if (fullLoaded) return Promise.resolve()
+    if (fullCatalogPromiseRef.current) return fullCatalogPromiseRef.current
+    setLoadingFull(true)
+    const p = fetch(publicAsset('catalog.json'))
       .then((r) => r.json())
       .then((data: CatalogData) => {
         const base = data.baseURL ? (data.baseURL.endsWith('/') ? data.baseURL : data.baseURL + '/') : './'
@@ -153,11 +189,26 @@ export function App() {
           stages: wp.stages.map((s) => ({ ...s, previewURL: resolveUrl(s.previewURL) }))
         }))
         setWallpapers(items)
-        if (items.length > 0) setActiveWp(items[0])
+        setTotalCount(items.length)
+        setFullLoaded(true)
+        setActiveWp((prev) => prev ?? items[0] ?? null)
         requestAnimationFrame(() => ScrollTrigger.refresh())
       })
       .catch(() => {})
-  }, [])
+      .finally(() => {
+        setLoadingFull(false)
+        fullCatalogPromiseRef.current = null
+      })
+    fullCatalogPromiseRef.current = p
+    return p
+  }, [fullLoaded])
+
+  // Only fetch 430KB catalog.json on mount in local dev (when build-time #4kbz-boot is absent)
+  useEffect(() => {
+    if (!initialBoot.hasBoot) {
+      void loadFullCatalog()
+    }
+  }, [initialBoot.hasBoot, loadFullCatalog])
 
   const showToast = useCallback((msg: string) => {
     setToast(msg)
@@ -339,9 +390,13 @@ export function App() {
         {/* 3. Apple 3D Tilt Spotlight Bento Grid */}
         <BentoShowcase />
 
-        {/* 4. Dual-Track Parallax Marquee + 17-Set Hover-Daylight Gallery + Cinema Lightbox */}
+        {/* 4. Dual-Track Parallax Marquee + Curated Hover-Daylight Gallery + Cinema Lightbox */}
         <WallpaperGallery
           wallpapers={wallpapers}
+          totalCount={totalCount}
+          fullLoaded={fullLoaded}
+          loadingFull={loadingFull}
+          onLoadFullCatalog={loadFullCatalog}
           onSelectForStage={setActiveWp}
           isMobile={isMobile}
           nonMacDesktopOs={nonMacDesktopOs}

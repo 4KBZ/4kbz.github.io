@@ -60,28 +60,65 @@ export function PinnedCinemaHero({
   const [scrollProgress, setScrollProgress] = useState(0)
   const [manualStage, setManualStage] = useState<number | null>(null)
   const [autoStage, setAutoStage] = useState(0)
+  const [firstFrameLoaded, setFirstFrameLoaded] = useState(false)
+  const [allStagesReady, setAllStagesReady] = useState(false)
 
   const stages = activeWallpaper?.stages ?? []
   const featured = wallpapers.slice(0, 5)
 
-  // Preload all 2560px stage frames for active wallpaper so scrubbing is 120fps instant
+  // Reset stage readiness when switching active wallpaper so primary stage gets 100% bandwidth first
   useEffect(() => {
-    stages.forEach((s) => {
-      const img = new Image()
-      img.src = s.previewURL
-    })
+    setFirstFrameLoaded(false)
+    setAllStagesReady(false)
+    setAutoStage(0)
   }, [activeWallpaper?.id])
 
-  // Gentle idle auto-cycle before user scrolls into scrub phase
+  // Once the first visible hero frame finishes loading, sequentially warm remaining stages in background
   useEffect(() => {
-    if (!stages.length) return
+    if (!firstFrameLoaded || allStagesReady || stages.length <= 1) return
+    let cancelled = false
+    const timer = window.setTimeout(() => {
+      const rest = stages.slice(1)
+      let i = 0
+      const loadNext = () => {
+        if (cancelled) return
+        if (i >= rest.length) {
+          setAllStagesReady(true)
+          return
+        }
+        const img = new Image()
+        img.decoding = 'async'
+        img.onload = img.onerror = () => {
+          i += 1
+          loadNext()
+        }
+        img.src = rest[i].previewURL
+      }
+      loadNext()
+    }, 350)
+    return () => {
+      cancelled = true
+      window.clearTimeout(timer)
+    }
+  }, [firstFrameLoaded, allStagesReady, activeWallpaper?.id, stages])
+
+  // If user actively scrolls into scrub phase or clicks a stage pill early, mount all stages immediately
+  useEffect(() => {
+    if (!allStagesReady && (scrollProgress > 0.06 || manualStage !== null)) {
+      setAllStagesReady(true)
+    }
+  }, [allStagesReady, scrollProgress, manualStage])
+
+  // Gentle idle auto-cycle only AFTER background stages have warmed up
+  useEffect(() => {
+    if (!stages.length || !allStagesReady) return
     const timer = window.setInterval(() => {
       if (scrollProgress < 0.2 && manualStage === null) {
         setAutoStage((prev) => (prev + 1) % stages.length)
       }
     }, 4200)
     return () => window.clearInterval(timer)
-  }, [stages.length, scrollProgress, manualStage])
+  }, [stages.length, allStagesReady, scrollProgress, manualStage])
 
   // Compute continuous solar float index [0, stages.length - 1]
   const solarPhase = scrollProgress >= 0.22 ? Math.min(1, (scrollProgress - 0.22) / 0.76) : null
@@ -416,15 +453,20 @@ export function PinnedCinemaHero({
               isolation: 'isolate'
             }}
           >
-            {/* All 2560px stage frames pre-layered for 120fps continuous optical cross-dissolve */}
+            {/* Primary hero stage loads first with high priority; remaining 4 stages mount once warmed */}
             {stages.map((st, idx) => {
+              if (!allStagesReady && idx !== activeIntIdx) return null
               const dist = Math.abs(activeFloatIdx - idx)
               const opacity = Math.max(0, Math.min(1, 1 - dist))
+              const isPrimary = idx === 0
               return (
                 <img
                   key={`${activeWallpaper?.id}-${idx}`}
                   src={st.previewURL}
                   alt={`${activeWallpaper?.title} ${st.label}`}
+                  fetchPriority={isPrimary ? 'high' : 'low'}
+                  decoding="async"
+                  onLoad={idx === activeIntIdx ? () => setFirstFrameLoaded(true) : undefined}
                   className="pointer-events-none absolute inset-0 h-full w-full object-cover will-change-[opacity,transform]"
                   style={{
                     opacity,

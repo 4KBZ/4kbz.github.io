@@ -15,15 +15,28 @@ export function DayNightCurtain({ wallpapers }: Props) {
   const [split, setSplit] = useState(50)
   const [isDragging, setIsDragging] = useState(false)
   const [hasInteracted, setHasInteracted] = useState(false)
+  const [isInView, setIsInView] = useState(false)
   const containerRef = useRef<HTMLDivElement | null>(null)
 
   const item = featured[idx] ?? wallpapers[0]
   const dayStage = item?.stages[Math.min(1, (item?.stages.length ?? 1) - 1)] ?? item?.stages[0]
   const nightStage = item?.stages[(item?.stages.length ?? 1) - 1]
 
-  // Gentle demo sway before user interacts
+  // Only animate auto-sway when the curtain section is actually in the viewport
   useEffect(() => {
-    if (hasInteracted) return
+    const el = containerRef.current
+    if (!el || typeof IntersectionObserver === 'undefined') return
+    const io = new IntersectionObserver(
+      ([entry]) => setIsInView(Boolean(entry?.isIntersecting)),
+      { rootMargin: '120px 0px' }
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [item?.id])
+
+  // Gentle demo sway before user interacts (paused whenever offscreen)
+  useEffect(() => {
+    if (hasInteracted || !isInView) return
     let raf = 0
     const t0 = performance.now()
     const sway = (now: number) => {
@@ -33,7 +46,7 @@ export function DayNightCurtain({ wallpapers }: Props) {
     }
     raf = requestAnimationFrame(sway)
     return () => cancelAnimationFrame(raf)
-  }, [hasInteracted])
+  }, [hasInteracted, isInView])
 
   const updateFromClientX = (clientX: number) => {
     const el = containerRef.current
@@ -121,6 +134,8 @@ export function DayNightCurtain({ wallpapers }: Props) {
           <img
             src={nightStage.previewURL}
             alt={`${item.title} ${nightStage.label}`}
+            loading="lazy"
+            decoding="async"
             draggable={false}
             className="pointer-events-none absolute inset-0 h-full w-full object-cover"
           />
@@ -133,6 +148,8 @@ export function DayNightCurtain({ wallpapers }: Props) {
             <img
               src={dayStage.previewURL}
               alt={`${item.title} ${dayStage.label}`}
+              loading="lazy"
+              decoding="async"
               draggable={false}
               className="h-full w-full object-cover"
             />

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, Copy, Download, X } from 'lucide-react'
+import { ArrowUpRight, ChevronDown, Copy, Download, X } from 'lucide-react'
 import {
   APP_VERSION,
   DMG_FILENAME,
@@ -26,6 +26,10 @@ import { trackEvent } from '../analytics'
 
 interface Props {
   wallpapers: WallpaperItem[]
+  totalCount: number
+  fullLoaded: boolean
+  loadingFull: boolean
+  onLoadFullCatalog: () => Promise<void> | void
   onSelectForStage: (wp: WallpaperItem) => void
   isMobile: boolean
   nonMacDesktopOs: NonMacDesktopOS | null
@@ -33,6 +37,9 @@ interface Props {
   onNonMacDmgAnyway: (wallpaperId: string) => void
   onCopyXhsId: () => void
 }
+
+const INITIAL_VISIBLE = 12
+const LOAD_MORE_STEP = 16
 
 function WallpaperCard({
   wp,
@@ -134,6 +141,10 @@ function WallpaperCard({
 
 export function WallpaperGallery({
   wallpapers,
+  totalCount,
+  fullLoaded,
+  loadingFull,
+  onLoadFullCatalog,
   onSelectForStage,
   isMobile,
   nonMacDesktopOs,
@@ -143,6 +154,7 @@ export function WallpaperGallery({
 }: Props) {
   const { lang, isEn, t } = useI18n()
   const [filter, setFilter] = useState<'all' | '5' | '3' | 'appearance'>('all')
+  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_VISIBLE)
   const [lightboxWp, setLightboxWp] = useState<WallpaperItem | null>(null)
   const [lbStage, setLbStage] = useState(0)
 
@@ -152,7 +164,7 @@ export function WallpaperGallery({
   }
 
   const marqueeItems = (() => {
-    const maxItems = 24
+    const maxItems = 12
     if (wallpapers.length <= maxItems) return wallpapers
     const step = wallpapers.length / maxItems
     return Array.from({ length: maxItems }, (_, i) => wallpapers[Math.floor(i * step)])
@@ -169,6 +181,9 @@ export function WallpaperGallery({
     if (filter === '3') return wp.mode !== 'appearance' && wp.stageCount <= 4
     return true
   })
+  const visibleItems = filtered.slice(0, visibleCount)
+  const displayTotal = Math.max(totalCount || 0, wallpapers.length || 164)
+  const canLoadMore = visibleCount < filtered.length || !fullLoaded
 
   useEffect(() => {
     if (!lightboxWp) return
@@ -210,6 +225,7 @@ export function WallpaperGallery({
                       : `${wp.title} — 4KBZ Mac 4K 动态壁纸`
                   }
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
                 <span className="absolute bottom-2 left-2.5 rounded-full bg-black/55 px-2.5 py-0.5 text-[11px] font-medium text-white/95 backdrop-blur-md">
@@ -238,6 +254,7 @@ export function WallpaperGallery({
                       : `${wp.title} — 4KBZ Mac 4K 动态壁纸`
                   }
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
                 <span className="absolute bottom-2 left-2.5 rounded-full bg-black/55 px-2.5 py-0.5 text-[11px] font-medium text-white/95 backdrop-blur-md">
@@ -257,12 +274,12 @@ export function WallpaperGallery({
               {t('云端持续免费上新', 'Free Cloud Updates')}
             </p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              {t(`精选 ${wallpapers.length || 164} 套 Mac 4K 昼夜动态壁纸。`, `${wallpapers.length || 164} 4K Solar-Dynamic Mac Wallpapers.`)}
+              {t(`精选代表作 · 客户端收录全部 ${displayTotal} 套 4K 动态壁纸。`, `Curated Highlights · All ${displayTotal} 4K Dynamic Wallpapers in the App.`)}
             </h2>
             <p className="mt-3 text-[16px] text-[#a1a1a6]">
               {t(
-                '悬停卡片即时预览昼夜流转，点击进入 2.5K 全屏剧场沉浸体验。',
-                'Hover any card to watch daylight unfold, or click for a full-screen 2.5K interactive preview.'
+                `官网仅精选展示部分代表作以保证秒开体验；下载 macOS 客户端即可免费解锁全部 ${displayTotal} 套原图与持续上新。`,
+                `Showing a curated selection for instant browsing — download the free macOS app to unlock all ${displayTotal} native 4K wallpapers.`
               )}
             </p>
           </div>
@@ -270,7 +287,7 @@ export function WallpaperGallery({
           <div className="inline-flex flex-wrap gap-1 rounded-full border border-white/10 bg-[#161618] p-1">
             {(
               [
-                ['all', t('全部', 'All')],
+                ['all', t('全部精选', 'Featured')],
                 ['5', t('5 时段昼夜', '5-Stage Solar')],
                 ['3', t('3 时段精选', '3-Stage Curated')],
                 ...(hasAppearance ? ([['appearance', t('经典浅深', 'Light & Dark')]] as const) : [])
@@ -279,7 +296,13 @@ export function WallpaperGallery({
               <button
                 key={val}
                 type="button"
-                onClick={() => setFilter(val)}
+                onClick={() => {
+                  setFilter(val)
+                  setVisibleCount(INITIAL_VISIBLE)
+                  if (!fullLoaded) {
+                    void onLoadFullCatalog()
+                  }
+                }}
                 className={`rounded-full px-4 py-1.5 text-[12.5px] font-medium transition ${
                   filter === val ? 'bg-[#f5f5f7] text-black' : 'text-[#a1a1a6] hover:text-white'
                 }`}
@@ -291,13 +314,13 @@ export function WallpaperGallery({
         </div>
 
         <div className="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {filtered.map((wp, i) => (
+          {visibleItems.map((wp, i) => (
             <WallpaperCard key={wp.id} wp={wp} index={i} onOpen={(item) => openLightbox(item, 'grid')} />
           ))}
 
           {/* Dynamic-span Xiaohongshu Wish Card — fills remaining row slots seamlessly on desktop & widescreen */}
           {(() => {
-            const rem4 = filtered.length % 4
+            const rem4 = visibleItems.length % 4
             const xlSpan =
               rem4 === 1
                 ? 'xl:col-span-3'
@@ -306,9 +329,9 @@ export function WallpaperGallery({
                   : rem4 === 3
                     ? 'xl:col-span-1'
                     : 'xl:col-span-4'
-            const rem3 = filtered.length % 3
+            const rem3 = visibleItems.length % 3
             const lgSpan = rem3 === 1 ? 'lg:col-span-2' : rem3 === 2 ? 'lg:col-span-1' : 'lg:col-span-3'
-            const smSpan = filtered.length % 2 === 1 ? 'sm:col-span-1' : 'sm:col-span-2'
+            const smSpan = visibleItems.length % 2 === 1 ? 'sm:col-span-1' : 'sm:col-span-2'
 
             return (
               <motion.div
@@ -407,6 +430,55 @@ export function WallpaperGallery({
               </motion.div>
             )
           })()}
+        </div>
+
+        {/* Progressive Expand & Full-Catalog Client CTA Bar */}
+        <div className="mt-10 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/[0.08] bg-[#111216]/90 px-6 py-5 sm:flex-row">
+          <div className="text-center sm:text-left">
+            <p className="text-[14px] font-medium text-white/90">
+              {t(
+                `当前展示 ${visibleItems.length} 套精选壁纸 · 客户端内免费提供完整 ${displayTotal} 套 4K 动态壁纸库`,
+                `Showing ${visibleItems.length} curated sets · All ${displayTotal} 4K dynamic wallpapers available free in the macOS app`
+              )}
+            </p>
+            <p className="mt-0.5 text-[12.5px] text-[#86868b]">
+              {t(
+                '按需展开可大幅节省网页流量与首屏等待；客户端支持高速缓存、多屏独立壁纸与 7 天自动排班。',
+                'On-demand loading keeps the web experience fast — get the macOS app for multi-display & 7-day auto-scheduling.'
+              )}
+            </p>
+          </div>
+
+          <div className="flex shrink-0 flex-wrap items-center justify-center gap-2.5">
+            {canLoadMore && (
+              <button
+                type="button"
+                disabled={loadingFull}
+                onClick={async () => {
+                  trackEvent('web_gallery_expand', { from: visibleCount })
+                  if (!fullLoaded) {
+                    await onLoadFullCatalog()
+                  }
+                  setVisibleCount((prev) => prev + LOAD_MORE_STEP)
+                }}
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-[12.5px] font-medium text-white transition hover:border-white/30 hover:bg-white/12 disabled:opacity-60"
+              >
+                <ChevronDown className="h-3.5 w-3.5" />
+                <span>
+                  {loadingFull
+                    ? t('正在加载壁纸目录…', 'Loading catalog…')
+                    : t(`展开更多网页预览 (+${LOAD_MORE_STEP})`, `Show More Previews (+${LOAD_MORE_STEP})`)}
+                </span>
+              </button>
+            )}
+            <a
+              href={publicAsset('4k-mac-wallpapers.html')}
+              className="inline-flex items-center gap-1 rounded-full border border-white/10 px-3.5 py-2 text-[12.5px] font-medium text-[#a1a1a6] transition hover:border-white/25 hover:text-white"
+            >
+              <span>{t(`全套静态目录 (${displayTotal})`, `Full Index (${displayTotal})`)}</span>
+              <ArrowUpRight className="h-3.5 w-3.5 opacity-75" />
+            </a>
+          </div>
         </div>
       </div>
 
