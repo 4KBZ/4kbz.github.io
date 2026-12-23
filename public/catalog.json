@@ -1,16 +1,16 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-19T13:19:54Z",
+  "updatedAt": "2026-12-23T14:30:26Z",
   "baseURL": "https://4kbz-cdn.shijialab.cn/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
-  "latestAppVersion": "1.6.5",
+  "latestAppVersion": "1.7.0",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
-    "vol01_lofoten",
-    "vol25_sayram_lake_overlook",
-    "vol50_big_sur_bixby_bridge",
-    "vol05_fuji",
-    "vol32_grindelwald_alpine_pasture"
+    "vol148_winter_fjord_sauna",
+    "vol154_winter_alpine_balloon",
+    "vol137_heavy_rocket_engines",
+    "vol141_north_atlantic_sea_stack_lighthouse",
+    "vol01_lofoten"
   ],
   "rollouts": {
     "updateRollout": {
@@ -34,6 +34,457 @@
     }
   },
   "wallpapers": [
+    {
+      "id": "vol147_winter_viaduct_train",
+      "vol": "Vol.147",
+      "title": "雪谷石拱桥 · 暖灯列车",
+      "titleEn": "Alpine Viaduct · Warm Night Train",
+      "subtitle": "雪谷石拱高架桥 · 晴雪白昼与蓝调暖窗双景",
+      "subtitleEn": "Curved stone viaduct · Crisp winter daylight & amber carriage ribbon",
+      "location": "阿尔卑斯雪谷",
+      "locationEn": "Alpine Snow Valley",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 8472335,
+      "thumbURL": "wallpapers/vol147_winter_viaduct_train/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol147_winter_viaduct_train/WinterViaductTrain_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晴朗冬日晨光洒满雪谷石拱桥与深红列车 · 浅色桌面清透利落",
+          "descEn": "Crisp winter morning sun across stone viaduct & crimson train · Clean Light Mode",
+          "previewURL": "wallpapers/vol147_winter_viaduct_train/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调暮雪中整排暖金车窗划过峡谷 · 深色桌面静谧温暖",
+          "descEn": "Glowing amber carriage ribbon crossing blue-hour snow gorge · Warm Dark Mode",
+          "previewURL": "wallpapers/vol147_winter_viaduct_train/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol148_winter_fjord_sauna",
+      "vol": "Vol.148",
+      "title": "峡湾水面 · 炭黑浮动桑拿屋",
+      "titleEn": "Winter Fjord · Floating Black Sauna",
+      "subtitle": "镜面峡湾孤屋与轻烟 · 浅深外观自动点亮蜂蜜暖光",
+      "subtitleEn": "Glass-calm fjord & charred timber sauna · Auto-switches Light & Dark",
+      "location": "峡湾雪境",
+      "locationEn": "Winter Fjord",
+      "category": "coast",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 4364035,
+      "thumbURL": "wallpapers/vol148_winter_fjord_sauna/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol148_winter_fjord_sauna/WinterFjordSauna_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "银蓝晨雾峡湾与袅袅白烟 · 极简留白适配浅色外观",
+          "descEn": "Misty pearl-blue morning fjord & calm chimney smoke · Serene Light Mode",
+          "previewURL": "wallpapers/vol148_winter_fjord_sauna/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝暮色中蜂蜜木色暖窗映出金色水影 · 深色模式治愈护眼",
+          "descEn": "Warm honey-cedar glow shimmering across slate-blue dusk fjord · Cozy Dark Mode",
+          "previewURL": "wallpapers/vol148_winter_fjord_sauna/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol149_winter_snow_station",
+      "vol": "Vol.149",
+      "title": "雪原尽头 · 无人小站暖灯",
+      "titleEn": "Snowfield · Quiet Whistle-Stop",
+      "subtitle": "无垠雪原单轨木亭 · 晴雪留白与孤灯守候双景",
+      "subtitleEn": "Endless snowfield & timber shelter · Crisp snow & glowing station lamp",
+      "location": "北国雪原",
+      "locationEn": "Northern Snowfield",
+      "category": "nature",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 6050993,
+      "thumbURL": "wallpapers/vol149_winter_snow_station/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol149_winter_snow_station/WinterSnowStation_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清晨柔光雪原与伸向天际的铁轨 · 大面积留白清爽护眼",
+          "descEn": "Soft sunlit snow plain & vanishing rail · Airy minimalist Light Mode",
+          "previewURL": "wallpapers/vol149_winter_snow_station/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调飘雪里一盏暖黄站灯照亮起雾木亭 · 深色模式故事感拉满",
+          "descEn": "Single warm station bulb lighting fogged glass & fresh dusk snow · Warm Dark Mode",
+          "previewURL": "wallpapers/vol149_winter_snow_station/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol150_winter_forest_library",
+      "vol": "Vol.150",
+      "title": "雪林湖畔 · 暖光玻璃书房",
+      "titleEn": "Frozen Lake · Glass Forest Library",
+      "subtitle": "冰湖白桦林玻璃书亭 · 清晨雪林与蜂蜜书架暖光双景",
+      "subtitleEn": "Birch-grove glass pavilion · Winter daylight & honey-oak reading glow",
+      "location": "白桦冰湖",
+      "locationEn": "Frozen Birch Lake",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 7938026,
+      "thumbURL": "wallpapers/vol150_winter_forest_library/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol150_winter_forest_library/WinterForestLibrary_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "冬日暖阳洒过雪覆白桦林与极简玻璃书房 · 浅色办公提神通透",
+          "descEn": "Sunlit frosted birch grove & glass reading pavilion · Bright Light Mode",
+          "previewURL": "wallpapers/vol150_winter_forest_library/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调雪夜整面落地窗透出温润书架与阅读暖灯 · 深色专注沉浸",
+          "descEn": "Honey-amber bookshelves & pendant lamps washing blue snow gold · Dark Mode",
+          "previewURL": "wallpapers/vol150_winter_forest_library/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol151_winter_alpine_cablecar",
+      "vol": "Vol.151",
+      "title": "云海雪峰 · 高空红色孤缆车",
+      "titleEn": "Alpine Clouds · Crimson Cable Car",
+      "subtitle": "云海雪峰间的极简斜索孤厢 · 晴空绯红与暮色暖灯双景",
+      "subtitleEn": "Solitary crimson cable car over winter cloud sea · Light & Dark duo",
+      "location": "阿尔卑斯云巅",
+      "locationEn": "Alpine Cloud Sea",
+      "category": "nature",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 5545925,
+      "thumbURL": "wallpapers/vol151_winter_alpine_cablecar/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol151_winter_alpine_cablecar/WinterAlpineCableCar_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "澄澈冰蓝晴空与云海雪脊上的一抹绯红缆车 · 浅色桌面极度开阔",
+          "descEn": "Clear alpine morning sky & crimson cabin over sunlit cloud sea · Light Mode",
+          "previewURL": "wallpapers/vol151_winter_alpine_cablecar/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "粉金暮色云海之上暖灯吊厢静静悬停 · 深色外观克制浪漫",
+          "descEn": "Warm tungsten cabin suspended above rose-dusk peaks · Serene Dark Mode",
+          "previewURL": "wallpapers/vol151_winter_alpine_cablecar/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol152_winter_forest_road_headlights",
+      "vol": "Vol.152",
+      "title": "冬日归途 · 雪松弯道车灯",
+      "titleEn": "Snowy Pines · Homecoming Headlights",
+      "subtitle": "雪松林 S 弯山道 · 晴雪松林与暖金远光归途双景",
+      "subtitleEn": "Winding pine road in winter snow · Sunlit curves & warm dusk headlights",
+      "location": "雪松高地",
+      "locationEn": "Snowy Pine Highlands",
+      "category": "nature",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 8917899,
+      "thumbURL": "wallpapers/vol152_winter_forest_road_headlights/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol152_winter_forest_road_headlights/WinterForestRoadHeadlights_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晨光轻抚挂雪松林与静谧弯道 · 浅色桌面清爽有层次",
+          "descEn": "Crisp morning light across snow-laden spruce S-curve · Clean Light Mode",
+          "previewURL": "wallpapers/vol152_winter_forest_road_headlights/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调暮雪中孤车转弯切出两道暖金光束 · 深色模式温暖归家感",
+          "descEn": "Twin golden headlight beams sweeping snowy pines at dusk · Cozy Dark Mode",
+          "previewURL": "wallpapers/vol152_winter_forest_road_headlights/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol153_winter_lakeside_tram",
+      "vol": "Vol.153",
+      "title": "雪夜静岸 · 单轨复古电车",
+      "titleEn": "Winter Promenade · Vintage Tram",
+      "subtitle": "湖岸霜树与单轨奶油红电车 · 晴雪晨景与暖窗飘雪双景",
+      "subtitleEn": "Quiet snowy lakeside promenade & lone vintage tram · Light & Dark duo",
+      "location": "冬日湖岸",
+      "locationEn": "Winter Lakeside",
+      "category": "city",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 8390559,
+      "thumbURL": "wallpapers/vol153_winter_lakeside_tram/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol153_winter_lakeside_tram/WinterLakesideTram_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清冷静湖、覆雪铁栏与晨光下的复古电车 · 浅色外观安静优雅",
+          "descEn": "Sunlit snowy balustrade, frost trees & vintage tram · Crisp Light Mode",
+          "previewURL": "wallpapers/vol153_winter_lakeside_tram/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调飘雪里暖黄车窗与车头灯光照亮铁轨 · 深色模式电影感十足",
+          "descEn": "Glowing warm tram windows & headlight gliding through twilight snow · Dark Mode",
+          "previewURL": "wallpapers/vol153_winter_lakeside_tram/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol154_winter_alpine_balloon",
+      "vol": "Vol.154",
+      "title": "雪谷灯笼 · 破晓暖光热气球",
+      "titleEn": "Alpine Valley · Glowing Balloon",
+      "subtitle": "雾雪群峰上的孤立亚麻热气球 · 晨阳素白与燃焰灯笼双景",
+      "subtitleEn": "Solitary linen balloon over snowy peaks · Morning sun & glowing lantern",
+      "location": "阿尔卑斯雪谷",
+      "locationEn": "Alpine Valley",
+      "category": "nature",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 6052146,
+      "thumbURL": "wallpapers/vol154_winter_alpine_balloon/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol154_winter_alpine_balloon/WinterAlpineBalloon_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "柔金晨光照亮雪谷薄雾与米白热气球 · 浅色桌面轻盈治愈",
+          "descEn": "Soft morning sunlight on cream balloon & misty alpine ridges · Light Mode",
+          "previewURL": "wallpapers/vol154_winter_alpine_balloon/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调破晓中热气球被燃烧器点亮如悬浮和纸灯笼 · 深色外观暖意惊艳",
+          "descEn": "Burner-lit ivory balloon glowing like an amber paper lantern at dusk · Dark Mode",
+          "previewURL": "wallpapers/vol154_winter_alpine_balloon/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol155_winter_polar_icebreaker",
+      "vol": "Vol.155",
+      "title": "极海破冰 · 红船暖金探照灯",
+      "titleEn": "Polar Sea Ice · Crimson Icebreaker",
+      "subtitle": "几何冰海上的朱红破冰船 · 晴日冰原与暖金探照灯双景",
+      "subtitleEn": "Vermilion icebreaker carving frozen sea · Polar sun & golden searchlights",
+      "location": "极地冰海",
+      "locationEn": "Polar Sea Ice",
+      "category": "coast",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 6760019,
+      "thumbURL": "wallpapers/vol155_winter_polar_icebreaker/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol155_winter_polar_icebreaker/WinterPolarIcebreaker_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "极地晴雪日光下的几何冰面与朱红船身 · 浅色桌面大气凌厉",
+          "descEn": "Crisp polar morning light over geometric sea ice & red hull · Light Mode",
+          "previewURL": "wallpapers/vol155_winter_polar_icebreaker/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝冰海暮色中船桥暖灯与双道金光探照冰面 · 深色模式史诗震撼",
+          "descEn": "Warm bridge glow & twin golden bow searchlights sweeping dusk ice · Dark Mode",
+          "previewURL": "wallpapers/vol155_winter_polar_icebreaker/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol156_winter_copper_refuge",
+      "vol": "Vol.156",
+      "title": "云巅铜屋 · 雪脊拉丝铜山屋",
+      "titleEn": "Cloud Ridge · Copper Alpine Refuge",
+      "subtitle": "悬挑雪脊的极简拉丝铜庇护所 · 晴空金属光泽与暮色暖窗双景",
+      "subtitleEn": "Cantilevered brushed-copper refuge over cloud sea · Light & Dark duo",
+      "location": "高海拔雪脊",
+      "locationEn": "High Alpine Ridge",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 4206859,
+      "thumbURL": "wallpapers/vol156_winter_copper_refuge/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol156_winter_copper_refuge/WinterCopperRefuge_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "高空冬阳打亮拉丝暖铜切面与脚下云海 · 浅色桌面锋利克制",
+          "descEn": "Sunlit brushed copper facets & bright cloud sea below · Crisp Light Mode",
+          "previewURL": "wallpapers/vol156_winter_copper_refuge/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调深谷之上悬空全景窗亮起安定暖橘光晕 · 深色外观极客高级",
+          "descEn": "Glowing amber panoramic window cantilevered over twilight clouds · Dark Mode",
+          "previewURL": "wallpapers/vol156_winter_copper_refuge/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol157_winter_polar_orange_pod",
+      "vol": "Vol.157",
+      "title": "极地火种 · 国际橙科考方舱",
+      "titleEn": "Polar Plain · International Orange Pod",
+      "subtitle": "无垠风雪原上的高脚极地科考舱 · 晴雪工业橙与暖窗蒸汽双景",
+      "subtitleEn": "Sculptural orange research pod on stilts · Polar daylight & warm windows",
+      "location": "极地雪原",
+      "locationEn": "Polar Snow Plain",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 5778241,
+      "thumbURL": "wallpapers/vol157_winter_polar_orange_pod/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol157_winter_polar_orange_pod/WinterPolarOrangePod_Duo_4K.heic",
+      "addedAt": "2026-12-23",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "极地清冽晨光与风蚀雪原中的国际橙方舱 · 浅色桌面极简惊艳",
+          "descEn": "Crisp polar daylight & bold International Orange pod on snow · Light Mode",
+          "previewURL": "wallpapers/vol157_winter_polar_orange_pod/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝风雪原里一整排暖黄舷窗与一丝暖蒸汽 · 深色外观孤绝治愈",
+          "descEn": "Steady golden window band & steam wisp across blue-hour snow plain · Dark Mode",
+          "previewURL": "wallpapers/vol157_winter_polar_orange_pod/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
     {
       "id": "vol141_north_atlantic_sea_stack_lighthouse",
       "vol": "Vol.141",
@@ -10530,6 +10981,29 @@
     }
   ],
   "collections": [
+    {
+      "id": "winter_warmth_2026",
+      "title": "冬日暖意",
+      "titleEn": "Winter Warmth",
+      "emoji": "❄️",
+      "icon": "snowflake",
+      "accentHex": "#E8A86C",
+      "wallpaperIds": [
+        "vol147_winter_viaduct_train",
+        "vol148_winter_fjord_sauna",
+        "vol149_winter_snow_station",
+        "vol150_winter_forest_library",
+        "vol151_winter_alpine_cablecar",
+        "vol152_winter_forest_road_headlights",
+        "vol153_winter_lakeside_tram",
+        "vol154_winter_alpine_balloon",
+        "vol155_winter_polar_icebreaker",
+        "vol156_winter_copper_refuge",
+        "vol157_winter_polar_orange_pod"
+      ],
+      "startsAt": "2026-12-23",
+      "expiresAt": "2027-02-28"
+    },
     {
       "id": "christmas_2026",
       "title": "圣诞限定",

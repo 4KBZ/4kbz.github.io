@@ -127,7 +127,7 @@ function WallpaperCard({
           </a>
         </h3>
         <span className="shrink-0 text-[11.5px] tabular-nums text-[#6e6e73]">
-          {wp.vol} · {wp.mode === 'appearance' ? t('浅/深双色', 'Light & Dark') : t(`${wp.stageCount} 时段`, `${wp.stageCount} stages`)}
+          {wp.vol} · {wp.mode === 'appearance' ? t('昼夜双景', 'Day & Night') : t(`${wp.stageCount} 时段`, `${wp.stageCount} stages`)}
         </span>
       </div>
       <p className="mt-0.5 px-1 text-[12.5px] text-[#6e6e73]">{localLoc}</p>
@@ -174,7 +174,7 @@ export function WallpaperGallery({
     return true
   })
   const visibleItems = filtered.slice(0, SHOWCASE_LIMIT)
-  const displayTotal = Math.max(totalCount || 0, wallpapers.length || 164)
+  const displayTotal = Math.max(totalCount || 0, wallpapers.length || 175)
 
   useEffect(() => {
     if (!lightboxWp) return
@@ -281,7 +281,7 @@ export function WallpaperGallery({
                 ['all', t('全部精选', 'Featured')],
                 ['5', t('5 时段昼夜', '5-Stage Solar')],
                 ['3', t('3 时段精选', '3-Stage Curated')],
-                ...(hasAppearance ? ([['appearance', t('经典浅深', 'Light & Dark')]] as const) : [])
+                ...(hasAppearance ? ([['appearance', t('昼夜双景', 'Day & Night')]] as const) : [])
               ] as const
             ).map(([val, label]) => (
               <button
