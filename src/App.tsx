@@ -100,10 +100,6 @@ export function App() {
   const initialBoot = useMemo(() => readBootCatalog(), [])
   const [wallpapers, setWallpapers] = useState<WallpaperItem[]>(() => initialBoot.wallpapers)
   const [totalCount, setTotalCount] = useState<number>(() => initialBoot.totalCount)
-  const [fullLoaded, setFullLoaded] = useState<boolean>(
-    () => initialBoot.hasBoot && initialBoot.wallpapers.length >= initialBoot.totalCount
-  )
-  const [loadingFull, setLoadingFull] = useState<boolean>(false)
   const [activeWp, setActiveWp] = useState<WallpaperItem | null>(() => initialBoot.wallpapers[0] ?? null)
   const [palette, setPalette] = useState<SolarPalette>(() => {
     const firstStage = initialBoot.wallpapers[0]?.stages?.[0]
@@ -114,7 +110,6 @@ export function App() {
   const [toast, setToast] = useState<string | null>(null)
   const [isCompactViewport, setIsCompactViewport] = useState<boolean>(() => window.innerWidth < 900)
   const lenisRef = useRef<Lenis | null>(null)
-  const fullCatalogPromiseRef = useRef<Promise<void> | null>(null)
 
   const { isMobile, nonMacDesktopOs } = useMemo(() => detectVisitorDevice(), [])
   const isNonMacDesktop = nonMacDesktopOs !== null
@@ -174,11 +169,10 @@ export function App() {
     }
   }, [])
 
-  const loadFullCatalog = useCallback(() => {
-    if (fullLoaded) return Promise.resolve()
-    if (fullCatalogPromiseRef.current) return fullCatalogPromiseRef.current
-    setLoadingFull(true)
-    const p = fetch(publicAsset('catalog.json'))
+  // Only fetch catalog.json in local dev (when build-time #4kbz-boot is absent)
+  useEffect(() => {
+    if (initialBoot.hasBoot) return
+    fetch(publicAsset('catalog.json'))
       .then((r) => r.json())
       .then((data: CatalogData) => {
         const base = data.baseURL ? (data.baseURL.endsWith('/') ? data.baseURL : data.baseURL + '/') : './'
@@ -188,27 +182,13 @@ export function App() {
           thumbURL: resolveUrl(wp.thumbURL),
           stages: wp.stages.map((s) => ({ ...s, previewURL: resolveUrl(s.previewURL) }))
         }))
-        setWallpapers(items)
         setTotalCount(items.length)
-        setFullLoaded(true)
+        setWallpapers(items.slice(0, 24))
         setActiveWp((prev) => prev ?? items[0] ?? null)
         requestAnimationFrame(() => ScrollTrigger.refresh())
       })
       .catch(() => {})
-      .finally(() => {
-        setLoadingFull(false)
-        fullCatalogPromiseRef.current = null
-      })
-    fullCatalogPromiseRef.current = p
-    return p
-  }, [fullLoaded])
-
-  // Only fetch 430KB catalog.json on mount in local dev (when build-time #4kbz-boot is absent)
-  useEffect(() => {
-    if (!initialBoot.hasBoot) {
-      void loadFullCatalog()
-    }
-  }, [initialBoot.hasBoot, loadFullCatalog])
+  }, [initialBoot.hasBoot])
 
   const showToast = useCallback((msg: string) => {
     setToast(msg)
@@ -394,9 +374,6 @@ export function App() {
         <WallpaperGallery
           wallpapers={wallpapers}
           totalCount={totalCount}
-          fullLoaded={fullLoaded}
-          loadingFull={loadingFull}
-          onLoadFullCatalog={loadFullCatalog}
           onSelectForStage={setActiveWp}
           isMobile={isMobile}
           nonMacDesktopOs={nonMacDesktopOs}

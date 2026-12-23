@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, ChevronDown, Copy, Download, X } from 'lucide-react'
+import { ArrowUpRight, Copy, Download, X } from 'lucide-react'
 import {
   APP_VERSION,
   DMG_FILENAME,
@@ -27,9 +27,6 @@ import { trackEvent } from '../analytics'
 interface Props {
   wallpapers: WallpaperItem[]
   totalCount: number
-  fullLoaded: boolean
-  loadingFull: boolean
-  onLoadFullCatalog: () => Promise<void> | void
   onSelectForStage: (wp: WallpaperItem) => void
   isMobile: boolean
   nonMacDesktopOs: NonMacDesktopOS | null
@@ -38,8 +35,7 @@ interface Props {
   onCopyXhsId: () => void
 }
 
-const INITIAL_VISIBLE = 12
-const LOAD_MORE_STEP = 16
+const SHOWCASE_LIMIT = 16
 
 function WallpaperCard({
   wp,
@@ -142,9 +138,6 @@ function WallpaperCard({
 export function WallpaperGallery({
   wallpapers,
   totalCount,
-  fullLoaded,
-  loadingFull,
-  onLoadFullCatalog,
   onSelectForStage,
   isMobile,
   nonMacDesktopOs,
@@ -154,7 +147,6 @@ export function WallpaperGallery({
 }: Props) {
   const { lang, isEn, t } = useI18n()
   const [filter, setFilter] = useState<'all' | '5' | '3' | 'appearance'>('all')
-  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_VISIBLE)
   const [lightboxWp, setLightboxWp] = useState<WallpaperItem | null>(null)
   const [lbStage, setLbStage] = useState(0)
 
@@ -181,9 +173,8 @@ export function WallpaperGallery({
     if (filter === '3') return wp.mode !== 'appearance' && wp.stageCount <= 4
     return true
   })
-  const visibleItems = filtered.slice(0, visibleCount)
+  const visibleItems = filtered.slice(0, SHOWCASE_LIMIT)
   const displayTotal = Math.max(totalCount || 0, wallpapers.length || 164)
-  const canLoadMore = visibleCount < filtered.length || !fullLoaded
 
   useEffect(() => {
     if (!lightboxWp) return
@@ -274,12 +265,12 @@ export function WallpaperGallery({
               {t('云端持续免费上新', 'Free Cloud Updates')}
             </p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
-              {t(`精选代表作 · 客户端收录全部 ${displayTotal} 套 4K 动态壁纸。`, `Curated Highlights · All ${displayTotal} 4K Dynamic Wallpapers in the App.`)}
+              {t(`精选代表作 · 全部 ${displayTotal} 套尽在客户端。`, `Curated Highlights · All ${displayTotal} Sets in the App.`)}
             </h2>
             <p className="mt-3 text-[16px] text-[#a1a1a6]">
               {t(
-                `官网仅精选展示部分代表作以保证秒开体验；下载 macOS 客户端即可免费解锁全部 ${displayTotal} 套原图与持续上新。`,
-                `Showing a curated selection for instant browsing — download the free macOS app to unlock all ${displayTotal} native 4K wallpapers.`
+                '悬停卡片即时预览昼夜流转，点击进入 2.5K 全屏剧场沉浸体验。',
+                'Hover any card to watch daylight unfold, or click for a full-screen 2.5K interactive preview.'
               )}
             </p>
           </div>
@@ -296,13 +287,7 @@ export function WallpaperGallery({
               <button
                 key={val}
                 type="button"
-                onClick={() => {
-                  setFilter(val)
-                  setVisibleCount(INITIAL_VISIBLE)
-                  if (!fullLoaded) {
-                    void onLoadFullCatalog()
-                  }
-                }}
+                onClick={() => setFilter(val)}
                 className={`rounded-full px-4 py-1.5 text-[12.5px] font-medium transition ${
                   filter === val ? 'bg-[#f5f5f7] text-black' : 'text-[#a1a1a6] hover:text-white'
                 }`}
@@ -432,52 +417,56 @@ export function WallpaperGallery({
           })()}
         </div>
 
-        {/* Progressive Expand & Full-Catalog Client CTA Bar */}
+        {/* Clean Full-Catalog in App CTA Bar */}
         <div className="mt-10 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/[0.08] bg-[#111216]/90 px-6 py-5 sm:flex-row">
           <div className="text-center sm:text-left">
-            <p className="text-[14px] font-medium text-white/90">
+            <p className="text-[15px] font-semibold tracking-[-0.01em] text-white">
               {t(
-                `当前展示 ${visibleItems.length} 套精选壁纸 · 客户端内免费提供完整 ${displayTotal} 套 4K 动态壁纸库`,
-                `Showing ${visibleItems.length} curated sets · All ${displayTotal} 4K dynamic wallpapers available free in the macOS app`
+                `全套 ${displayTotal} 款 4K 原生动态壁纸，均在客户端内免费开放`,
+                `All ${displayTotal} Native 4K Dynamic Wallpapers — Free in the macOS App`
               )}
             </p>
-            <p className="mt-0.5 text-[12.5px] text-[#86868b]">
+            <p className="mt-1 text-[13px] text-[#86868b]">
               {t(
-                '按需展开可大幅节省网页流量与首屏等待；客户端支持高速缓存、多屏独立壁纸与 7 天自动排班。',
-                'On-demand loading keeps the web experience fast — get the macOS app for multi-display & 7-day auto-scheduling.'
+                '打开客户端即可浏览完整壁纸库，支持多显示器独立壁纸与每周 7 天自动排班。',
+                'Browse the complete cloud collection with independent multi-display support and 7-day auto-scheduling.'
               )}
             </p>
           </div>
 
           <div className="flex shrink-0 flex-wrap items-center justify-center gap-2.5">
-            {canLoadMore && (
+            {isMobile || nonMacDesktopOs ? (
               <button
                 type="button"
-                disabled={loadingFull}
-                onClick={async () => {
-                  trackEvent('web_gallery_expand', { from: visibleCount })
-                  if (!fullLoaded) {
-                    await onLoadFullCatalog()
-                  }
-                  setVisibleCount((prev) => prev + LOAD_MORE_STEP)
-                }}
-                className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-[12.5px] font-medium text-white transition hover:border-white/30 hover:bg-white/12 disabled:opacity-60"
+                onClick={onCopyLink}
+                className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-5 py-2.5 text-[13px] font-medium text-white transition hover:bg-[#0077ed]"
               >
-                <ChevronDown className="h-3.5 w-3.5" />
-                <span>
-                  {loadingFull
-                    ? t('正在加载壁纸目录…', 'Loading catalog…')
-                    : t(`展开更多网页预览 (+${LOAD_MORE_STEP})`, `Show More Previews (+${LOAD_MORE_STEP})`)}
-                </span>
+                <Copy className="h-3.5 w-3.5" />
+                <span>{t('复制官网链接，去 Mac 下载', 'Copy Link for Your Mac')}</span>
               </button>
+            ) : (
+              <>
+                <a
+                  href={DMG_URL}
+                  download={DMG_FILENAME}
+                  onClick={() => trackEvent('web_download_dmg', { section: 'gallery_footer' })}
+                  className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-5 py-2.5 text-[13px] font-medium text-white transition hover:bg-[#0077ed]"
+                >
+                  <Download className="h-3.5 w-3.5" />
+                  <span>{t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}</span>
+                </a>
+                <a
+                  href={getMasUrl(isEn)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackEvent('web_download_mas', { section: 'gallery_footer' })}
+                  className="inline-flex items-center gap-1.5 rounded-full bg-[#f5f5f7] px-4 py-2.5 text-[13px] font-semibold text-[#111113] transition hover:bg-white"
+                >
+                  <AppleLogoIcon className="-mt-[1px] h-[14px] w-auto shrink-0" />
+                  <span>{t('Mac App Store', 'Mac App Store')}</span>
+                </a>
+              </>
             )}
-            <a
-              href={publicAsset('4k-mac-wallpapers.html')}
-              className="inline-flex items-center gap-1 rounded-full border border-white/10 px-3.5 py-2 text-[12.5px] font-medium text-[#a1a1a6] transition hover:border-white/25 hover:text-white"
-            >
-              <span>{t(`全套静态目录 (${displayTotal})`, `Full Index (${displayTotal})`)}</span>
-              <ArrowUpRight className="h-3.5 w-3.5 opacity-75" />
-            </a>
           </div>
         </div>
       </div>

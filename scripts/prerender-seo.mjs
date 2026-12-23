@@ -371,21 +371,21 @@ function selectHomepageShowcase(wallpapers = []) {
     'huangshan'
   ]
   for (const tok of signatureTokens) {
-    if (picked.length >= 16) break
+    if (picked.length >= 12) break
     const hit = wallpapers.find((w) => w.id.includes(tok))
     if (hit) add(hit)
   }
 
-  // 3. Include 4 Classic Light & Dark appearance sets so the tab works immediately
+  // 3. Include 6 Classic Light & Dark appearance sets so the tab has a rich curated grid
   wallpapers
     .filter((w) => w.mode === 'appearance')
-    .slice(0, 4)
+    .slice(0, 6)
     .forEach(add)
 
-  // 4. Include 4 3-stage sets so the 3-stage tab works immediately
+  // 4. Include 6 3-stage sets so the 3-stage tab has a rich curated grid
   wallpapers
     .filter((w) => w.mode !== 'appearance' && (w.stageCount || 5) <= 4)
-    .slice(0, 4)
+    .slice(0, 6)
     .forEach(add)
 
   // 5. Top up to 24 with remaining 5-stage solar sets
