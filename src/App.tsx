@@ -64,6 +64,12 @@ const FAQS = [
     aEn: 'No. By default, 4KBZ hands the native solar .heic wallpaper directly to macOS. You can quit with ⌘Q right after applying — your desktop keeps shifting from dawn to midnight with zero background CPU or memory usage.'
   },
   {
+    qZh: '官网 .dmg 直装版和 Mac App Store 版有什么区别？推荐哪一个？',
+    aZh: '两个版本完全免费、云端壁纸库实时同步完全一致。更推荐官网 .dmg 直装版：安装包已通过 Apple 官方公证，内置自动更新可第一时间秒升新版本、抢先体验新功能（且不受沙盒限制）；Mac App Store 版由苹果商店托管安装与更新，但客户端功能发版需等待苹果审核排期，节奏会稍慢于官网版。',
+    qEn: 'What is the difference between the direct .dmg and Mac App Store editions?',
+    aEn: 'Both editions are 100% free and share the exact same live cloud wallpaper library. We recommend the direct .dmg edition: it is Apple-notarized, ships instant in-app updates with earliest access to new features, and has no sandbox delays. The Mac App Store edition is conveniently managed by Apple, though feature updates wait for App Store review.'
+  },
+  {
     qZh: '为什么 4KBZ 完全免费且无广告？安全吗？',
     aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。软件已正式上架 Mac App Store，官网 .dmg 安装包亦通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ壁纸研究所 支持一下或留言许愿新风景，就是给作者最大的动力。',
     qEn: 'Why is 4KBZ free with no ads? Is it safe?',
@@ -529,17 +535,10 @@ export function App() {
                     className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.45)] transition hover:-translate-y-0.5 hover:bg-[#0077ed]"
                   >
                     <Download className="h-4 w-4" />
-                    {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
-                  </a>
-                  <a
-                    href={getMasUrl(isEn)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => trackEvent('web_download_mas', { section: 'cta' })}
-                    className="btn-shine inline-flex items-center gap-2 rounded-full bg-[#f5f5f7] px-6 py-3.5 text-[15px] font-semibold text-[#111113] shadow-[0_12px_34px_rgba(255,255,255,0.16)] transition hover:-translate-y-0.5 hover:bg-white"
-                  >
-                    <AppleLogoIcon className="-mt-[1.5px] h-[16px] w-auto shrink-0" />
-                    <span>{t('Mac App Store 下载', 'Mac App Store')}</span>
+                    <span>{t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}</span>
+                    <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-semibold text-white">
+                      {t('推荐', 'Recommended')}
+                    </span>
                   </a>
                   <a
                     href={isEn ? X_URL : XHS_URL}
@@ -558,6 +557,24 @@ export function App() {
                 </>
               )}
             </div>
+            {!isMobile && !isNonMacDesktop && (
+              <p className="mt-4 text-[12px] leading-relaxed text-white/55">
+                {t(
+                  '推荐官网 .dmg（Apple 公证 · 应用内秒更、无沙盒限制） ｜ 也提供 ',
+                  'Direct .dmg recommended (Apple-notarized · fastest updates) ｜ Also on '
+                )}
+                <a
+                  href={getMasUrl(isEn)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackEvent('web_download_mas', { section: 'cta' })}
+                  className="text-white/70 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white/70"
+                >
+                  {t('Mac App Store 沙盒版', 'Mac App Store')}
+                </a>
+                {t('（需等待苹果审核排期）', ' (review queue applies)')}
+              </p>
+            )}
             {isNonMacDesktop && (
               <p className="mt-4 text-[12.5px] text-white/50">
                 {t('需要帮 Mac 先下载安装包？', 'Downloading for a Mac nearby?')}{' '}

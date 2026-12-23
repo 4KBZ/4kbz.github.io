@@ -12,7 +12,6 @@ import {
   type NonMacDesktopOS,
   type WallpaperItem
 } from '../types'
-import { AppleLogoIcon } from './AppleLogoIcon'
 import {
   getLocalizedStageDesc,
   getLocalizedStageLabel,
@@ -340,27 +339,18 @@ export function PinnedCinemaHero({
               </a>
             </>
           ) : (
-            <>
-              <a
-                href={DMG_URL}
-                download={DMG_FILENAME}
-                onClick={() => trackEvent('web_download_dmg', { section: 'hero' })}
-                className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
-              >
-                <Download className="h-4 w-4 shrink-0" />
-                {t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}
-              </a>
-              <a
-                href={getMasUrl(isEn)}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackEvent('web_download_mas', { section: 'hero' })}
-                className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#f5f5f7] px-6 py-3.5 text-[15px] font-semibold text-[#111113] shadow-[0_12px_34px_rgba(255,255,255,0.16)] transition hover:-translate-y-0.5 hover:bg-white sm:w-auto"
-              >
-                <AppleLogoIcon className="-mt-[1.5px] h-[16px] w-auto shrink-0" />
-                <span>{t('Mac App Store 下载', 'Mac App Store')}</span>
-              </a>
-            </>
+            <a
+              href={DMG_URL}
+              download={DMG_FILENAME}
+              onClick={() => trackEvent('web_download_dmg', { section: 'hero' })}
+              className="btn-shine inline-flex w-full max-w-[320px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
+            >
+              <Download className="h-4 w-4 shrink-0" />
+              <span>{t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}</span>
+              <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-semibold tracking-normal text-white">
+                {t('推荐', 'Recommended')}
+              </span>
+            </a>
           )}
           {!isNonMacDesktop && (
             <a
@@ -405,12 +395,27 @@ export function PinnedCinemaHero({
             </p>
           </div>
         ) : (
-          <p className="mt-4 text-[11.5px] leading-relaxed text-white/60 sm:text-[12px]">
-            {t(
-              `v${APP_VERSION} · Mac App Store 与官网直装均免费 · 兼容 Apple Silicon 与 Intel · 需 macOS 13+`,
-              `v${APP_VERSION} · Free on Mac App Store & Direct DMG · Apple Silicon & Intel · macOS 13+`
-            )}
-          </p>
+          <div className="mt-4 flex flex-col items-center gap-1 text-[11.5px] leading-relaxed sm:text-[12px]">
+            <p className="text-white/75 drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)]">
+              {t(
+                `v${APP_VERSION} · Apple 官方公证 · 应用内秒更、抢先体验新功能 · 兼容 Apple Silicon 与 Intel（macOS 13+）`,
+                `v${APP_VERSION} · Apple-notarized · Fastest in-app updates · Apple Silicon & Intel (macOS 13+)`
+              )}
+            </p>
+            <p className="text-white/50">
+              {t('也提供 ', 'Also on ')}{' '}
+              <a
+                href={getMasUrl(isEn)}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent('web_download_mas', { section: 'hero' })}
+                className="text-white/68 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white/70"
+              >
+                {t('Mac App Store 沙盒版', 'Mac App Store')}
+              </a>
+              {t('（更新需等待苹果审核，版本略滞后于官网直装版）', ' (updates wait for App Store review)')}
+            </p>
+          </div>
         )}
 
         {!isCompactViewport && (

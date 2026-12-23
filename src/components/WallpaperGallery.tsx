@@ -14,7 +14,6 @@ import {
   type NonMacDesktopOS,
   type WallpaperItem
 } from '../types'
-import { AppleLogoIcon } from './AppleLogoIcon'
 import {
   getLocalizedLocation,
   getLocalizedStageDesc,
@@ -460,10 +459,9 @@ export function WallpaperGallery({
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent('web_download_mas', { section: 'gallery_footer' })}
-                  className="inline-flex items-center gap-1.5 rounded-full bg-[#f5f5f7] px-4 py-2.5 text-[13px] font-semibold text-[#111113] transition hover:bg-white"
+                  className="px-2 text-[12.5px] text-white/55 underline decoration-white/25 underline-offset-4 transition hover:text-white/90 hover:decoration-white/70"
                 >
-                  <AppleLogoIcon className="-mt-[1px] h-[14px] w-auto shrink-0" />
-                  <span>{t('Mac App Store', 'Mac App Store')}</span>
+                  {t('Mac App Store 沙盒版', 'Mac App Store')}
                 </a>
               </>
             )}
@@ -621,7 +619,7 @@ export function WallpaperGallery({
                         className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-4 py-2 text-[12.5px] font-medium text-white transition hover:bg-[#0077ed]"
                       >
                         <Download className="h-3.5 w-3.5" />
-                        {t('在客户端免费一键设置', 'Apply Free in macOS App')}
+                        {t('下载官网版一键设置 (.dmg)', 'Apply Free in macOS App (.dmg)')}
                       </a>
                       <a
                         href={getMasUrl(isEn)}
@@ -633,10 +631,9 @@ export function WallpaperGallery({
                             wallpaper_id: lightboxWp.id
                           })
                         }
-                        className="inline-flex items-center gap-1.5 rounded-full bg-[#f5f5f7] px-4 py-2 text-[12.5px] font-semibold text-[#111113] transition hover:bg-white"
+                        className="px-1.5 text-[12px] text-white/55 underline decoration-white/25 underline-offset-4 transition hover:text-white/90 hover:decoration-white/70"
                       >
-                        <AppleLogoIcon className="-mt-[1px] h-[13.5px] w-auto shrink-0" />
-                        <span>{t('Mac App Store 下载', 'Mac App Store')}</span>
+                        {t('Mac App Store', 'Mac App Store')}
                       </a>
                     </>
                   )}
