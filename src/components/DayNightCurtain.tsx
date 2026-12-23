@@ -19,7 +19,8 @@ export function DayNightCurtain({ wallpapers }: Props) {
   const containerRef = useRef<HTMLDivElement | null>(null)
 
   const item = featured[idx] ?? wallpapers[0]
-  const dayStage = item?.stages[Math.min(1, (item?.stages.length ?? 1) - 1)] ?? item?.stages[0]
+  const dayIdx = (item?.stages.length ?? 0) >= 4 ? 1 : 0
+  const dayStage = item?.stages[dayIdx] ?? item?.stages[0]
   const nightStage = item?.stages[(item?.stages.length ?? 1) - 1]
 
   // Only animate auto-sway when the curtain section is actually in the viewport
