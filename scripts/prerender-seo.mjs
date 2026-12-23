@@ -1793,7 +1793,7 @@ function main() {
   const enStaticRoot = buildHomeStaticRootHtml({ catalog, lang: 'en', appVersion, dmgUrl })
   const enHeroImg =
     catalog.wallpapers[0]?.stages?.[4]?.absPreviewURL ||
-    'https://cloudbase-sh-d1gv5ic4p909e0a3c-1307850796.tcloudbaseapp.com/4kbz/wallpapers/vol01_lofoten/preview_5.jpg?v=2560'
+    'https://4kbz-cdn.shijialab.cn/4kbz/wallpapers/vol01_lofoten/preview_5.jpg?v=2560'
 
   let enHtml = baseIndexHtml
     .replace('<html lang="zh-CN"', '<html lang="en"')
