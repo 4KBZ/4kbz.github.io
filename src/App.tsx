@@ -38,10 +38,10 @@ interface BootCatalogPayload {
 }
 
 function readBootCatalog(): { wallpapers: WallpaperItem[]; totalCount: number; hasBoot: boolean } {
-  if (typeof document === 'undefined') return { wallpapers: [], totalCount: 175, hasBoot: false }
+  if (typeof document === 'undefined') return { wallpapers: [], totalCount: 185, hasBoot: false }
   try {
     const el = document.getElementById('4kbz-boot')
-    if (!el || !el.textContent) return { wallpapers: [], totalCount: 175, hasBoot: false }
+    if (!el || !el.textContent) return { wallpapers: [], totalCount: 185, hasBoot: false }
     const parsed = JSON.parse(el.textContent) as BootCatalogPayload
     if (Array.isArray(parsed.wallpapers) && parsed.wallpapers.length > 0) {
       return {
@@ -53,7 +53,7 @@ function readBootCatalog(): { wallpapers: WallpaperItem[]; totalCount: number; h
   } catch {
     // fall back to runtime catalog.json fetch
   }
-  return { wallpapers: [], totalCount: 175, hasBoot: false }
+  return { wallpapers: [], totalCount: 185, hasBoot: false }
 }
 
 const FAQS = [

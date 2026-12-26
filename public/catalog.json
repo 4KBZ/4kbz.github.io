@@ -1,15 +1,15 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T14:30:26Z",
+  "updatedAt": "2026-12-26T05:33:01Z",
   "baseURL": "https://4kbz-cdn.shijialab.cn/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
   "latestAppVersion": "1.7.0",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
+    "vol160_highland_steam_viaduct",
+    "vol165_highland_snowy_village",
     "vol148_winter_fjord_sauna",
-    "vol154_winter_alpine_balloon",
     "vol137_heavy_rocket_engines",
-    "vol141_north_atlantic_sea_stack_lighthouse",
     "vol01_lofoten"
   ],
   "rollouts": {
@@ -34,6 +34,416 @@
     }
   },
   "wallpapers": [
+    {
+      "id": "vol158_highland_steam_station",
+      "vol": "Vol.158",
+      "title": "百年铸铁穹顶 · 蒸汽老车站",
+      "titleEn": "Victorian Terminus · Steam Platform",
+      "subtitle": "红砖拱廊与巨型玻璃铁穹 · 晨光蒸汽光柱与暖灯冬夜双景",
+      "subtitleEn": "Brick arches & iron train shed · Morning steam shafts & warm midnight lamps",
+      "location": "维多利亚老站",
+      "locationEn": "Victorian Terminus",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 11323119,
+      "thumbURL": "wallpapers/vol158_highland_steam_station/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol158_highland_steam_station/HighlandSteamStation_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清晨柔光穿透玻璃穹顶洒过雪白蒸汽与古老石板月台 · 浅色桌面怀旧通透",
+          "descEn": "Crisp dawn light piercing vaulted glass roof & billowing steam · Light Mode",
+          "previewURL": "wallpapers/vol158_highland_steam_station/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "冬夜铁穹下复古圆灯与车厢暖窗亮起，在湿润站台映出金影 · 深色模式电影感拉满",
+          "descEn": "Warm Victorian globe lamps & amber carriage windows on wet dark stone · Dark Mode",
+          "previewURL": "wallpapers/vol158_highland_steam_station/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol159_highland_medieval_snow_alley",
+      "vol": "Vol.159",
+      "title": "中世纪鹅卵石老巷 · 暮雪暖灯",
+      "titleEn": "Medieval Cobble Lane · Snowfall Glow",
+      "subtitle": "半木结构古董老街与雪夜石板路 · 晴雪晨巷与琥珀橱窗双景",
+      "subtitleEn": "Half-timbered medieval lane · Crisp snowy morning & glowing amber shopfronts",
+      "location": "中世纪古巷",
+      "locationEn": "Medieval Lane",
+      "category": "city",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 12942999,
+      "thumbURL": "wallpapers/vol159_highland_medieval_snow_alley/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol159_highland_medieval_snow_alley/HighlandMedievalSnowAlley_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晴朗冬晨阳光洒过覆雪半木老屋与蜿蜒石板窄巷 · 浅色桌面复古清爽",
+          "descEn": "Sunlit winter morning across half-timbered gables & snowy cobbles · Light Mode",
+          "previewURL": "wallpapers/vol159_highland_medieval_snow_alley/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "漆黑寒夜里弧形木橱窗与铁艺街灯齐亮暖金，映暖积雪石板路 · 深色模式治愈温暖",
+          "descEn": "Warm bow windows & iron wall lanterns glowing down midnight snowy cobbles · Dark Mode",
+          "previewURL": "wallpapers/vol159_highland_medieval_snow_alley/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol160_highland_steam_viaduct",
+      "vol": "Vol.160",
+      "title": "高地荒原 · 黑金蒸汽列车石桥",
+      "titleEn": "Highland Moor · Steam Viaduct",
+      "subtitle": "苍茫雪谷多孔石拱桥与复古机车 · 晴日白烟与午夜暖窗双景",
+      "subtitleEn": "Mossy stone viaduct in snowy moorland · Crisp daylight steam & midnight carriages",
+      "location": "高地石桥谷",
+      "locationEn": "Highland Viaduct",
+      "category": "nature",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 11023710,
+      "thumbURL": "wallpapers/vol160_highland_steam_viaduct/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol160_highland_steam_viaduct/HighlandSteamViaduct_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晴空冬阳照亮高地雪岭、多孔灰石拱桥与翻涌纯白蒸汽 · 浅色桌面开阔大气",
+          "descEn": "Sunlit snowy Highland ridges, grey stone arches & pure white steam · Light Mode",
+          "previewURL": "wallpapers/vol160_highland_steam_viaduct/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝午夜雪谷中车头暖光与整排复古木质车厢划过荒原 · 深色桌面史诗沉浸",
+          "descEn": "Midnight moor valley lit by warm headlamp & glowing timber carriages · Dark Mode",
+          "previewURL": "wallpapers/vol160_highland_steam_viaduct/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol161_highland_black_loch_boats",
+      "vol": "Vol.161",
+      "title": "迷雾黑湖 · 提灯木舟与悬崖古堡",
+      "titleEn": "Highland Loch · Lantern Boats & Castle",
+      "subtitle": "高地静湖三舟与雪崖花岗岩古堡 · 晨雾银湖与煤油风灯双景",
+      "subtitleEn": "Three wooden rowboats & cliffside granite castle · Misty dawn & amber lanterns",
+      "location": "高地黑湖",
+      "locationEn": "Highland Loch",
+      "category": "nature",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 6796921,
+      "thumbURL": "wallpapers/vol161_highland_black_loch_boats/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol161_highland_black_loch_boats/HighlandBlackLochBoats_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清透高地冬晨三舟静泊银蓝湖面，对岸花岗岩古堡覆雪矗立 · 浅色桌面安静辽阔",
+          "descEn": "Crisp Highland winter morning over silver loch, rowboats & granite keep · Light Mode",
+          "previewURL": "wallpapers/vol161_highland_black_loch_boats/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调雾夜船头三盏煤油风灯与悬崖古堡暖窗倒映黑湖 · 深色模式故事感拉满",
+          "descEn": "Blue-hour misty loch with three amber storm lanterns & glowing cliff castle · Dark Mode",
+          "previewURL": "wallpapers/vol161_highland_black_loch_boats/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol162_highland_covered_bridge",
+      "vol": "Vol.162",
+      "title": "峡谷悬空古木廊桥 · 雪岭古堡",
+      "titleEn": "Highland Gorge · Covered Timber Bridge",
+      "subtitle": "跨越雪雾深谷的有顶木石长桥 · 冬晨晴雪与廊桥暖灯阵双景",
+      "subtitleEn": "Weathered covered wooden bridge over snowy gorge · Crisp daylight & lantern row",
+      "location": "高地雪谷廊桥",
+      "locationEn": "Highland Gorge",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 10159628,
+      "thumbURL": "wallpapers/vol162_highland_covered_bridge/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol162_highland_covered_bridge/HighlandCoveredBridge_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "冬日晴光洒满覆雪木瓦桥顶、深谷青松与远崖石堡 · 浅色桌面纵深震撼",
+          "descEn": "Morning sunlight across snow-dusted oak roof, misty pines & distant keep · Light Mode",
+          "previewURL": "wallpapers/vol162_highland_covered_bridge/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "寒夜深谷之上廊桥内一整排铁艺壁灯泛起温暖金光 · 深色模式深邃迷人",
+          "descEn": "Receding row of warm amber wall lanterns inside the snowy bridge at night · Dark Mode",
+          "previewURL": "wallpapers/vol162_highland_covered_bridge/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol163_highland_gothic_library",
+      "vol": "Vol.163",
+      "title": "哥特穹顶书库 · 暖灯与雪夜高窗",
+      "titleEn": "Gothic Vaulted Library · Snow Window",
+      "subtitle": "双层胡桃木书架与木肋拱顶长廊 · 晴昼高窗天光与绿罩台灯双景",
+      "subtitleEn": "Two-story walnut library & ribbed vault · Morning window light & banker's lamps",
+      "location": "古典穹顶书库",
+      "locationEn": "Gothic Library",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 12633283,
+      "thumbURL": "wallpapers/vol163_highland_gothic_library/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol163_highland_gothic_library/HighlandGothicLibrary_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "冬日天光穿透高耸石棂尖窗洒满石板走道，满馆静谧通透 · 浅色办公专注提神",
+          "descEn": "Crisp winter daylight streaming through lancet window onto stone aisle · Light Mode",
+          "previewURL": "wallpapers/vol163_highland_gothic_library/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "窗外雪夜深蓝，馆内黄铜吊灯与整排绿罩银行家台灯全亮 · 深色桌面书香沉浸",
+          "descEn": "Snowy midnight window paired with warm brass chandeliers & emerald lamps · Dark Mode",
+          "previewURL": "wallpapers/vol163_highland_gothic_library/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol164_highland_forest_cottage",
+      "vol": "Vol.164",
+      "title": "林边守林石屋与霜冻南瓜田",
+      "titleEn": "Highland Woods · Stone Keeper Cottage",
+      "subtitle": "古松林边圆顶灰石小屋与柴堆炊烟 · 晴晨霜林与夜灯暖窗双景",
+      "subtitleEn": "Circular granite forest cottage & frosted pumpkins · Sunlit dawn & cozy night",
+      "location": "高地松林",
+      "locationEn": "Highland Woods",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 12265097,
+      "thumbURL": "wallpapers/vol164_highland_forest_cottage/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol164_highland_forest_cottage/HighlandForestCottage_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晨光穿过古老松橡树冠洒过石板圆顶、柴堆与霜冻小院 · 浅色桌面质朴治愈",
+          "descEn": "Crisp morning light across slate-roofed stone cottage & frosted garden · Light Mode",
+          "previewURL": "wallpapers/vol164_highland_forest_cottage/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "漆黑深林边缘一盏铁门灯与屋内炉火暖窗静静守候 · 深色桌面烟火温情",
+          "descEn": "Starry forest edge with glowing hearth window & warm iron door lantern · Dark Mode",
+          "previewURL": "wallpapers/vol164_highland_forest_cottage/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol165_highland_snowy_village",
+      "vol": "Vol.165",
+      "title": "雪谷尖顶古村 · 暴雪夜灯火",
+      "titleEn": "Highland Glen · Snowy Stone Village",
+      "subtitle": "雪山怀抱里的 17 世纪花岗岩老村 · 晴雪冰蓝与暖灯雪夜双景",
+      "subtitleEn": "17th-century granite village in snowy glen · Radiant winter sun & cozy snowfall",
+      "location": "高地雪谷村",
+      "locationEn": "Highland Village",
+      "category": "city",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 10540980,
+      "thumbURL": "wallpapers/vol165_highland_snowy_village/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol165_highland_snowy_village/HighlandSnowyVillage_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "湛蓝晴空下阳光照亮连绵雪山与白雪覆盖的石头尖顶老村 · 浅色桌面纯净明快",
+          "descEn": "Radiant blue-sky winter morning gleaming across snowy peaks & stone roofs · Light Mode",
+          "previewURL": "wallpapers/vol165_highland_snowy_village/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "静谧深蓝雪夜里老街暖黄路灯与家家户户格子暖窗次第亮起 · 深色模式童话治愈",
+          "descEn": "Cozy midnight snowfall with warm streetlamps & amber cottage windows · Dark Mode",
+          "previewURL": "wallpapers/vol165_highland_snowy_village/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol166_highland_northsea_fortress",
+      "vol": "Vol.166",
+      "title": "北海黑礁孤塔堡 · 惊涛暴雨",
+      "titleEn": "North Sea Stack · Storm Fortress",
+      "subtitle": "黑曜海蚀柱上的中世纪石砌孤塔 · 暴雨白浪与午夜孤灯双景",
+      "subtitleEn": "Volcanic sea-stack Gothic keep in storm swells · Overcast spray & midnight beacon",
+      "location": "北海孤礁",
+      "locationEn": "North Sea Stack",
+      "category": "coast",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 7754002,
+      "thumbURL": "wallpapers/vol166_highland_northsea_fortress/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol166_highland_northsea_fortress/HighlandNorthSeaFortress_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "暴雨云缝透出冷银海光，白浪翻腾拍击黑色玄武岩礁石孤塔 · 浅色桌面冷峻克制",
+          "descEn": "Dramatic overcast North Atlantic swells crashing against dark sea fortress · Light Mode",
+          "previewURL": "wallpapers/vol166_highland_northsea_fortress/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "午夜暴风黑海月光微现，高塔狭窗透出一点孤绝暖光 · 深色模式暗黑史诗",
+          "descEn": "Moonlit midnight storm waves & solitary amber beacon high in the dark keep · Dark Mode",
+          "previewURL": "wallpapers/vol166_highland_northsea_fortress/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol167_highland_valley_tents",
+      "vol": "Vol.167",
+      "title": "荒原千帐灯海 · 复古帆布营地",
+      "titleEn": "Highland Moor · Lantern Tent Valley",
+      "subtitle": "绵延溪谷的百顶复古帆布尖顶营帐 · 晴朗绿谷与繁星灯海双景",
+      "subtitleEn": "Hundreds of vintage canvas bell tents along valley stream · Sunlit moor & lantern sea",
+      "location": "高地荒原谷",
+      "locationEn": "Highland Moor",
+      "category": "nature",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 9340779,
+      "thumbURL": "wallpapers/vol167_highland_valley_tents/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol167_highland_valley_tents/HighlandValleyTents_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "澄澈高地晨光下数百顶米白帆布营帐沿碧蓝溪流蜿蜒铺展 · 浅色桌面极其开阔",
+          "descEn": "Crisp sunlit green Highland valley lined with cream vintage canvas tents · Light Mode",
+          "previewURL": "wallpapers/vol167_highland_valley_tents/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝繁星山谷里每一顶帆布帐篷如暖金灯笼般亮起，篝火轻烟袅袅 · 深色模式梦幻宁静",
+          "descEn": "Starry night valley illuminated by a glowing golden sea of canvas lantern tents · Dark Mode",
+          "previewURL": "wallpapers/vol167_highland_valley_tents/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
     {
       "id": "vol147_winter_viaduct_train",
       "vol": "Vol.147",
@@ -460,7 +870,6 @@
       "fileSizeBytes": 5778241,
       "thumbURL": "wallpapers/vol157_winter_polar_orange_pod/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol157_winter_polar_orange_pod/WinterPolarOrangePod_Duo_4K.heic",
-      "addedAt": "2026-12-23",
       "assetVersion": 1,
       "stages": [
         {
@@ -501,7 +910,6 @@
       "fileSizeBytes": 15628898,
       "thumbURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol141_north_atlantic_sea_stack_lighthouse/NorthAtlanticLighthouse_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -572,7 +980,6 @@
       "fileSizeBytes": 12219467,
       "thumbURL": "wallpapers/vol142_north_sea_wind_turbine/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol142_north_sea_wind_turbine/NorthSeaWindTurbine_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -643,7 +1050,6 @@
       "fileSizeBytes": 11922339,
       "thumbURL": "wallpapers/vol143_greenland_tabular_iceberg/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol143_greenland_tabular_iceberg/GreenlandIcebergShip_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -714,7 +1120,6 @@
       "fileSizeBytes": 17568431,
       "thumbURL": "wallpapers/vol144_iceland_black_aframe_tundra/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol144_iceland_black_aframe_tundra/IcelandBlackAFrame_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -785,7 +1190,6 @@
       "fileSizeBytes": 9201165,
       "thumbURL": "wallpapers/vol145_misty_basalt_pier/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol145_misty_basalt_pier/MistyBasaltPier_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -856,7 +1260,6 @@
       "fileSizeBytes": 15142845,
       "thumbURL": "wallpapers/vol146_misty_highland_road/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol146_misty_highland_road/MistyHighlandRoad_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -927,7 +1330,6 @@
       "fileSizeBytes": 18471046,
       "thumbURL": "wallpapers/vol137_heavy_rocket_engines/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol137_heavy_rocket_engines/HeavyRocketEngines_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -998,7 +1400,6 @@
       "fileSizeBytes": 14158948,
       "thumbURL": "wallpapers/vol138_heavy_rocket_liftoff/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol138_heavy_rocket_liftoff/HeavyRocketLiftoff_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -1069,7 +1470,6 @@
       "fileSizeBytes": 13222174,
       "thumbURL": "wallpapers/vol140_spacecraft_reentry_plasma/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol140_spacecraft_reentry_plasma/SpacecraftReentryPlasma_5Stage_4K.heic",
-      "addedAt": "2026-12-22",
       "assetVersion": 1,
       "stages": [
         {
@@ -1140,7 +1540,6 @@
       "fileSizeBytes": 23118809,
       "thumbURL": "wallpapers/vol128_nyc_rockefeller_christmas/thumb.jpg?v=1202",
       "heicURL": "wallpapers/vol128_nyc_rockefeller_christmas/NYCRockefellerChristmas_5Stage_4K.heic",
-      "addedAt": "2026-12-19",
       "stages": [
         {
           "index": 0,
@@ -1212,7 +1611,6 @@
       "fileSizeBytes": 16320650,
       "thumbURL": "wallpapers/vol136_nyc_rockefeller_rink/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol136_nyc_rockefeller_rink/NYCRockefellerRink_5Stage_4K.heic",
-      "addedAt": "2026-12-21",
       "stages": [
         {
           "index": 0,
@@ -1281,7 +1679,6 @@
       "fileSizeBytes": 19245831,
       "thumbURL": "wallpapers/vol134_shanghai_bund_source_christmas/thumb.jpg?v=1201",
       "heicURL": "wallpapers/vol134_shanghai_bund_source_christmas/ShanghaiBundSourceChristmas_5Stage_4K.heic",
-      "addedAt": "2026-12-20",
       "category": "architecture",
       "stages": [
         {
@@ -1351,7 +1748,6 @@
       "fileSizeBytes": 14317180,
       "thumbURL": "wallpapers/vol135_hk_westk_christmas/thumb.jpg?v=1201",
       "heicURL": "wallpapers/vol135_hk_westk_christmas/HongKongWestKChristmas_5Stage_4K.heic",
-      "addedAt": "2026-12-20",
       "category": "city",
       "stages": [
         {
@@ -1422,7 +1818,6 @@
       "fileSizeBytes": 18733657,
       "thumbURL": "wallpapers/vol134_san_diego_coronado_christmas/thumb.jpg?v=1202",
       "heicURL": "wallpapers/vol134_san_diego_coronado_christmas/SanDiegoCoronadoChristmas_5Stage_4K.heic",
-      "addedAt": "2026-12-19",
       "stages": [
         {
           "index": 0,
@@ -1492,7 +1887,6 @@
       "fileSizeBytes": 18476284,
       "thumbURL": "wallpapers/vol130_vienna_rathaus_christmas/thumb.jpg?v=1202",
       "heicURL": "wallpapers/vol130_vienna_rathaus_christmas/ViennaRathausChristmas_5Stage_4K.heic",
-      "addedAt": "2026-12-19",
       "stages": [
         {
           "index": 0,
@@ -1562,7 +1956,6 @@
       "fileSizeBytes": 16530892,
       "thumbURL": "wallpapers/vol129_london_somerset_house_christmas/thumb.jpg?v=1202",
       "heicURL": "wallpapers/vol129_london_somerset_house_christmas/LondonSomersetChristmas_5Stage_4K.heic",
-      "addedAt": "2026-12-19",
       "stages": [
         {
           "index": 0,
@@ -1632,7 +2025,6 @@
       "fileSizeBytes": 12872592,
       "thumbURL": "wallpapers/vol132_rovaniemi_aurora_christmas/thumb.jpg?v=1202",
       "heicURL": "wallpapers/vol132_rovaniemi_aurora_christmas/RovaniemiAuroraChristmas_5Stage_4K.heic",
-      "addedAt": "2026-12-19",
       "stages": [
         {
           "index": 0,
@@ -1702,7 +2094,6 @@
       "fileSizeBytes": 13937655,
       "thumbURL": "wallpapers/vol60_cupertino_ring_campus/thumb.jpg?v=1200_v1",
       "heicURL": "wallpapers/vol60_cupertino_ring_campus/CupertinoGlassRing_5Stage_4K.heic",
-      "addedAt": "2026-12-21",
       "stages": [
         {
           "index": 0,
@@ -1772,7 +2163,6 @@
       "fileSizeBytes": 13280609,
       "thumbURL": "wallpapers/vol133_nyc_empire_skyline/thumb.jpg?v=1200",
       "heicURL": "wallpapers/vol133_nyc_empire_skyline/NYCEmpireSkylineOpen_5Stage_4K.heic",
-      "addedAt": "2026-12-19",
       "stages": [
         {
           "index": 0,
@@ -1892,8 +2282,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol127_nyc_empire_loft_window/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol122_seoul_namsan_tower",
@@ -1961,8 +2350,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol122_seoul_namsan_tower/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol123_taipei_101_xiangshan",
@@ -2030,8 +2418,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol123_taipei_101_xiangshan/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol124_singapore_marina_bay_aerial",
@@ -2099,8 +2486,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol124_singapore_marina_bay_aerial/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol125_bangkok_mahanakhon_aerial",
@@ -2168,8 +2554,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol125_bangkok_mahanakhon_aerial/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol126_kuala_lumpur_petronas_aerial",
@@ -2237,8 +2622,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol126_kuala_lumpur_petronas_aerial/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol106_shimonada_seaside_station",
@@ -2306,8 +2690,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol106_shimonada_seaside_station/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol107_lake_brienz_wooden_jetty",
@@ -2375,8 +2758,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol107_lake_brienz_wooden_jetty/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol108_airplane_window_cloud_sea",
@@ -2444,8 +2826,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol108_airplane_window_cloud_sea/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol109_alpine_cloud_sea_tent",
@@ -2513,8 +2894,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol109_alpine_cloud_sea_tent/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol110_fanjingshan_golden_summit",
@@ -2582,8 +2962,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol110_fanjingshan_golden_summit/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol111_dunhuang_crescent_lake",
@@ -2651,8 +3030,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol111_dunhuang_crescent_lake/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol112_barcelona_sagrada_familia",
@@ -2720,8 +3098,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol112_barcelona_sagrada_familia/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol114_glenfinnan_viaduct",
@@ -2789,8 +3166,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol114_glenfinnan_viaduct/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol115_meteora_sky_monasteries",
@@ -2858,8 +3234,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol115_meteora_sky_monasteries/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol116_giza_great_pyramids",
@@ -2927,8 +3302,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol116_giza_great_pyramids/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol117_iceland_cliff_hot_spring",
@@ -2996,8 +3370,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol117_iceland_cliff_hot_spring/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol118_iceland_budakirkja_church",
@@ -3065,8 +3438,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol118_iceland_budakirkja_church/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol119_iceland_diamond_beach",
@@ -3134,8 +3506,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol119_iceland_diamond_beach/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol120_norway_atlantic_road_bridge",
@@ -3203,8 +3574,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol120_norway_atlantic_road_bridge/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol121_sahara_s_curve_dune",
@@ -3272,8 +3642,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol121_sahara_s_curve_dune/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol103_central_park_aerial",
@@ -3341,8 +3710,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol103_central_park_aerial/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol104_queenstown_lakeside_bench",
@@ -3410,8 +3778,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol104_queenstown_lakeside_bench/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol105_faroe_drangarnir_arch",
@@ -3479,8 +3846,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol105_faroe_drangarnir_arch/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol85_chongqing_hongyadong",
@@ -3548,8 +3914,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol85_chongqing_hongyadong/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol86_shenzhen_talent_park",
@@ -3617,8 +3982,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol86_shenzhen_talent_park/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol87_guangzhou_canton_tower",
@@ -3686,8 +4050,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol87_guangzhou_canton_tower/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol88_beijing_guomao_cbd",
@@ -3755,8 +4118,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol88_beijing_guomao_cbd/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol89_san_francisco_golden_gate",
@@ -3824,8 +4186,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol89_san_francisco_golden_gate/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol90_chengdu_snow_peak_skyline",
@@ -3893,8 +4254,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol90_chengdu_snow_peak_skyline/preview_5.jpg?v=2560_v3"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol91_paris_haussmann_window",
@@ -3963,7 +4323,6 @@
           "previewURL": "wallpapers/vol91_paris_haussmann_window/preview_5.jpg?v=2560_v3"
         }
       ],
-      "addedAt": "2026-12-18",
       "assetVersion": 3
     },
     {
@@ -4032,8 +4391,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol92_kyoto_machiya_window/preview_5.jpg?v=2560_v3"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol93_nyc_loft_window",
@@ -4101,8 +4459,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol93_nyc_loft_window/preview_5.jpg?v=2560_v3"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol94_tokyo_tower_fuji_window",
@@ -4170,8 +4527,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol94_tokyo_tower_fuji_window/preview_5.jpg?v=2560_v3"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol95_swiss_chalet_window",
@@ -4239,8 +4595,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol95_swiss_chalet_window/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol96_santorini_arch_window",
@@ -4308,8 +4663,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol96_santorini_arch_window/preview_5.jpg?v=2560_v3"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol97_nordic_aurora_cabin_window",
@@ -4377,8 +4731,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol97_nordic_aurora_cabin_window/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol98_kamakura_enoden_window",
@@ -4446,8 +4799,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol98_kamakura_enoden_window/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol99_shanghai_bund_window",
@@ -4515,8 +4867,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol99_shanghai_bund_window/preview_5.jpg?v=2560_v4"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol100_orbital_earth_terminator",
@@ -4584,8 +4935,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol100_orbital_earth_terminator/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol101_minimalist_concrete_pavilion",
@@ -4653,8 +5003,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol101_minimalist_concrete_pavilion/preview_5.jpg?v=2560_v2"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol102_shirahige_water_torii",
@@ -4722,8 +5071,7 @@
           "descEn": "Clean low-glare midnight scene · Eye-friendly dark workspace",
           "previewURL": "wallpapers/vol102_shirahige_water_torii/preview_5.jpg?v=2560"
         }
-      ],
-      "addedAt": "2026-12-18"
+      ]
     },
     {
       "id": "vol51_shanghai_lujiazui",
@@ -10982,47 +11330,26 @@
   ],
   "collections": [
     {
-      "id": "winter_warmth_2026",
-      "title": "冬日暖意",
-      "titleEn": "Winter Warmth",
-      "emoji": "❄️",
-      "icon": "snowflake",
-      "accentHex": "#E8A86C",
-      "wallpaperIds": [
-        "vol147_winter_viaduct_train",
-        "vol148_winter_fjord_sauna",
-        "vol149_winter_snow_station",
-        "vol150_winter_forest_library",
-        "vol151_winter_alpine_cablecar",
-        "vol152_winter_forest_road_headlights",
-        "vol153_winter_lakeside_tram",
-        "vol154_winter_alpine_balloon",
-        "vol155_winter_polar_icebreaker",
-        "vol156_winter_copper_refuge",
-        "vol157_winter_polar_orange_pod"
-      ],
-      "startsAt": "2026-12-23",
-      "expiresAt": "2027-02-28"
-    },
-    {
-      "id": "christmas_2026",
-      "title": "圣诞限定",
-      "titleEn": "Christmas",
-      "emoji": "🎄",
+      "id": "highland_academia_2026",
+      "title": "高地学院",
+      "titleEn": "Highland Academia",
+      "emoji": "🏰",
       "icon": "sparkles",
-      "accentHex": "#E2B86B",
+      "accentHex": "#D9A96C",
       "wallpaperIds": [
-        "vol128_nyc_rockefeller_christmas",
-        "vol136_nyc_rockefeller_rink",
-        "vol134_shanghai_bund_source_christmas",
-        "vol135_hk_westk_christmas",
-        "vol134_san_diego_coronado_christmas",
-        "vol130_vienna_rathaus_christmas",
-        "vol129_london_somerset_house_christmas",
-        "vol132_rovaniemi_aurora_christmas"
+        "vol158_highland_steam_station",
+        "vol159_highland_medieval_snow_alley",
+        "vol160_highland_steam_viaduct",
+        "vol161_highland_black_loch_boats",
+        "vol162_highland_covered_bridge",
+        "vol163_highland_gothic_library",
+        "vol164_highland_forest_cottage",
+        "vol165_highland_snowy_village",
+        "vol166_highland_northsea_fortress",
+        "vol167_highland_valley_tents"
       ],
-      "startsAt": "2026-12-18",
-      "expiresAt": "2027-01-05"
+      "startsAt": "2026-12-26",
+      "expiresAt": "2027-03-01"
     }
   ]
 }

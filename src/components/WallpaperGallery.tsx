@@ -173,7 +173,7 @@ export function WallpaperGallery({
     return true
   })
   const visibleItems = filtered.slice(0, SHOWCASE_LIMIT)
-  const displayTotal = Math.max(totalCount || 0, wallpapers.length || 175)
+  const displayTotal = Math.max(totalCount || 0, wallpapers.length || 185)
 
   useEffect(() => {
     if (!lightboxWp) return
