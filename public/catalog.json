@@ -1,20 +1,20 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-26T05:33:01Z",
+  "updatedAt": "2026-12-26T12:08:04Z",
   "baseURL": "https://4kbz-cdn.shijialab.cn/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
-  "latestAppVersion": "1.7.1",
+  "latestAppVersion": "2.0.0",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
-    "vol160_highland_steam_viaduct",
-    "vol165_highland_snowy_village",
-    "vol148_winter_fjord_sauna",
-    "vol137_heavy_rocket_engines",
-    "vol01_lofoten"
+    "vol168_blender_tourbillon_macro",
+    "vol180_ny_shanghai_pudong_fireworks",
+    "vol175_space_orbital_cupola_earth",
+    "vol171_blender_alpine_diorama",
+    "vol160_highland_steam_viaduct"
   ],
   "rollouts": {
     "updateRollout": {
-      "version": "1.6.2",
+      "version": "2.0.0",
       "percent": 100,
       "sparklePhasedHours": 0,
       "allowDevices": [
@@ -34,6 +34,621 @@
     }
   },
   "wallpapers": [
+    {
+      "id": "vol168_blender_tourbillon_macro",
+      "vol": "Vol.168",
+      "title": "瑞士镂空陀飞轮机芯 · 微距光追",
+      "titleEn": "Swiss Skeleton Tourbillon · Macro",
+      "subtitle": "零 AI 纯 3D 物理光追 · 日内瓦波纹拉丝夹板、鸽血红宝石与 BGW9 冰蓝夜光",
+      "subtitleEn": "100% 3D Ray-Traced · Geneva stripes, ruby bearings & BGW9 ice-blue lume",
+      "location": "精密机械微距",
+      "locationEn": "Macro Horology",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 3631712,
+      "thumbURL": "wallpapers/vol168_blender_tourbillon_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol168_blender_tourbillon_macro/BlenderTourbillonMacro_Duo_5K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "瑞士制表工坊柔光棚拍 · 日内瓦波纹夹板、烤蓝螺丝、蓝钢游丝与红宝石通透明亮",
+          "descEn": "Airy Swiss watchmaker studio daylight over Geneva stripes, blued screws & rubies",
+          "previewURL": "wallpapers/vol168_blender_tourbillon_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "黑钢丝绒暗夜微距 · 冷银轮廓高光与克制 BGW9 冰蓝 Super-LumiNova 夜光指针刻度",
+          "descEn": "Obsidian midnight macro with crisp steel rim highlights & BGW9 ice-blue Super-LumiNova",
+          "previewURL": "wallpapers/vol168_blender_tourbillon_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol169_blender_cinema_lens_macro",
+      "vol": "Vol.169",
+      "title": "全金属电影定焦镜头 · 12 叶片光圈",
+      "titleEn": "Cinema Prime Lens · 12-Blade Iris",
+      "subtitle": "零 AI 纯 3D 物理光追 · 0.8-mod 跟焦齿轮、翡翠紫罗兰镀膜与夜光刻度",
+      "subtitleEn": "100% 3D Ray-Traced · Machined cine gears, multi-coated glass & luminous scales",
+      "location": "精密光学微距",
+      "locationEn": "Macro Optics",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 2236396,
+      "thumbURL": "wallpapers/vol169_blender_cinema_lens_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol169_blender_cinema_lens_macro/BlenderCinemaLensMacro_Duo_5K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "明亮建筑棚拍日光 · 全金属阳极氧化镜筒、12 瓣重叠光圈叶片与多层翡翠光学镀膜",
+          "descEn": "High-key studio daylight revealing machined cine gears, 12-blade iris & emerald coating",
+          "previewURL": "wallpapers/vol169_blender_cinema_lens_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "暗黑片场轮廓光 · 电影级琥珀橙与冰蓝荧光光圈/对焦刻度在丝绒黑底上静静发光",
+          "descEn": "Obsidian set lighting with glowing cinema amber-orange & ice-cyan engraved scales",
+          "previewURL": "wallpapers/vol169_blender_cinema_lens_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol170_blender_turntable_tube_macro",
+      "vol": "Vol.170",
+      "title": "黑胶唱臂与双 300B 胆机 · 微距",
+      "titleEn": "Analog Turntable & 300B Tubes",
+      "subtitle": "零 AI 纯 3D 物理光追 · 黑胶微纹蝶形反光、CNC 动圈唱头与 2100K 炽热胆管",
+      "subtitleEn": "100% 3D Ray-Traced · Micro-grooved vinyl sheen, CNC tonearm & glowing 300B tubes",
+      "location": "精密声学微距",
+      "locationEn": "Macro Hi-Fi",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1620413,
+      "thumbURL": "wallpapers/vol170_blender_turntable_tube_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol170_blender_turntable_tube_macro/BlenderTurntableTubeMacro_Duo_5K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "北欧极简视听室晨光 · 拉丝铝唱臂、黄铜配重、微纹黑胶与清透双 300B 玻璃胆管",
+          "descEn": "Sunlit Nordic hi-fi studio showcasing brushed tonearm, vinyl grooves & clear 300B tubes",
+          "previewURL": "wallpapers/vol170_blender_turntable_tube_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "午夜发烧视听室 · 双 300B 真空管 2100K 暖橘灯丝辉光在黑胶微纹上扫出丝绸蝶影",
+          "descEn": "Midnight listening room bathed in 2100K incandescent 300B tube glow across dark vinyl",
+          "previewURL": "wallpapers/vol170_blender_turntable_tube_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol171_blender_alpine_diorama",
+      "vol": "Vol.171",
+      "title": "雪山木屋 · 玻璃微缩生态箱",
+      "titleEn": "Alpine Cabin · Glass-Dome Diorama",
+      "subtitle": "零 AI 纯 3D 物理光追 · 黑胡桃黄铜底座、通透玻璃罩、层叠积雪松林与暖窗木屋",
+      "subtitleEn": "100% 3D Ray-Traced · Walnut & brass plinth, snowy pines & glowing cabin in glass dome",
+      "location": "阿尔卑斯微缩",
+      "locationEn": "Alpine Miniature",
+      "category": "nature",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 2055229,
+      "thumbURL": "wallpapers/vol171_blender_alpine_diorama/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol171_blender_alpine_diorama/BlenderAlpineDiorama_Duo_5K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "柔光书桌晨景 · 吹制水晶玻璃罩内 18 棵手工积雪冷杉、石砌烟囱轻烟与冰封小池",
+          "descEn": "Sunlit studio morning over miniature snow-laden spruces, timber chalet & frozen pond",
+          "previewURL": "wallpapers/vol171_blender_alpine_diorama/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝静夜桌面 · 木屋多格暖窗、门廊小提灯与雪地小路灯亮起 2400K 治愈琥珀金光",
+          "descEn": "Quiet midnight desk lit by cozy 2400K amber chalet windows, porch lantern & trail lamps",
+          "previewURL": "wallpapers/vol171_blender_alpine_diorama/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol172_blender_lighthouse_diorama",
+      "vol": "Vol.172",
+      "title": "孤礁悬崖灯塔 · 海浪微缩生态箱",
+      "titleEn": "Coastal Lighthouse · Glass Diorama",
+      "subtitle": "零 AI 纯 3D 物理光追 · 半透明树脂海浪截面、红白石塔与旋转暖金灯塔光束",
+      "subtitleEn": "100% 3D Ray-Traced · Translucent resin ocean cutaway, lighthouse & golden beacon",
+      "location": "海岸微缩",
+      "locationEn": "Coastal Miniature",
+      "category": "coast",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1849160,
+      "thumbURL": "wallpapers/vol172_blender_lighthouse_diorama/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol172_blender_lighthouse_diorama/BlenderLighthouseDiorama_Duo_5K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晴朗海岸微缩模型 · 通透蓝绿树脂海面浪花、红白条纹石塔、红瓦小屋、木栈桥与小船",
+          "descEn": "Bright studio daylight through translucent turquoise resin waves, lighthouse & wooden jetty",
+          "previewURL": "wallpapers/vol172_blender_lighthouse_diorama/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "午夜静海桌面 · 菲涅尔灯塔射出两道柔和暖金光束，小屋暖窗与栈桥灯倒映深蓝海湾",
+          "descEn": "Midnight desk with twin golden Fresnel beacon beams, warm cottage & shimmering cove",
+          "previewURL": "wallpapers/vol172_blender_lighthouse_diorama/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol173_blender_kyoto_moss_diorama",
+      "vol": "Vol.173",
+      "title": "京都枯山水红枫 · 石灯笼生态箱",
+      "titleEn": "Kyoto Zen Garden · Glass Diorama",
+      "subtitle": "零 AI 纯 3D 物理光追 · 五千片独立红枫叶、雪见石灯笼、白砂枯山水与锦鲤镜池",
+      "subtitleEn": "100% 3D Ray-Traced · Crimson bonsai maple, carved stone lantern & raked gravel garden",
+      "location": "京都枯山水微缩",
+      "locationEn": "Kyoto Zen Miniature",
+      "category": "architecture",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 2759973,
+      "thumbURL": "wallpapers/vol173_blender_kyoto_moss_diorama/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol173_blender_kyoto_moss_diorama/BlenderKyotoMossDiorama_Duo_5K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "禅意晨光书桌 · 翠绿苔藓丘、立体白砂枯山水波纹、朱红木拱桥与漫树秋红枫叶",
+          "descEn": "Tranquil sunlit morning over crimson bonsai maple, emerald moss & raked white gravel",
+          "previewURL": "wallpapers/vol173_blender_kyoto_moss_diorama/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "静谧深蓝禅夜 · 镂空花岗岩雪见石灯笼透出 2300K 暖烛光，映暖红枫枝桠与镜池倒影",
+          "descEn": "Serene midnight zen desk illuminated by warm 2300K candlelight inside carved stone lantern",
+          "previewURL": "wallpapers/vol173_blender_kyoto_moss_diorama/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol179_ny_wuhan_bridge_fireworks",
+      "vol": "Vol.179",
+      "title": "武汉 · 长江大桥与黄鹤楼焰火",
+      "titleEn": "Wuhan · Yangtze Bridge & Yellow Crane Fireworks",
+      "subtitle": "万里长江第一桥与蛇山黄鹤楼 · 清澈冬晨与江城新年焰火双景",
+      "subtitleEn": "Double-deck Yangtze Bridge & Yellow Crane Tower · Winter morning & New Year fireworks",
+      "location": "武汉",
+      "locationEn": "Wuhan",
+      "category": "city",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 9437792,
+      "thumbURL": "wallpapers/vol179_ny_wuhan_bridge_fireworks/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol179_ny_wuhan_bridge_fireworks/NewYearWuhanBridge_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晴朗冬晨阳光洒满钢桁架大桥、金瓦黄鹤楼与大江货轮 · 浅色桌面大气通透",
+          "descEn": "Clear winter morning sunlight across steel truss bridge & golden Yellow Crane Tower · Light Mode",
+          "previewURL": "wallpapers/vol179_ny_wuhan_bridge_fireworks/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调江夜大桥亮灯，香槟金与暖红焰火腾空映红宽阔江面 · 深色模式节日氛围拉满",
+          "descEn": "Blue-hour Yangtze Bridge & Yellow Crane Tower under smoky gold-crimson fireworks · Dark Mode",
+          "previewURL": "wallpapers/vol179_ny_wuhan_bridge_fireworks/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol180_ny_shanghai_pudong_fireworks",
+      "vol": "Vol.180",
+      "title": "上海 · 陆家嘴浦江夜焰",
+      "titleEn": "Shanghai · Lujiazui Huangpu Fireworks",
+      "subtitle": "浦东天际线与宽阔黄浦江 · 冬日晴空与浦江新年焰火双景",
+      "subtitleEn": "Lujiazui skyline across Huangpu River · Crisp winter daylight & festive fireworks",
+      "location": "上海",
+      "locationEn": "Shanghai",
+      "category": "city",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 7799626,
+      "thumbURL": "wallpapers/vol180_ny_shanghai_pudong_fireworks/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol180_ny_shanghai_pudong_fireworks/NewYearShanghaiPudong_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "通透冬日蓝天下清晰利落的陆家嘴摩天楼群与浦江货轮 · 浅色外观清爽现代",
+          "descEn": "Crisp pale-blue winter morning over sunlit Lujiazui towers & Huangpu barges · Light Mode",
+          "previewURL": "wallpapers/vol180_ny_shanghai_pudong_fireworks/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝浦江夜色中香槟金焰火在天际线上方绽放，碎金倒影铺满江面 · 深色模式璀璨克制",
+          "descEn": "Smoky champagne-gold & crimson fireworks reflecting across dark Huangpu River · Dark Mode",
+          "previewURL": "wallpapers/vol180_ny_shanghai_pudong_fireworks/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol181_ny_reykjavik_aurora_fireworks",
+      "vol": "Vol.181",
+      "title": "雷克雅未克 · 极光与雪城跨年烟花",
+      "titleEn": "Reykjavík · Aurora & Snowy New Year",
+      "subtitle": "北极雪坡俯瞰海湾与埃斯亚雪山 · 极地正午晴雪与极光烟花夜双景",
+      "subtitleEn": "Snowy Icelandic rooftops & Mount Esja · Arctic winter noon & aurora NYE fireworks",
+      "location": "雷克雅未克",
+      "locationEn": "Reykjavík",
+      "category": "city",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 7796839,
+      "thumbURL": "wallpapers/vol181_ny_reykjavik_aurora_fireworks/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol181_ny_reykjavik_aurora_fireworks/NewYearReykjavikAurora_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "极地冬日正午清透冰蓝晴空与雪覆彩色尖顶小屋 · 浅色桌面纯净治愈",
+          "descEn": "Luminous Arctic winter noon sky, snow-dusted colorful roofs & sunlit Mount Esja · Light Mode",
+          "previewURL": "wallpapers/vol181_ny_reykjavik_aurora_fireworks/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "极夜天幕浮起翡翠色极光，整座雪城街区散点升起温暖跨年烟花 · 深色外观浪漫沉浸",
+          "descEn": "Emerald aurora ribbons & scattered neighborhood NYE fireworks over snowy town · Dark Mode",
+          "previewURL": "wallpapers/vol181_ny_reykjavik_aurora_fireworks/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol182_ny_sydney_harbour_fireworks",
+      "vol": "Vol.182",
+      "title": "悉尼 · 海港大桥跨年烟花",
+      "titleEn": "Sydney · Harbour Bridge New Year Fireworks",
+      "subtitle": "南半球盛夏海港与跨海钢拱桥 · 湛蓝晴港与大桥金色瀑布烟花双景",
+      "subtitleEn": "Harbour Bridge & waterfront sails · Sunny summer harbour & iconic NYE waterfall fireworks",
+      "location": "悉尼",
+      "locationEn": "Sydney",
+      "category": "city",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 7993124,
+      "thumbURL": "wallpapers/vol182_ny_sydney_harbour_fireworks/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol182_ny_sydney_harbour_fireworks/NewYearSydneyHarbour_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "南半球盛夏晴空与碧蓝海港，白帆游艇穿梭钢拱桥下 · 浅色桌面明快清澈",
+          "descEn": "Bright Australian summer sky, turquoise harbour ripples & sunlit bridge arch · Light Mode",
+          "previewURL": "wallpapers/vol182_ny_sydney_harbour_fireworks/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "午夜海港大桥倾泻金色瀑布烟花与满天金焰，海面游艇倒影闪烁 · 深色模式盛大辉煌",
+          "descEn": "Iconic golden waterfall fireworks cascading off Harbour Bridge over spectator boats · Dark Mode",
+          "previewURL": "wallpapers/vol182_ny_sydney_harbour_fireworks/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol174_space_saturn_rings_flyby",
+      "vol": "Vol.174",
+      "title": "深空探索舰 · 掠过土星冰环",
+      "titleEn": "Deep Space Vessel · Saturn Rings Flyby",
+      "subtitle": "离心重力探索舰与锋利土星冰环 · 轨道日照与土星本影双景",
+      "subtitleEn": "Centrifuge explorer & crisp Saturn ice rings · Sunlit flyby & eclipse shadow",
+      "location": "土星轨道",
+      "locationEn": "Saturn Orbit",
+      "category": "space",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 4380172,
+      "thumbURL": "wallpapers/vol174_space_saturn_rings_flyby/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol174_space_saturn_rings_flyby/SpaceSaturnRingsFlyby_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "真空日光斜照奶金色土星冰环与白色离心舱段 · 浅色桌面震撼清晰",
+          "descEn": "Grazing vacuum sunlight across pale-gold Saturn rings & white centrifuge hull · Light Mode",
+          "previewURL": "wallpapers/vol174_space_saturn_rings_flyby/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "飞船滑入土星本影背光银边，环形居住舱暖灯与航灯微亮 · 深色模式深邃沉浸",
+          "descEn": "Backlit eclipsed Saturn rim, shadowed slate rings & warm cabin portholes · Dark Mode",
+          "previewURL": "wallpapers/vol174_space_saturn_rings_flyby/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol175_space_orbital_cupola_earth",
+      "vol": "Vol.175",
+      "title": "轨道空间站 · 穹顶观景舱俯瞰地球",
+      "titleEn": "Orbital Station · Cupola Over Earth",
+      "subtitle": "多面体穹顶舷窗第一视角 · 白昼蔚蓝云海与夜面城市光网极光双景",
+      "subtitleEn": "Multi-pane orbital cupola · Sunlit blue Earth & nightside city webs with airglow",
+      "location": "近地轨道",
+      "locationEn": "Low Earth Orbit",
+      "category": "space",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 7233378,
+      "thumbURL": "wallpapers/vol175_space_orbital_cupola_earth/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol175_space_orbital_cupola_earth/SpaceOrbitalCupolaEarth_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "轨道阳面下的蔚蓝海洋、洁白云系与电蓝色大气边缘 · 浅色桌面通透开阔",
+          "descEn": "Orbital daylight sapphire oceans, sunlit clouds & electric-blue limb · Light Mode",
+          "previewURL": "wallpapers/vol175_space_orbital_cupola_earth/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "飞入地球夜面，海岸线亮起金色城市光网与翡翠色极光气辉 · 深色外观极度震撼",
+          "descEn": "Nightside golden coastline city networks & emerald atmospheric airglow · Dark Mode",
+          "previewURL": "wallpapers/vol175_space_orbital_cupola_earth/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol176_space_launchpad_silent_giant",
+      "vol": "Vol.176",
+      "title": "重型火箭 · 发射台静默巨兽",
+      "titleEn": "Heavy Rocket · Silent Launchpad Giant",
+      "subtitle": "不锈钢重型箭体与钢铁发射塔 · 晴朗海滨晨光与黎明探照灯液氧雾双景",
+      "subtitleEn": "Brushed stainless rocket on coastal pad · Morning sun & twilight searchlights",
+      "location": "滨海发射场",
+      "locationEn": "Coastal Launchpad",
+      "category": "space",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 6436364,
+      "thumbURL": "wallpapers/vol176_space_launchpad_silent_giant/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol176_space_launchpad_silent_giant/SpaceLaunchpadSilentGiant_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清澈海滨晴空下镜面不锈钢箭体与白色液氧排气 · 浅色外观利落硬核",
+          "descEn": "Crisp coastal morning sky, gleaming steel hull & sunlit LOX plumes · Light Mode",
+          "previewURL": "wallpapers/vol176_space_launchpad_silent_giant/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝黎明前双道巨型探照灯斜切夜空，照亮翻涌液氧白雾 · 深色桌面工业史诗",
+          "descEn": "Pre-dawn blue hour with twin searchlight beams cutting drifting LOX vapor · Dark Mode",
+          "previewURL": "wallpapers/vol176_space_launchpad_silent_giant/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol177_space_lunar_southpole_earthrise",
+      "vol": "Vol.177",
+      "title": "月球南极基地 · 陨石坑畔「地出」",
+      "titleEn": "Lunar South Pole · Base & Earthrise",
+      "subtitle": "哈苏胶片月尘陨石坑与登月基地 · 强光月昼与冷蓝地照暖灯月夜双景",
+      "subtitleEn": "Lunar crater ridge, lander & Earthrise · Sunlit regolith & warm-lit lunar night",
+      "location": "月球南极",
+      "locationEn": "Lunar South Pole",
+      "category": "space",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 7298658,
+      "thumbURL": "wallpapers/vol177_space_lunar_southpole_earthrise/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol177_space_lunar_southpole_earthrise/SpaceLunarSouthPoleEarthrise_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "真空强光下的银灰月尘、锐利陨石坑阴影与漆黑天幕半月地球 · 浅色桌面纯净孤绝",
+          "descEn": "Harsh sunlit grey regolith, crisp craters & radiant Earth in black sky · Light Mode",
+          "previewURL": "wallpapers/vol177_space_lunar_southpole_earthrise/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "冷蓝地照笼罩月夜，登月舱与金箔基地点亮暖琥珀工作灯与红信标 · 深色模式静谧治愈",
+          "descEn": "Cool blue Earthshine lunar night with warm amber base floodlights · Dark Mode",
+          "previewURL": "wallpapers/vol177_space_lunar_southpole_earthrise/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol178_space_orbital_rendezvous_docking",
+      "vol": "Vol.178",
+      "title": "近地轨道对接 · 太阳能翼与载人飞船",
+      "titleEn": "Orbital Rendezvous · Solar Wings & Capsule",
+      "subtitle": "铜金太阳能帆板与载人飞船冷气推进 · 轨道阳面与地影黄金灯网双景",
+      "subtitleEn": "Copper solar arrays & approaching crew capsule · Orbital day & nightside eclipse",
+      "location": "近地轨道",
+      "locationEn": "Low Earth Orbit",
+      "category": "space",
+      "mode": "appearance",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 6550748,
+      "thumbURL": "wallpapers/vol178_space_orbital_rendezvous_docking/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol178_space_orbital_rendezvous_docking/SpaceOrbitalRendezvousDocking_Duo_4K.heic",
+      "addedAt": "2026-12-26",
+      "assetVersion": 1,
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "强烈轨道日光打在铜金帆板、陶瓷防热瓦与下方蓝白地球 · 浅色桌面精密锐利",
+          "descEn": "Sunlit copper solar arrays, ceramic-tiled capsule & bright Earth curve · Light Mode",
+          "previewURL": "wallpapers/vol178_space_orbital_rendezvous_docking/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "驶入地球夜面，脚下大陆金色城市路网延展，飞船对接航灯微亮 · 深色模式高级克制",
+          "descEn": "Orbital eclipse silhouette over golden Earth city webs & subtle docking lights · Dark Mode",
+          "previewURL": "wallpapers/vol178_space_orbital_rendezvous_docking/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
     {
       "id": "vol158_highland_steam_station",
       "vol": "Vol.158",
@@ -11329,6 +11944,60 @@
     }
   ],
   "collections": [
+    {
+      "id": "new_year_2027",
+      "title": "2027 新年限定",
+      "titleEn": "New Year 2027",
+      "emoji": "🎆",
+      "icon": "sparkles",
+      "accentHex": "#F0B66B",
+      "wallpaperIds": [
+        "vol179_ny_wuhan_bridge_fireworks",
+        "vol180_ny_shanghai_pudong_fireworks",
+        "vol181_ny_reykjavik_aurora_fireworks",
+        "vol182_ny_sydney_harbour_fireworks"
+      ],
+      "startsAt": "2026-12-26",
+      "expiresAt": "2027-02-20"
+    },
+    {
+      "id": "blender_3d_raytrace_2026",
+      "title": "3D 物理光追",
+      "titleEn": "3D Ray-Traced",
+      "emoji": "🧊",
+      "icon": "cube",
+      "accentHex": "#6EE7D8",
+      "wallpaperIds": [
+        "vol168_blender_tourbillon_macro",
+        "vol169_blender_cinema_lens_macro",
+        "vol170_blender_turntable_tube_macro",
+        "vol171_blender_alpine_diorama",
+        "vol172_blender_lighthouse_diorama",
+        "vol173_blender_kyoto_moss_diorama"
+      ],
+      "startsAt": "2026-12-26",
+      "expiresAt": "2027-06-01"
+    },
+    {
+      "id": "deep_space_2026",
+      "title": "深空与航天",
+      "titleEn": "Deep Space",
+      "emoji": "🚀",
+      "icon": "sparkles",
+      "accentHex": "#6AA9FF",
+      "wallpaperIds": [
+        "vol174_space_saturn_rings_flyby",
+        "vol175_space_orbital_cupola_earth",
+        "vol176_space_launchpad_silent_giant",
+        "vol177_space_lunar_southpole_earthrise",
+        "vol178_space_orbital_rendezvous_docking",
+        "vol137_heavy_rocket_engines",
+        "vol138_heavy_rocket_liftoff",
+        "vol140_spacecraft_reentry_plasma"
+      ],
+      "startsAt": "2026-12-26",
+      "expiresAt": "2027-12-31"
+    },
     {
       "id": "highland_academia_2026",
       "title": "高地学院",
