@@ -989,9 +989,9 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" type="image/svg+xml" href="${rootRel}favicon.svg?v=2" />
-    <link rel="icon" type="image/png" sizes="32x32" href="${rootRel}favicon-32.png?v=2" />
-    <link rel="apple-touch-icon" sizes="180x180" href="${rootRel}apple-touch-icon.png?v=2" />
+    <link rel="icon" type="image/svg+xml" href="${rootRel}favicon.svg?v=4" />
+    <link rel="icon" type="image/png" sizes="32x32" href="${rootRel}favicon-32.png?v=4" />
+    <link rel="apple-touch-icon" sizes="180x180" href="${rootRel}apple-touch-icon.png?v=4" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script defer src="/track.js?v=3" data-app="4kbz"></script>
@@ -1000,7 +1000,7 @@ function renderWallpaperDetailPage({ wp, index, allWallpapers, lang, appVersion,
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="${isEn ? enHomeHref : homeHref}">
-          <img src="${rootRel}favicon.svg?v=2" alt="4KBZ" width="20" height="20" />
+          <img src="${rootRel}favicon.svg?v=4" alt="4KBZ" width="20" height="20" />
           <span>4KBZ ${isEn ? '' : '壁纸研究所'}</span>
         </a>
         <nav class="topnav" aria-label="Primary">
@@ -1285,9 +1285,9 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=4" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=4" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=4" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script defer src="/track.js?v=3" data-app="4kbz"></script>
@@ -1296,7 +1296,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="./">
-          <img src="./favicon.svg?v=2" alt="4KBZ" width="20" height="20" />
+          <img src="./favicon.svg?v=4" alt="4KBZ" width="20" height="20" />
           <span>4KBZ 壁纸研究所</span>
         </a>
         <nav class="topnav" aria-label="Primary">
@@ -1500,9 +1500,9 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
     <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(heroImg)}" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=4" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=4" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=4" />
     <style>${sharedEditorialCss()}</style>
     ${renderJsonLdScript(jsonLd)}
     <script defer src="/track.js?v=3" data-app="4kbz"></script>
@@ -1511,7 +1511,7 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="./">
-          <img src="./favicon.svg?v=2" alt="4KBZ" width="20" height="20" />
+          <img src="./favicon.svg?v=4" alt="4KBZ" width="20" height="20" />
           <span>4KBZ 壁纸研究所</span>
         </a>
         <nav class="topnav" aria-label="Primary">
