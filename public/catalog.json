@@ -1,16 +1,16 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-26T12:08:04Z",
+  "updatedAt": "2026-12-30T00:40:49Z",
   "baseURL": "https://4kbz-cdn.shijialab.cn/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
   "latestAppVersion": "2.0.1",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
-    "vol168_blender_tourbillon_macro",
-    "vol180_ny_shanghai_pudong_fireworks",
-    "vol175_space_orbital_cupola_earth",
-    "vol171_blender_alpine_diorama",
-    "vol160_highland_steam_viaduct"
+    "vol189_blender_flip_clock_macro",
+    "vol190_blender_reel_to_reel_macro",
+    "vol188_blender_mech_keyboard_macro",
+    "vol184_london_raindrop_bokeh",
+    "vol168_blender_tourbillon_macro"
   ],
   "rollouts": {
     "updateRollout": {
@@ -34,6 +34,326 @@
     }
   },
   "wallpapers": [
+    {
+      "id": "vol190_blender_reel_to_reel_macro",
+      "vol": "Vol.190",
+      "title": "开盘磁带机金属卷盘 · 微距光追",
+      "titleEn": "Studio Reel-to-Reel Deck · Macro",
+      "subtitle": "零 AI 纯 3D 物理光追 · 10.5 寸三孔拉丝铝卷盘、磁头桥与祖母绿微光",
+      "subtitleEn": "100% 3D Ray-Traced · Brushed 10.5-inch NAB aluminum reel, headblock & emerald PLAY glow",
+      "location": "精密声学微距",
+      "locationEn": "Macro Hi-Fi",
+      "mode": "appearance",
+      "category": "architecture",
+      "addedAt": "2026-12-30",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1939371,
+      "thumbURL": "wallpapers/vol190_blender_reel_to_reel_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol190_blender_reel_to_reel_macro/BlenderReelToReelMacro_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "喷砂银铝机身与拉丝三孔金属卷盘 · 晨光清透精密质感",
+          "descEn": "Satin silver deck plate & concentric brushed aluminum NAB reels · Crisp Light Mode",
+          "previewURL": "wallpapers/vol190_blender_reel_to_reel_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "黑化阳极金属卷盘与祖母绿 PLAY 微光倒影 · 深夜母带监听氛围",
+          "descEn": "Obsidian-anodized reels with emerald PLAY rim glint & warm counter glow · Dark Mode",
+          "previewURL": "wallpapers/vol190_blender_reel_to_reel_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol189_blender_flip_clock_macro",
+      "vol": "Vol.189",
+      "title": "机械翻页钟 2026→2027 · 微距",
+      "titleEn": "Split-Flap Clock 2027 · Macro",
+      "subtitle": "零 AI 纯 3D 物理光追 · 阳极铝机身、黄铜齿轮与跨年翻页下落瞬间",
+      "subtitleEn": "100% 3D Ray-Traced · Anodized aluminum housing, brass gears & mid-flip 2026 to 2027 drop",
+      "location": "精密工业微距",
+      "locationEn": "Macro Industrial",
+      "mode": "appearance",
+      "category": "architecture",
+      "addedAt": "2026-12-30",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1399437,
+      "thumbURL": "wallpapers/vol189_blender_flip_clock_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol189_blender_flip_clock_macro/BlenderFlipClockMacro_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "微喷砂银铝机身与哑光炭灰翻页叶片 · 极简克制白昼桌搭",
+          "descEn": "Bead-blasted silver aluminum chassis & matte split-flap leaves · Clean Light Mode",
+          "previewURL": "wallpapers/vol189_blender_flip_clock_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "哑光黑铝机身与 2500K 顶灯暖光拂过翻落的 7 · 深夜跨年仪式感",
+          "descEn": "Stealth matte-black case with warm 2500K top micro-bulbs across the falling 7 · Dark Mode",
+          "previewURL": "wallpapers/vol189_blender_flip_clock_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol188_blender_mech_keyboard_macro",
+      "vol": "Vol.188",
+      "title": "客制化半透机械键盘 · 微距光追",
+      "titleEn": "Custom Mechanical Keyboard · Macro",
+      "subtitle": "零 AI 纯 3D 物理光追 · 裸露青金轴体、右侧大留白与散落空心键帽",
+      "subtitleEn": "100% 3D Ray-Traced · Exposed gold-spring switches, calm right space & popped hollow keycaps",
+      "location": "精密外设微距",
+      "locationEn": "Macro Craft",
+      "mode": "appearance",
+      "category": "architecture",
+      "addedAt": "2026-12-30",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1458026,
+      "thumbURL": "wallpapers/vol188_blender_mech_keyboard_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol188_blender_mech_keyboard_macro/BlenderMechKeyboardMacro_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "暖石白哑光 PBT 键帽、喷砂铝壳与散落桌面的空心十字键帽",
+          "descEn": "Warm alabaster matte PBT, bead-blasted aluminum & popped MX keycaps on desk · Light Mode",
+          "previewURL": "wallpapers/vol188_blender_mech_keyboard_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "烟熏半透 PC 键帽透出暖金微光 · 暗夜极客桌搭与右侧图标留白",
+          "descEn": "Smoked frosted PC keycaps with warm golden underglow & calm icon zone · Dark Mode",
+          "previewURL": "wallpapers/vol188_blender_mech_keyboard_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol187_blender_espresso_gauge_macro",
+      "vol": "Vol.187",
+      "title": "意式拉杆咖啡机双压力表 · 微距",
+      "titleEn": "Lever Espresso Dual Gauges · Macro",
+      "subtitle": "零 AI 纯 3D 物理光追 · 9 BAR 萃取表、拉丝不锈钢与北美黑胡桃木拉杆",
+      "subtitleEn": "100% 3D Ray-Traced · Dual 9 BAR analog gauges, brushed steel & turned walnut lever",
+      "location": "精密器物微距",
+      "locationEn": "Macro Craft",
+      "mode": "appearance",
+      "category": "architecture",
+      "addedAt": "2026-12-30",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1875608,
+      "thumbURL": "wallpapers/vol187_blender_espresso_gauge_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol187_blender_espresso_gauge_macro/BlenderEspressoGaugeMacro_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "水平拉丝不锈钢面板、丝印奶油双表盘与胡桃木旋钮拉杆",
+          "descEn": "Brushed stainless steel fascia, flat silkscreen gauges & walnut handle · Light Mode",
+          "previewURL": "wallpapers/vol187_blender_espresso_gauge_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深枪灰拉丝金属与 2600K 暖光背照压力表 · 深夜咖啡吧台氛围",
+          "descEn": "Dark brushed gunmetal with glowing amber backlit gauges & pilot jewel · Dark Mode",
+          "previewURL": "wallpapers/vol187_blender_espresso_gauge_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol186_blender_rangefinder_macro",
+      "vol": "Vol.186",
+      "title": "极简几何旁轴相机顶盖 · 微距",
+      "titleEn": "Minimalist Rangefinder Top · Macro",
+      "subtitle": "零 AI 纯 3D 物理光追 · 144 道竖纹快门盘、双光学窗与暗夜黑漆露铜",
+      "subtitleEn": "100% 3D Ray-Traced · 144-flute shutter dial, optical windows & black-lacquer brassing",
+      "location": "精密光学微距",
+      "locationEn": "Macro Optics",
+      "mode": "appearance",
+      "category": "architecture",
+      "addedAt": "2026-12-30",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 2548104,
+      "thumbURL": "wallpapers/vol186_blender_rangefinder_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol186_blender_rangefinder_macro/BlenderRangefinderMacro_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "微喷砂钛银机顶、精密热靴与浅景深柔和画廊白灰背景",
+          "descEn": "Satin bead-blasted silver titanium top plate & shallow macro bokeh · Light Mode",
+          "previewURL": "wallpapers/vol186_blender_rangefinder_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深黑烤漆边缘微露温润古铜光泽 + 微光琥珀计数器 · 暗夜发烧美学",
+          "descEn": "Satin black lacquer with subtle warm brassing & glowing amber counter · Dark Mode",
+          "previewURL": "wallpapers/vol186_blender_rangefinder_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol185_blender_hifi_vu_macro",
+      "vol": "Vol.185",
+      "title": "复古 Hi-Fi 双 VU 电平表 · 微距",
+      "titleEn": "Vintage Hi-Fi Dual VU Meters · Macro",
+      "subtitle": "零 AI 纯 3D 物理光追 · 水平拉丝铝面板、镀铬拨杆与暖琥珀背光表盘",
+      "subtitleEn": "100% 3D Ray-Traced · Brushed aluminum faceplate, chrome toggles & warm amber VU meters",
+      "location": "精密声学微距",
+      "locationEn": "Macro Hi-Fi",
+      "mode": "appearance",
+      "category": "architecture",
+      "addedAt": "2026-12-30",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1496678,
+      "thumbURL": "wallpapers/vol185_blender_hifi_vu_macro/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol185_blender_hifi_vu_macro/BlenderHiFiVUMacro_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "拉丝银铝面板、纯平丝印指针表盘与未点亮的烟熏琥珀电源灯",
+          "descEn": "Horizontal brushed silver aluminum, silkscreen VU scales & smoked pilot jewel · Light Mode",
+          "previewURL": "wallpapers/vol185_blender_hifi_vu_macro/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "黑化金属面板与双 VU 表暖琥珀白炽光点亮 · 深夜听歌绝配",
+          "descEn": "Dark anodized panel with twin warm incandescent VU meters & lit amber jewel · Dark Mode",
+          "previewURL": "wallpapers/vol185_blender_hifi_vu_macro/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol184_london_raindrop_bokeh",
+      "vol": "Vol.184",
+      "title": "伦敦 · 细雨玻璃光斑",
+      "titleEn": "London · Raindrop Glass Bokeh",
+      "subtitle": "物理 3D 亲水雨滴折射 · 焦点锁在窗玻璃水珠，窗外大本钟化作奶油光斑",
+      "subtitleEn": "Physical 3D glass raindrops · Tack-sharp foreground water droplets over creamy Big Ben bokeh",
+      "location": "伦敦",
+      "locationEn": "London",
+      "mode": "appearance",
+      "category": "city",
+      "addedAt": "2026-12-30",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1782393,
+      "thumbURL": "wallpapers/vol184_london_raindrop_bokeh/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol184_london_raindrop_bokeh/LondonRaindropBokeh_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "阴雨午后通透背光水珠与朦胧雾气泰晤士河轮廓 · 护眼清雅",
+          "descEn": "Translucent daytime raindrops clinging to glass over misty London silhouette · Light Mode",
+          "previewURL": "wallpapers/vol184_london_raindrop_bokeh/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "蓝调雨夜锐利水珠折射与威斯敏斯特桥暖金圆形焦外光斑",
+          "descEn": "Crisp blue-hour water droplets over creamy golden Westminster Bridge bokeh · Dark Mode",
+          "previewURL": "wallpapers/vol184_london_raindrop_bokeh/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol183_london_rainy_street",
+      "vol": "Vol.183",
+      "title": "伦敦 · 细雨石板街与红巴士",
+      "titleEn": "London · Rainy Street & Red Bus",
+      "subtitle": "英伦街景 · 湿润石板路水洼倒影、经典红色双层巴士与暖灯昼夜",
+      "subtitleEn": "Rainy Metropolis · Wet cobblestone puddle reflections, red double-decker bus & warm lamps",
+      "location": "伦敦",
+      "locationEn": "London",
+      "mode": "appearance",
+      "category": "city",
+      "addedAt": "2026-12-30",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 4664185,
+      "thumbURL": "wallpapers/vol183_london_rainy_street/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol183_london_rainy_street/LondonRainyStreet_Dynamic.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "细雨初霁的伦敦历史石板街与经典红巴士 · 清润通透",
+          "descEn": "Overcast rainy London stone street & classic red bus · Calm Light Mode",
+          "previewURL": "wallpapers/vol183_london_rainy_street/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "雨夜暖琥珀街灯与水洼倒映的红巴士尾灯 · 电影感深色桌面",
+          "descEn": "Rainy London night with warm streetlamps & crimson puddle reflections · Dark Mode",
+          "previewURL": "wallpapers/vol183_london_rainy_street/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
     {
       "id": "vol168_blender_tourbillon_macro",
       "vol": "Vol.168",
@@ -11952,6 +12272,7 @@
       "icon": "sparkles",
       "accentHex": "#F0B66B",
       "wallpaperIds": [
+        "vol189_blender_flip_clock_macro",
         "vol179_ny_wuhan_bridge_fireworks",
         "vol180_ny_shanghai_pudong_fireworks",
         "vol181_ny_reykjavik_aurora_fireworks",
@@ -11968,6 +12289,12 @@
       "icon": "cube",
       "accentHex": "#6EE7D8",
       "wallpaperIds": [
+        "vol189_blender_flip_clock_macro",
+        "vol190_blender_reel_to_reel_macro",
+        "vol188_blender_mech_keyboard_macro",
+        "vol187_blender_espresso_gauge_macro",
+        "vol186_blender_rangefinder_macro",
+        "vol185_blender_hifi_vu_macro",
         "vol168_blender_tourbillon_macro",
         "vol169_blender_cinema_lens_macro",
         "vol170_blender_turntable_tube_macro",
