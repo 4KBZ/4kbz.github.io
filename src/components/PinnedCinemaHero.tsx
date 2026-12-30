@@ -312,7 +312,7 @@ export function PinnedCinemaHero({
             <button
               type="button"
               onClick={onCopyLink}
-              className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-6 py-3.5 text-[14.5px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:bg-[#0077ed] sm:w-auto"
+              className="btn-shine inline-flex w-full max-w-[340px] items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#0071e3] px-6 py-3.5 text-[14.5px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:bg-[#0077ed] sm:w-auto sm:max-w-none"
             >
               <Copy className="h-4 w-4 shrink-0" />
               {t('复制官网链接，去 Mac 下载', 'Copy Link to Download on Mac')}
@@ -322,7 +322,7 @@ export function PinnedCinemaHero({
               <button
                 type="button"
                 onClick={onCopyLink}
-                className="btn-shine inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
+                className="btn-shine inline-flex w-full max-w-[340px] items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto sm:max-w-none"
               >
                 <Copy className="h-4 w-4 shrink-0" />
                 {t('复制网址，留给 Mac 打开', 'Copy Link for Your Mac')}
@@ -332,7 +332,7 @@ export function PinnedCinemaHero({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={onNonMacSocial}
-                className="inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:text-[15px]"
+                className="inline-flex w-full max-w-[340px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:max-w-none sm:text-[15px]"
               >
                 <span>{t('去小红书看 4K 预览图', 'Follow @4kbzapp on X')}</span>
                 <ArrowUpRight className="h-4 w-4 shrink-0 opacity-80" />
@@ -343,11 +343,11 @@ export function PinnedCinemaHero({
               href={DMG_URL}
               download={DMG_FILENAME}
               onClick={() => trackEvent('web_download_dmg', { section: 'hero' })}
-              className="btn-shine inline-flex w-full max-w-[320px] items-center justify-center gap-2 rounded-full bg-[#0071e3] px-7 py-3.5 text-[15px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto"
+              className="btn-shine inline-flex w-full max-w-[380px] items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#0071e3] px-6 py-3.5 text-[14.5px] font-medium text-white shadow-[0_12px_34px_rgba(0,113,227,0.48)] transition hover:-translate-y-0.5 hover:bg-[#0077ed] sm:w-auto sm:max-w-none sm:px-7 sm:text-[15px]"
             >
               <Download className="h-4 w-4 shrink-0" />
               <span>{t('免费下载 macOS 版 (.dmg)', 'Download for macOS (.dmg)')}</span>
-              <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-semibold tracking-normal text-white">
+              <span className="shrink-0 rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-semibold tracking-normal text-white">
                 {t('推荐', 'Recommended')}
               </span>
             </a>
@@ -355,7 +355,7 @@ export function PinnedCinemaHero({
           {!isNonMacDesktop && (
             <a
               href="#curtain"
-              className="inline-flex w-full max-w-[300px] items-center justify-center gap-2 rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:text-[15px]"
+              className="inline-flex w-full max-w-[340px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-white/25 bg-black/35 px-6 py-3.5 text-[14.5px] font-medium text-white backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-white/45 hover:bg-white/10 sm:w-auto sm:max-w-none sm:text-[15px]"
             >
               {t('拉帘对比昼夜光影', 'Compare Day & Night')}
             </a>
