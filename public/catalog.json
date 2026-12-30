@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30T00:40:49Z",
+  "updatedAt": "2026-12-30T13:06:53Z",
   "baseURL": "https://4kbz-cdn.shijialab.cn/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
   "latestAppVersion": "2.0.1",
@@ -88,9 +88,9 @@
       "addedAt": "2026-12-30",
       "heroIndex": 1,
       "stageCount": 2,
-      "fileSizeBytes": 1399437,
-      "thumbURL": "wallpapers/vol189_blender_flip_clock_macro/thumb.jpg?v=1200_v1",
-      "heicURL": "wallpapers/vol189_blender_flip_clock_macro/BlenderFlipClockMacro_Duo_5K.heic",
+      "fileSizeBytes": 1649244,
+      "thumbURL": "wallpapers/vol189_blender_flip_clock_macro/thumb.jpg?v=1200_v2",
+      "heicURL": "wallpapers/vol189_blender_flip_clock_macro/BlenderFlipClockMacro_Duo_5K.heic?v=2",
       "stages": [
         {
           "index": 0,
@@ -100,7 +100,7 @@
           "labelEn": "Light Mode",
           "desc": "微喷砂银铝机身与哑光炭灰翻页叶片 · 极简克制白昼桌搭",
           "descEn": "Bead-blasted silver aluminum chassis & matte split-flap leaves · Clean Light Mode",
-          "previewURL": "wallpapers/vol189_blender_flip_clock_macro/preview_1.jpg?v=2560_v1"
+          "previewURL": "wallpapers/vol189_blender_flip_clock_macro/preview_1.jpg?v=2560_v2"
         },
         {
           "index": 1,
@@ -110,9 +110,10 @@
           "labelEn": "Dark Mode",
           "desc": "哑光黑铝机身与 2500K 顶灯暖光拂过翻落的 7 · 深夜跨年仪式感",
           "descEn": "Stealth matte-black case with warm 2500K top micro-bulbs across the falling 7 · Dark Mode",
-          "previewURL": "wallpapers/vol189_blender_flip_clock_macro/preview_2.jpg?v=2560_v1"
+          "previewURL": "wallpapers/vol189_blender_flip_clock_macro/preview_2.jpg?v=2560_v2"
         }
-      ]
+      ],
+      "assetVersion": 2
     },
     {
       "id": "vol188_blender_mech_keyboard_macro",
