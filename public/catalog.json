@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-31T00:56:31Z",
   "baseURL": "https://4kbz-cdn.shijialab.cn/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
-  "latestAppVersion": "2.0.1",
+  "latestAppVersion": "2.1.0",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
     "vol191_snowy_train_window_bokeh",
