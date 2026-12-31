@@ -1,8 +1,7 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Lenis from 'lenis'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { motion } from 'framer-motion'
 import { ArrowUpRight, Copy, Download, Globe, Plus } from 'lucide-react'
 import {
   APP_VERSION,
@@ -26,9 +25,16 @@ import { trackEvent } from './analytics'
 import { AppleLogoIcon } from './components/AppleLogoIcon'
 import { AuroraShaderCanvas } from './components/AuroraShaderCanvas'
 import { PinnedCinemaHero } from './components/PinnedCinemaHero'
-import { DayNightCurtain } from './components/DayNightCurtain'
-import { BentoShowcase } from './components/BentoShowcase'
-import { WallpaperGallery } from './components/WallpaperGallery'
+
+const DayNightCurtain = lazy(() =>
+  import('./components/DayNightCurtain').then((m) => ({ default: m.DayNightCurtain }))
+)
+const BentoShowcase = lazy(() =>
+  import('./components/BentoShowcase').then((m) => ({ default: m.BentoShowcase }))
+)
+const WallpaperGallery = lazy(() =>
+  import('./components/WallpaperGallery').then((m) => ({ default: m.WallpaperGallery }))
+)
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -371,22 +377,28 @@ export function App() {
         />
 
         {/* 2. Interactive Day-to-Night Spatial Curtain Compare */}
-        <DayNightCurtain wallpapers={wallpapers} />
+        <Suspense fallback={<div id="curtain" className="min-h-[60vh] bg-black" />}>
+          <DayNightCurtain wallpapers={wallpapers} />
+        </Suspense>
 
         {/* 3. Apple 3D Tilt Spotlight Bento Grid */}
-        <BentoShowcase />
+        <Suspense fallback={<div id="overview" className="min-h-[60vh] bg-black" />}>
+          <BentoShowcase />
+        </Suspense>
 
         {/* 4. Dual-Track Parallax Marquee + Curated Hover-Daylight Gallery + Cinema Lightbox */}
-        <WallpaperGallery
-          wallpapers={wallpapers}
-          totalCount={totalCount}
-          onSelectForStage={setActiveWp}
-          isMobile={isMobile}
-          nonMacDesktopOs={nonMacDesktopOs}
-          onCopyLink={() => copyPageLink('lightbox')}
-          onNonMacDmgAnyway={(wallpaperId) => trackNonMacDmgAnyway('lightbox', wallpaperId)}
-          onCopyXhsId={() => copyXhsId('gallery')}
-        />
+        <Suspense fallback={<div id="gallery" className="min-h-[80vh] bg-black" />}>
+          <WallpaperGallery
+            wallpapers={wallpapers}
+            totalCount={totalCount}
+            onSelectForStage={setActiveWp}
+            isMobile={isMobile}
+            nonMacDesktopOs={nonMacDesktopOs}
+            onCopyLink={() => copyPageLink('lightbox')}
+            onNonMacDmgAnyway={(wallpaperId) => trackNonMacDmgAnyway('lightbox', wallpaperId)}
+            onCopyXhsId={() => copyXhsId('gallery')}
+          />
+        </Suspense>
 
         {/* 5. Minimalist FAQ */}
         <section id="faq" className="relative z-10 border-t border-white/[0.06] py-24 sm:py-28">
@@ -457,13 +469,7 @@ export function App() {
         {/* 6. Closing CTA */}
         <section className="relative z-10 overflow-hidden border-t border-white/[0.06] py-28 text-center sm:py-36">
           <div className="pointer-events-none absolute -bottom-32 left-1/2 h-[340px] w-[720px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse,rgba(0,113,227,0.28),rgba(139,126,248,0.14)_45%,transparent_72%)] blur-3xl" />
-          <motion.div
-            initial={{ opacity: 0, y: 28 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-            className="relative mx-auto max-w-[820px] px-5"
-          >
+          <div className="relative mx-auto max-w-[820px] px-5">
             <h2 className="text-aurora mb-4 text-[34px] font-bold leading-[1.08] tracking-[-0.03em] sm:text-[54px]">
               {isEn ? (
                 <>
@@ -598,7 +604,7 @@ export function App() {
                 </a>
               </p>
             )}
-          </motion.div>
+          </div>
         </section>
       </main>
 

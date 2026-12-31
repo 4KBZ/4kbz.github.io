@@ -458,6 +458,17 @@ export function PinnedCinemaHero({
               isolation: 'isolate'
             }}
           >
+            {/* Instant lightweight thumbnail backdrop (~145KB, preloaded in <head>) so zero black screen while 2560px preview loads */}
+            {activeWallpaper?.thumbURL && !firstFrameLoaded && (
+              <img
+                src={activeWallpaper.thumbURL}
+                alt=""
+                aria-hidden="true"
+                fetchPriority="high"
+                decoding="sync"
+                className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+              />
+            )}
             {/* Primary hero stage loads first with high priority; remaining 4 stages mount once warmed */}
             {stages.map((st, idx) => {
               if (!allStagesReady && idx !== activeIntIdx) return null
@@ -474,9 +485,9 @@ export function PinnedCinemaHero({
                   onLoad={idx === activeIntIdx ? () => setFirstFrameLoaded(true) : undefined}
                   className="pointer-events-none absolute inset-0 h-full w-full object-cover will-change-[opacity,transform]"
                   style={{
-                    opacity,
+                    opacity: idx === activeIntIdx && !firstFrameLoaded ? 0 : opacity,
                     transform: `scale(${1.0 + (1 - opacity) * 0.025})`,
-                    transition: manualStage !== null || solarPhase === null ? 'opacity 0.85s ease' : 'none'
+                    transition: manualStage !== null || solarPhase === null ? 'opacity 0.55s ease' : 'none'
                   }}
                 />
               )

@@ -403,8 +403,20 @@ function buildHomeStaticRootHtml({ catalog, showcaseWallpapers, lang, appVersion
   const prefix = isEn ? '../' : './'
   const wpPrefix = './wallpapers/'
 
+  const heroThumbUrl = list[0]?.absThumbURL || list[0]?.stages?.[0]?.absPreviewURL || ''
+
   if (isEn) {
     return `
+      <div id="instant-hero-shell" aria-hidden="true">
+        ${heroThumbUrl ? `<img class="ih-bg" src="${escapeHtml(heroThumbUrl)}" alt="" fetchpriority="high" decoding="sync" />` : ''}
+        <div class="ih-scrim"></div>
+        <div class="ih-inner">
+          <div class="ih-pill">4KBZ Wallpaper Lab · Native 4K Dynamic Wallpapers for Mac</div>
+          <div class="ih-title">Your Mac Desktop,<br />Alive with Time.</div>
+          <p class="ih-sub">Free 4K solar-dynamic wallpapers crafted for MacBook Retina &amp; 5K displays.<br />Just 6.1 MB — keeps shifting from dawn to midnight even after you quit.</p>
+          <a class="ih-cta" href="${escapeHtml(dmgUrl)}">Download for macOS (.dmg)</a>
+        </div>
+      </div>
       <div id="seo-fallback" class="mx-auto max-w-[1200px] px-6 py-16 text-[#f5f5f7]">
         <header class="mb-12">
           <p class="text-sm font-medium text-sky-400">4KBZ Wallpaper Lab · Native macOS App v${escapeHtml(appVersion)}</p>
@@ -441,6 +453,16 @@ function buildHomeStaticRootHtml({ catalog, showcaseWallpapers, lang, appVersion
   }
 
   return `
+    <div id="instant-hero-shell" aria-hidden="true">
+      ${heroThumbUrl ? `<img class="ih-bg" src="${escapeHtml(heroThumbUrl)}" alt="" fetchpriority="high" decoding="sync" />` : ''}
+      <div class="ih-scrim"></div>
+      <div class="ih-inner">
+        <div class="ih-pill">4KBZ 壁纸研究所 · Mac 原生 4K 动态壁纸软件</div>
+        <div class="ih-title">你的桌面，<br />从此有昼夜。</div>
+        <p class="ih-sub">专为 Mac Retina 与 5K 屏幕打造的免费 4K 超清昼夜动态壁纸。<br />轻至 6.1 MB，退出 App 依然随日升月落自然流转。</p>
+        <a class="ih-cta" href="${escapeHtml(dmgUrl)}">免费下载 macOS 版 (.dmg)</a>
+      </div>
+    </div>
     <div id="seo-fallback" class="mx-auto max-w-[1200px] px-6 py-16 text-[#f5f5f7]">
       <header class="mb-12">
         <p class="text-sm font-medium text-sky-400">4KBZ 壁纸研究所 · 纯原生 macOS 客户端 v${escapeHtml(appVersion)}</p>
@@ -1818,8 +1840,8 @@ function main() {
     totalCount: catalog.wallpapers.length,
     wallpapers: bootItems
   }).replace(/</g, '\\u003c')}</script>`
-  const firstHeroPreviewUrl =
-    showcaseWallpapers[0]?.stages?.[0]?.absPreviewURL || showcaseWallpapers[0]?.absThumbURL || ''
+  const firstHeroThumbUrl =
+    showcaseWallpapers[0]?.absThumbURL || showcaseWallpapers[0]?.stages?.[0]?.absPreviewURL || ''
 
   const rawIndexHtml = fs.readFileSync(distIndexPath, 'utf8')
   // Hoist Vite-injected stylesheet / modulepreload / module script tags above the JSON-LD
@@ -1828,7 +1850,12 @@ function main() {
   const strippedHtml = rawIndexHtml.replace(
     /^[ \t]*(?:<link\s+rel="(?:stylesheet|modulepreload)"[^>]*>|<script\s+type="module"[^>]*><\/script>)[ \t]*\r?\n?/gm,
     (m) => {
-      viteAssetLines.push(m.trim())
+      const trimmed = m.trim()
+      // Keep lazy framer-motion chunk out of initial modulepreload so first paint gets 100% bandwidth
+      if (trimmed.includes('rel="modulepreload"') && trimmed.includes('/framer-')) {
+        return ''
+      }
+      viteAssetLines.push(trimmed)
       return ''
     }
   )
@@ -1837,8 +1864,8 @@ function main() {
     const rank = (s) => (s.includes('rel="stylesheet"') ? 0 : s.includes('rel="modulepreload"') ? 1 : 2)
     return rank(a) - rank(b)
   })
-  if (firstHeroPreviewUrl) {
-    const preloadHeroLine = `<link rel="preload" as="image" href="${escapeHtml(firstHeroPreviewUrl)}" fetchpriority="high" />`
+  if (firstHeroThumbUrl) {
+    const preloadHeroLine = `<link rel="preload" as="image" href="${escapeHtml(firstHeroThumbUrl)}" fetchpriority="high" />`
     const cssIdx = viteAssetLines.findIndex((l) => l.includes('rel="stylesheet"'))
     viteAssetLines.splice(cssIdx >= 0 ? cssIdx + 1 : 0, 0, preloadHeroLine)
   }

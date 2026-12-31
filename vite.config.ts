@@ -1,9 +1,22 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-export default defineConfig({
+const ASSET_CDN_ORIGIN = 'https://4kbz-cdn.shijialab.cn/4kbz-web/'
+
+export default defineConfig(({ command }) => ({
   base: './',
   plugins: [react()],
+  experimental:
+    command === 'build'
+      ? {
+          renderBuiltUrl(filename, { hostType }) {
+            if (filename.startsWith('assets/') && (hostType === 'html' || hostType === 'js' || hostType === 'css')) {
+              return ASSET_CDN_ORIGIN + filename
+            }
+            return { relative: true }
+          }
+        }
+      : undefined,
   build: {
     outDir: 'dist',
     emptyOutDir: true,
@@ -11,10 +24,11 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks: {
-          motion: ['gsap', 'lenis', 'framer-motion'],
-          vendor: ['react', 'react-dom']
+          vendor: ['react', 'react-dom'],
+          scroll: ['gsap', 'lenis'],
+          framer: ['framer-motion']
         }
       }
     }
   }
-})
+}))
