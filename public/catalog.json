@@ -1,16 +1,16 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30T13:06:53Z",
+  "updatedAt": "2026-12-31T00:56:31Z",
   "baseURL": "https://4kbz-cdn.shijialab.cn/4kbz/",
   "downloadEndpoint": "https://cloudbase-sh-d1gv5ic4p909e0a3c.service.tcloudbase.com/4kbz-api/wallpaper-url",
   "latestAppVersion": "2.0.1",
   "downloadPageURL": "https://4kbz.com",
   "featuredIDs": [
+    "vol191_snowy_train_window_bokeh",
+    "vol192_tokyo_rain_bokeh",
+    "vol194_paris_cafe_rain_bokeh",
     "vol189_blender_flip_clock_macro",
-    "vol190_blender_reel_to_reel_macro",
-    "vol188_blender_mech_keyboard_macro",
-    "vol184_london_raindrop_bokeh",
-    "vol168_blender_tourbillon_macro"
+    "vol195_nordic_aurora_frost_bokeh"
   ],
   "rollouts": {
     "updateRollout": {
@@ -34,6 +34,206 @@
     }
   },
   "wallpapers": [
+    {
+      "id": "vol195_nordic_aurora_frost_bokeh",
+      "vol": "Vol.195",
+      "title": "拉普兰 · 冰霜木屋极光玻璃",
+      "titleEn": "Lapland · Frost & Aurora Glass",
+      "subtitle": "5K 物理微距玻璃水珠与微融雪晶 · 极光翡翠光带与雪地暖光木屋散景",
+      "subtitleEn": "5K Physical Glass Droplets & Frost · Swirling emerald aurora & warm snowy cabins bokeh",
+      "location": "拉普兰",
+      "locationEn": "Lapland",
+      "mode": "appearance",
+      "category": "nature",
+      "addedAt": "2026-12-31",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1857032,
+      "thumbURL": "wallpapers/vol195_nordic_aurora_frost_bokeh/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol195_nordic_aurora_frost_bokeh/NordicAuroraFrostBokeh_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "极地粉蓝晨光中的雪松与木屋 · 冰窗微融水珠清透折射",
+          "descEn": "Polar pastel dawn over snowy pines & cabins · Crisp morning frost droplets",
+          "previewURL": "wallpapers/vol195_nordic_aurora_frost_bokeh/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "极夜冰霜冷窗后的翡翠极光与暖光木屋散景 · 护眼深色桌面",
+          "descEn": "Swirling emerald aurora & warm cabin orbs through cold frost droplets · Dark Mode",
+          "previewURL": "wallpapers/vol195_nordic_aurora_frost_bokeh/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol194_paris_cafe_rain_bokeh",
+      "vol": "Vol.194",
+      "title": "巴黎 · 雨夜街角咖啡馆玻璃",
+      "titleEn": "Paris · Rainy Café Bokeh",
+      "subtitle": "5K 物理亲水雨滴微距 · 奥斯曼酒红雨棚、暖金球灯与远处埃菲尔铁塔光斑",
+      "subtitleEn": "5K Physical Raindrop Macro · Burgundy café awning, golden bistro globes & Eiffel Tower bokeh",
+      "location": "巴黎",
+      "locationEn": "Paris",
+      "mode": "appearance",
+      "category": "city",
+      "addedAt": "2026-12-31",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 2060633,
+      "thumbURL": "wallpapers/vol194_paris_cafe_rain_bokeh/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol194_paris_cafe_rain_bokeh/ParisCafeRainBokeh_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "银灰浪漫的巴黎雨晨大道与雾中铁塔轮廓 · 晶莹细雨珠聚焦",
+          "descEn": "Misty silver-gray Parisian morning boulevard & Eiffel silhouette · Crisp rain droplets",
+          "previewURL": "wallpapers/vol194_paris_cafe_rain_bokeh/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "法式复古暖金球灯、湿润石板路与远处铁塔微光 · 电影感深色桌面",
+          "descEn": "Warm golden bistro lights, wet cobblestones & Eiffel glow through raindrops · Dark Mode",
+          "previewURL": "wallpapers/vol194_paris_cafe_rain_bokeh/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol193_kyoto_maple_rain_bokeh",
+      "vol": "Vol.193",
+      "title": "京都 · 细雨红枫庭院玻璃",
+      "titleEn": "Kyoto · Rainy Maple Glass",
+      "subtitle": "5K 物理雨滴微距 · 湿润深绯红枫叶、青苔石灯笼与茶室暖黄灯火散景",
+      "subtitleEn": "5K Physical Raindrop Macro · Wet crimson autumn maples, moss garden & warm teahouse lantern bokeh",
+      "location": "京都",
+      "locationEn": "Kyoto",
+      "mode": "appearance",
+      "category": "nature",
+      "addedAt": "2026-12-31",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1906547,
+      "thumbURL": "wallpapers/vol193_kyoto_maple_rain_bokeh/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol193_kyoto_maple_rain_bokeh/KyotoMapleRainBokeh_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "晨雨中的京都红枫青苔庭院与晶莹细雨珠 · 清润通透",
+          "descEn": "Misty Kyoto crimson maples & emerald moss garden through raindrops · Light Mode",
+          "previewURL": "wallpapers/vol193_kyoto_maple_rain_bokeh/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "暗夜微雨红枫与茶室暖黄烛光圆斑 · 静谧禅意深色桌面",
+          "descEn": "Night rain crimson foliage & warm teahouse amber bokeh orbs · Serene Dark Mode",
+          "previewURL": "wallpapers/vol193_kyoto_maple_rain_bokeh/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol192_tokyo_rain_bokeh",
+      "vol": "Vol.192",
+      "title": "东京 · 雨夜街角霓虹光斑",
+      "titleEn": "Tokyo · Rainy Street Bokeh",
+      "subtitle": "5K 物理亲水雨滴微距 · 雨夜绯红车尾灯、琥珀街灯与克制青碧霓虹圆斑",
+      "subtitleEn": "5K Physical Raindrop Macro · Rain-slicked Tokyo crossing, crimson taillights & teal-amber cinema bokeh",
+      "location": "东京",
+      "locationEn": "Tokyo",
+      "mode": "appearance",
+      "category": "city",
+      "addedAt": "2026-12-31",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 2005581,
+      "thumbURL": "wallpapers/vol192_tokyo_rain_bokeh/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol192_tokyo_rain_bokeh/TokyoRainBokeh_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "银灰雨天东京街头与清透绿灯虚化 · 极简克制浅色桌面",
+          "descEn": "Overcast silver-gray rainy Tokyo crossing & emerald signal bokeh · Calm Light Mode",
+          "previewURL": "wallpapers/vol192_tokyo_rain_bokeh/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "王家卫电影感雨夜街角光斑与倒映水珠 · 层次丰富的深色桌面",
+          "descEn": "Cinematic rainy Tokyo amber, crimson & teal circular bokeh through raindrops · Dark Mode",
+          "previewURL": "wallpapers/vol192_tokyo_rain_bokeh/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
+    {
+      "id": "vol191_snowy_train_window_bokeh",
+      "vol": "Vol.191",
+      "title": "北海道 · 雪国列车冰窗光斑",
+      "titleEn": "Hokkaido · Snow Train Glass",
+      "subtitle": "5K 物理微距融水珠与半透明雪晶 · 深夜雪原乡间站台暖黄灯火奶油散景",
+      "subtitleEn": "5K Physical Meltwater Droplets & Snow Crystals · Snowy rural station warm tungsten bokeh",
+      "location": "北海道",
+      "locationEn": "Hokkaido",
+      "mode": "appearance",
+      "category": "nature",
+      "addedAt": "2026-12-31",
+      "heroIndex": 1,
+      "stageCount": 2,
+      "fileSizeBytes": 1824970,
+      "thumbURL": "wallpapers/vol191_snowy_train_window_bokeh/thumb.jpg?v=1200_v1",
+      "heicURL": "wallpapers/vol191_snowy_train_window_bokeh/SnowyTrainWindowBokeh_Duo_5K.heic",
+      "stages": [
+        {
+          "index": 0,
+          "time": "",
+          "hour": 12.0,
+          "label": "浅色模式",
+          "labelEn": "Light Mode",
+          "desc": "清冽冬日清晨雪原小站与聚焦水珠、微融雪晶 · 护眼浅色桌面",
+          "descEn": "Crisp winter morning snowy station through sharp meltwater droplets & ice crystals · Light Mode",
+          "previewURL": "wallpapers/vol191_snowy_train_window_bokeh/preview_1.jpg?v=2560_v1"
+        },
+        {
+          "index": 1,
+          "time": "",
+          "hour": 0.0,
+          "label": "深色模式",
+          "labelEn": "Dark Mode",
+          "desc": "深蓝雪夜里亮起的暖黄乡间站台光斑与折射水珠 · 极致氛围深色桌面",
+          "descEn": "Deep cobalt snow night & glowing warm amber station platform bokeh · Dark Mode",
+          "previewURL": "wallpapers/vol191_snowy_train_window_bokeh/preview_2.jpg?v=2560_v1"
+        }
+      ]
+    },
     {
       "id": "vol190_blender_reel_to_reel_macro",
       "vol": "Vol.190",
@@ -12285,6 +12485,24 @@
       ],
       "startsAt": "2026-12-26",
       "expiresAt": "2027-02-20"
+    },
+    {
+      "id": "glass_bokeh_2026",
+      "title": "雨雪窗景光斑",
+      "titleEn": "Rain & Snow Bokeh",
+      "emoji": "💧",
+      "icon": "drop.fill",
+      "accentHex": "#7DD3FC",
+      "wallpaperIds": [
+        "vol191_snowy_train_window_bokeh",
+        "vol192_tokyo_rain_bokeh",
+        "vol194_paris_cafe_rain_bokeh",
+        "vol195_nordic_aurora_frost_bokeh",
+        "vol193_kyoto_maple_rain_bokeh",
+        "vol184_london_raindrop_bokeh"
+      ],
+      "startsAt": "2026-12-31",
+      "expiresAt": "2027-12-31"
     },
     {
       "id": "blender_3d_raytrace_2026",
