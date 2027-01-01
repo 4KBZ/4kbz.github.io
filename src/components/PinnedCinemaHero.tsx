@@ -270,7 +270,7 @@ export function PinnedCinemaHero({
           <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3.5 py-1.5 text-[12px] font-medium tracking-normal text-white/90 backdrop-blur-xl sm:mb-5 sm:px-4 sm:text-[13px]">
             <Sparkles className="h-3.5 w-3.5 shrink-0 text-sky-400" />
             <span>
-              {t('4KBZ 壁纸研究所 · Mac 原生 4K 动态壁纸软件', '4KBZ Wallpaper Lab · Native 4K Dynamic Wallpapers for Mac')}
+              {t('4KBZ · Mac 原生 4K 动态壁纸软件', '4KBZ · Native 4K Dynamic Wallpapers for Mac')}
             </span>
           </span>
 

@@ -351,7 +351,7 @@ export function WallpaperGallery({
                     ) : (
                       <img
                         src={publicAsset('xiaohongshu.png')}
-                        alt="小红书 4KBZ壁纸研究所"
+                        alt="小红书 @4KBZ"
                         width={44}
                         height={44}
                         className="h-11 w-11 shrink-0 rounded-[11px] shadow-[0_8px_24px_rgba(255,36,66,0.35)] transition-transform duration-300 group-hover:scale-105"
@@ -375,7 +375,7 @@ export function WallpaperGallery({
                           </>
                         ) : (
                           <>
-                            关注 <strong className="font-medium text-white/90">@4KBZ壁纸研究所</strong>（号：6472745886），评论区留言灵感，高赞风景直接做成下一期 4K 动态壁纸。
+                            关注 <strong className="font-medium text-white/90">@4KBZ</strong>（号：6472745886），评论区留言灵感，高赞风景直接做成下一期 4K 动态壁纸。
                           </>
                         )}
                       </p>

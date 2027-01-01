@@ -77,7 +77,7 @@ const FAQS = [
   },
   {
     qZh: '为什么 4KBZ 完全免费且无广告？安全吗？',
-    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。软件已正式上架 Mac App Store，官网 .dmg 安装包亦通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ壁纸研究所 支持一下或留言许愿新风景，就是给作者最大的动力。',
+    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。软件已正式上架 Mac App Store，官网 .dmg 安装包亦通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ 支持一下或留言许愿新风景，就是给作者最大的动力。',
     qEn: 'Why is 4KBZ free with no ads? Is it safe?',
     aEn: '4KBZ is an independently crafted native Mac app built on static .heic delivery and local caching, keeping server costs low so it stays free with zero ads or bundled bloat. It is officially listed on the Mac App Store and every direct .dmg release is Apple-notarized — requiring no account, collecting no personal data, and leaving zero background processes once you quit. If you enjoy it, following @4kbzapp on X or sharing it with a friend is the best way to support the project.'
   },
@@ -434,7 +434,7 @@ export function App() {
                       >
                         {(() => {
                           const links: Array<{ token: string; href: string; external?: boolean }> = [
-                            { token: isEn ? '@4kbzapp' : '@4KBZ壁纸研究所', href: isEn ? X_URL : XHS_URL, external: true },
+                            { token: isEn ? '@4kbzapp' : '@4KBZ', href: isEn ? X_URL : XHS_URL, external: true },
                             {
                               token: isEn ? 'Commercial Licensing' : '《商务授权说明》',
                               href: publicAsset('licensing.html')
@@ -612,7 +612,7 @@ export function App() {
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 sm:px-10">
           <div>
             {t(
-              'Copyright © 2026 4KBZ 壁纸研究所. 保留所有权利。',
+              'Copyright © 2026–2027 4KBZ. 保留所有权利。',
               'Copyright © 2026 4KBZ Wallpaper Lab. All rights reserved.'
             )}
           </div>
@@ -636,7 +636,7 @@ export function App() {
                   onClick={() => trackEvent('web_social_click', { target: 'rednote', section: 'footer' })}
                   className="transition hover:text-white"
                 >
-                  小红书 @4KBZ壁纸研究所
+                  小红书 @4KBZ
                 </a>
                 <button type="button" onClick={() => copyXhsId('footer')} className="transition hover:text-white">
                   复制小红书号 6472745886
