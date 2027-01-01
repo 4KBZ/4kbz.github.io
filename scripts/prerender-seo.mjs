@@ -77,9 +77,9 @@ const FAQS = [
   },
   {
     qZh: '可以商用或用于公司、门店展示吗？',
-    aZh: '4KBZ 所有壁纸免费授权用于个人计算机桌面显示（个人日常办公电脑自用没问题）。如涉及企业/门店大屏展陈、软件或网站商业素材、品牌定制动态壁纸及商业分发，请查看《商务授权说明》获取授权与联系方式。',
+    aZh: '4KBZ 壁纸仅授权用于个人计算机桌面显示（免费壁纸及已买断解锁的 4KBZ Pro 壁纸均支持在个人日常办公电脑上自用）。如涉及企业/门店大屏展陈、软件或网站商业素材、品牌定制动态壁纸及商业分发，请查看《商务授权说明》获取书面授权与联系方式。',
     qEn: 'Can I use 4KBZ wallpapers for commercial projects or store displays?',
-    aEn: 'All 4KBZ wallpapers are licensed free for personal computer desktop display (personal use on your own work Mac is totally fine). For retail or office displays, commercial assets, custom brand wallpapers, or enterprise deployment, please see our Commercial Licensing page.'
+    aEn: '4KBZ wallpapers (both free sets and unlocked 4KBZ Pro sets) are licensed for personal computer desktop display only (personal use on your own work Mac is totally fine). For retail or office displays, commercial assets, custom brand wallpapers, or enterprise deployment, please see our Commercial Licensing page.'
   }
 ]
 
