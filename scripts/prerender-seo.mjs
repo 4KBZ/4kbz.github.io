@@ -52,10 +52,10 @@ const FAQS = [
     aEn: 'No. By default, 4KBZ hands the native solar .heic wallpaper directly to macOS. You can quit with ⌘Q right after applying — your desktop keeps shifting from dawn to midnight with zero background CPU or memory usage.'
   },
   {
-    qZh: '为什么 4KBZ 完全免费且无广告？安全吗？',
-    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。软件已正式上架 Mac App Store，官网 .dmg 安装包亦通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ壁纸研究所 支持一下或留言许愿新风景，就是给作者最大的动力。',
-    qEn: 'Why is 4KBZ free with no ads? Is it safe?',
-    aEn: '4KBZ is an independently crafted native Mac app built on static .heic delivery and local caching, keeping server costs low so it stays free with zero ads or bundled bloat. It is officially listed on the Mac App Store and every direct .dmg release is Apple-notarized — requiring no account, collecting no personal data, and leaving zero background processes once you quit. If you enjoy it, following @4kbzapp on X or sharing it with a friend is the best way to support the project.'
+    qZh: '4KBZ 收费吗？有广告或订阅吗？安全吗？',
+    aZh: '4KBZ 免费下载、零广告、零月度订阅。客户端内置 160+ 套经典太阳轨迹与浅深双态壁纸永久免费；若想永久收藏 3D 物理光追、雨雪窗景 5K 光斑、新年烟花、深空航天等旗舰专题及未来持续上新，可选首发早鸟价一次性买断 4KBZ Pro（¥28 / $3.99），且所有 Pro 壁纸均支持免费高清预览与 30 秒桌面试看。软件已上架 Mac App Store 并通过 Apple 官方公证，免登录、不收集个人隐私。',
+    qEn: 'Is 4KBZ free? Are there ads or subscriptions? Is it safe?',
+    aEn: '4KBZ is free to download with zero ads and zero subscriptions. 160+ classic solar-dynamic and Light/Dark sets are free forever; an optional Launch Early-Bird one-time 4KBZ Pro purchase ($3.99) permanently unlocks all flagship 5K collections (3D Ray-Traced, Rain & Snow Bokeh, Deep Space, etc.) and every future release—and all Pro wallpapers support free full-res preview and 30-second live desktop trials. Listed on the Mac App Store and Apple-notarized, with no account required and zero personal data collection.'
   },
   {
     qZh: '如果发现壁纸没有按时间自动变化怎么办？',
@@ -65,9 +65,9 @@ const FAQS = [
   },
   {
     qZh: '后续会更新更多壁纸吗？需要重新下载软件吗？',
-    aZh: '会持续免费更新。新壁纸直接通过云端目录同步，你无需重新下载安装客户端，打开 4KBZ 即可自动看到最新一期。',
+    aZh: '会持续在云端更新。新壁纸直接通过云端目录同步，你无需重新下载安装客户端，打开 4KBZ 即可自动看到最新一期（4KBZ Pro 买断用户永久自动解锁后续全部上新）。',
     qEn: 'Will more wallpapers be added? Do I need to reinstall?',
-    aEn: 'Yes — new 4K dynamic wallpapers are added free over the cloud. Simply open 4KBZ to sync the latest releases with no reinstall required.'
+    aEn: 'Yes — new 4K/5K dynamic wallpapers sync automatically over the cloud with no reinstall required, and 4KBZ Pro lifetime members unlock every future release forever.'
   },
   {
     qZh: '壁纸左上角的白色四角星标志代表什么？',
@@ -1395,7 +1395,7 @@ function renderMacDynamicPillarPage({ catalog, appVersion, dmgUrl, dmgFilename }
             </tr>
             <tr>
               <td>客户端体积与费用</td>
-              <td class="highlight-col">纯原生 SwiftUI 仅 6.1 MB · 完全免费无内购</td>
+              <td class="highlight-col">纯原生 SwiftUI 轻量客户端 · 160+ 套永久免费 + Pro 首发早鸟买断（零订阅）</td>
               <td>Electron / 跨端框架包体较大，多为买断或订阅制</td>
               <td>需手动到处搜图筛选裁切</td>
             </tr>
@@ -1552,10 +1552,10 @@ function render4KCollectionPillarPage({ catalog, appVersion, dmgUrl, dmgFilename
         <span>4K 超清桌面壁纸全集（${count} 套）</span>
       </nav>
 
-      <div class="eyebrow">共收录 ${count} 套主题 · ${totalFrames} 张全时段 4K 画面 · 持续免费云端上新</div>
-      <h1>4KBZ 免费 4K 超清电脑桌面壁纸 &amp; Mac 昼夜风景图鉴</h1>
+      <div class="eyebrow">共收录 ${count} 套主题 · ${totalFrames} 张全时段 4K 画面 · 160+ 套永久免费 + Pro 首发早鸟买断</div>
+      <h1>4KBZ 4K 超清电脑桌面壁纸 &amp; Mac 昼夜风景图鉴</h1>
       <p class="lead">
-        不同于海量良莠不齐的搬运图站，<strong>4KBZ 壁纸研究所</strong>坚持每套壁纸均按 16:9 宽屏桌面黄金构图与低眩光护眼色温精修，且每一处风景均包含从清晨、正午、日落到午夜星空的完整多时段光影。支持在 Mac 客户端中免费一键下载应用。
+        不同于海量良莠不齐的搬运图站，<strong>4KBZ</strong>坚持每套壁纸均按 16:9 宽屏桌面黄金构图与低眩光护眼色温精修，且每一处风景均包含从清晨、正午、日落到午夜星空的完整多时段光影。Mac 客户端免费下载（含 160+ 套经典永久免费），全库支持免费高清预览，首发早鸟价一次买断 4KBZ Pro 永久收藏全部旗舰专题与未来上新。
       </p>
 
       <div class="cta-row">

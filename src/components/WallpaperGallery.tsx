@@ -261,7 +261,7 @@ export function WallpaperGallery({
         <div className="mb-10 flex flex-wrap items-end justify-between gap-5">
           <div>
             <p className="mb-2.5 text-[14px] font-semibold text-[#2997ff]">
-              {t('云端持续免费上新', 'Free Cloud Updates')}
+              {t('云端持续上新 · 零订阅', 'Live Cloud Library · Zero Subscriptions')}
             </p>
             <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.03em] text-white sm:text-[48px]">
               {t(`精选代表作 · 全部 ${displayTotal} 套尽在客户端。`, `Curated Highlights · All ${displayTotal} Sets in the App.`)}
@@ -421,14 +421,14 @@ export function WallpaperGallery({
           <div className="text-center sm:text-left">
             <p className="text-[15px] font-semibold tracking-[-0.01em] text-white">
               {t(
-                `全套 ${displayTotal} 款 4K 原生动态壁纸，均在客户端内免费开放`,
-                `All ${displayTotal} Native 4K Dynamic Wallpapers — Free in the macOS App`
+                `160+ 套经典动态壁纸永久免费 · 首发早鸟价一次买断 4KBZ Pro 解锁全部 ${displayTotal}+ 套旗舰`,
+                `160+ Classic Sets Free Forever · Unlock All ${displayTotal}+ Sets with Early-Bird 4KBZ Pro`
               )}
             </p>
             <p className="mt-1 text-[13px] text-[#86868b]">
               {t(
-                '打开客户端即可浏览完整壁纸库，支持多显示器独立壁纸与每周 7 天自动排班。',
-                'Browse the complete cloud collection with independent multi-display support and 7-day auto-scheduling.'
+                '全库壁纸均支持免费高清预览与 30 秒桌面试看，内置多屏独立壁纸与每周 7 天自动排班。',
+                'Every wallpaper supports free full-res preview and 30s desktop trial, with multi-display support and 7-day auto-scheduling.'
               )}
             </p>
           </div>
@@ -619,7 +619,7 @@ export function WallpaperGallery({
                         className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3] px-4 py-2 text-[12.5px] font-medium text-white transition hover:bg-[#0077ed]"
                       >
                         <Download className="h-3.5 w-3.5" />
-                        {t('下载官网版一键设置 (.dmg)', 'Apply Free in macOS App (.dmg)')}
+                        {t('下载官网版预览与应用 (.dmg)', 'Preview & Apply in macOS App (.dmg)')}
                       </a>
                       <a
                         href={getMasUrl(isEn)}

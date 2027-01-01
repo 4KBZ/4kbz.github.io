@@ -71,15 +71,15 @@ const FAQS = [
   },
   {
     qZh: '官网 .dmg 直装版和 Mac App Store 版有什么区别？推荐哪一个？',
-    aZh: '两个版本完全免费、云端壁纸库实时同步完全一致。更推荐官网 .dmg 直装版：安装包已通过 Apple 官方公证，内置自动更新可第一时间秒升新版本、抢先体验新功能（且不受沙盒限制）；Mac App Store 版由苹果商店托管安装与更新，但客户端功能发版需等待苹果审核排期，节奏会稍慢于官网版。',
+    aZh: '两个版本均可免费下载使用（含 160+ 套经典动态壁纸永久免费），云端壁纸库实时同步完全一致。官网 .dmg 直装版已通过 Apple 官方公证，内置自动更新可第一时间升级，4KBZ Pro 一次买断授权支持最多 3 台 Mac 离线永久有效并可一键换机；Mac App Store 版由苹果商店托管安装，Pro 买断绑定 Apple ID 在个人多台 Mac 间自动同步。',
     qEn: 'What is the difference between the direct .dmg and Mac App Store editions?',
-    aEn: 'Both editions are 100% free and share the exact same live cloud wallpaper library. We recommend the direct .dmg edition: it is Apple-notarized, ships instant in-app updates with earliest access to new features, and has no sandbox delays. The Mac App Store edition is conveniently managed by Apple, though feature updates wait for App Store review.'
+    aEn: 'Both editions are free to download (with 160+ classic dynamic sets free forever) and share the exact same live cloud library. The direct .dmg edition is Apple-notarized with instant in-app updates, and its one-time 4KBZ Pro license works offline on up to 3 Macs with seat transfers; the Mac App Store edition syncs your one-time Pro purchase automatically across your Macs via Apple ID.'
   },
   {
-    qZh: '为什么 4KBZ 完全免费且无广告？安全吗？',
-    aZh: '4KBZ 是个人独立开发的原生 Mac 工具，采用静态 .heic 分发与本地缓存，没有重型服务器开销，因此免费、无广告、不捆绑。软件已正式上架 Mac App Store，官网 .dmg 安装包亦通过 Apple 官方公证，无需登录账号、不收集个人隐私，设完壁纸退出后零后台进程；如果觉得好用，去小红书关注 @4KBZ 支持一下或留言许愿新风景，就是给作者最大的动力。',
-    qEn: 'Why is 4KBZ free with no ads? Is it safe?',
-    aEn: '4KBZ is an independently crafted native Mac app built on static .heic delivery and local caching, keeping server costs low so it stays free with zero ads or bundled bloat. It is officially listed on the Mac App Store and every direct .dmg release is Apple-notarized — requiring no account, collecting no personal data, and leaving zero background processes once you quit. If you enjoy it, following @4kbzapp on X or sharing it with a friend is the best way to support the project.'
+    qZh: '4KBZ 收费吗？有广告或订阅吗？安全吗？',
+    aZh: '4KBZ 免费下载、零广告、零月度订阅。客户端内置 160+ 套经典太阳轨迹与浅深双态壁纸永久免费；若想永久收藏 3D 物理光追、雨雪窗景 5K 光斑、新年烟花、深空航天等旗舰专题及未来持续上新，可选首发早鸟价一次性买断 4KBZ Pro（¥28 / $3.99），且所有 Pro 壁纸均支持免费高清预览与 30 秒桌面试看。软件已上架 Mac App Store 并通过 Apple 官方公证，免登录、不收集个人隐私。',
+    qEn: 'Is 4KBZ free? Are there ads or subscriptions? Is it safe?',
+    aEn: '4KBZ is free to download with zero ads and zero subscriptions. 160+ classic solar-dynamic and Light/Dark sets are free forever; an optional Launch Early-Bird one-time 4KBZ Pro purchase ($3.99) permanently unlocks all flagship 5K collections (3D Ray-Traced, Rain & Snow Bokeh, Deep Space, etc.) and every future release—and all Pro wallpapers support free full-res preview and 30-second live desktop trials. Listed on the Mac App Store and Apple-notarized, with no account required and zero personal data collection.'
   },
   {
     qZh: '如果发现壁纸没有按时间自动变化怎么办？',
@@ -89,9 +89,9 @@ const FAQS = [
   },
   {
     qZh: '后续会更新更多壁纸吗？需要重新下载软件吗？',
-    aZh: '会持续免费更新。新壁纸直接通过云端目录同步，你无需重新下载安装客户端，打开 4KBZ 即可自动看到最新一期。',
+    aZh: '会持续在云端更新。新壁纸直接通过云端目录同步，你无需重新下载安装客户端，打开 4KBZ 即可自动看到最新一期（4KBZ Pro 买断用户永久自动解锁后续全部上新）。',
     qEn: 'Will more wallpapers be added? Do I need to reinstall?',
-    aEn: 'Yes — new 4K dynamic wallpapers are added free over the cloud. Simply open 4KBZ to sync the latest releases with no reinstall required.'
+    aEn: 'Yes — new 4K/5K dynamic wallpapers sync automatically over the cloud with no reinstall required, and 4KBZ Pro lifetime members unlock every future release forever.'
   },
   {
     qZh: '壁纸左上角的白色四角星标志代表什么？',
@@ -487,8 +487,8 @@ export function App() {
             </h2>
             <p className="mb-8 text-[17px] text-[#a1a1a6]">
               {t(
-                '完全免费，30 秒完成安装，云端持续解锁下一期光影。',
-                'Completely free. Installs in 30 seconds, with new 4K scenes arriving over the cloud.'
+                '免费下载，160+ 套经典动态壁纸永久免费 · 首发早鸟价 ¥28 一次买断 4KBZ Pro 永久解锁全部旗舰专题与未来上新。',
+                'Free to download with 160+ classic sets free forever · Launch Early-Bird $3.99 one-time 4KBZ Pro unlocks all flagship sets & future drops.'
               )}
             </p>
             {isNonMacDesktop && (
