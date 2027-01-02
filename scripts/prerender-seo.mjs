@@ -1735,40 +1735,98 @@ function generateSitemapXml(catalog) {
   urls.push({ loc: `${SITE_ORIGIN}/licensing.html`, lastmod, changefreq: 'monthly', priority: '0.5' })
   urls.push({ loc: `${SITE_ORIGIN}/privacy.html`, lastmod, changefreq: 'yearly', priority: '0.3' })
 
-  const xmlBody = urls
-    .map((u) => {
-      const altXml = (u.alternates || [])
-        .map((a) => `    <xhtml:link rel="alternate" hreflang="${escapeXml(a.hreflang)}" href="${escapeXml(a.href)}" />`)
-        .join('\n')
-      const imgXml = (u.images || [])
-        .map(
-          (im) => `    <image:image>
+  const renderUrlBlock = (u, includeImages) => {
+    const altXml = (u.alternates || [])
+      .map((a) => `    <xhtml:link rel="alternate" hreflang="${escapeXml(a.hreflang)}" href="${escapeXml(a.href)}" />`)
+      .join('\n')
+    const imgXml = includeImages
+      ? (u.images || [])
+          .map(
+            (im) => `    <image:image>
       <image:loc>${escapeXml(im.loc)}</image:loc>
       <image:title>${escapeXml(im.title)}</image:title>
       <image:caption>${escapeXml(im.caption)}</image:caption>
     </image:image>`
-        )
-        .join('\n')
-      return `  <url>
+          )
+          .join('\n')
+      : ''
+    return `  <url>
     <loc>${escapeXml(u.loc)}</loc>
     <lastmod>${escapeXml(u.lastmod)}</lastmod>
     <changefreq>${escapeXml(u.changefreq)}</changefreq>
     <priority>${escapeXml(u.priority)}</priority>${altXml ? '\n' + altXml : ''}${imgXml ? '\n' + imgXml : ''}
   </url>`
-    })
-    .join('\n')
+  }
 
-  return {
-    urlList: urls.map((u) => u.loc),
-    xml: `<?xml version="1.0" encoding="UTF-8"?>
+  // 1. Lightweight pages-only sitemap (no <image:image> bloat -> fast for Bing, Baidu, and Google)
+  const pagesXmlBody = urls.map((u) => renderUrlBlock(u, false)).join('\n')
+  const pagesXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml"
-  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
-${xmlBody}
+${pagesXmlBody}
 </urlset>
 `
+
+  // 2. Lean image sitemap: 1 representative hero image per Chinese wallpaper page + top homepage hero images
+  const imageUrls = [
+    {
+      loc: `${SITE_ORIGIN}/`,
+      lastmod,
+      changefreq: 'weekly',
+      priority: '1.0',
+      images: heroImages
+    },
+    ...catalog.wallpapers.map((wp) => {
+      const heroSt = wp.stages?.[Math.min(wp.heroIndex || 0, (wp.stages?.length || 1) - 1)] || wp.stages?.[0]
+      const heroLoc = heroSt?.absPreviewURL || wp.absThumbURL
+      return {
+        loc: `${SITE_ORIGIN}/wallpapers/${wp.id}.html`,
+        lastmod,
+        changefreq: 'monthly',
+        priority: '0.8',
+        images: heroLoc
+          ? [
+              {
+                loc: heroLoc,
+                title: `${wp.title}（${wp.location}）— 4K 超清 Mac 昼夜动态壁纸 | 4KBZ`,
+                caption: `${wp.vol} · ${wp.location} · ${wp.subtitle}`
+              }
+            ]
+          : []
+      }
+    })
+  ]
+  const imagesXmlBody = imageUrls.map((u) => renderUrlBlock(u, true)).join('\n')
+  const imagesXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+${imagesXmlBody}
+</urlset>
+`
+
+  // 3. Standard Sitemap Index (<sitemapindex>) at /sitemap.xml
+  const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>${SITE_ORIGIN}/sitemap-pages.xml</loc>
+    <lastmod>${escapeXml(lastmod)}</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>${SITE_ORIGIN}/sitemap-images.xml</loc>
+    <lastmod>${escapeXml(lastmod)}</lastmod>
+  </sitemap>
+</sitemapindex>
+`
+
+  return {
+    urlList: urls.map((u) => u.loc),
+    indexXml,
+    pagesXml,
+    imagesXml
   }
 }
 
@@ -1777,6 +1835,7 @@ function generateRobotsTxt() {
 Allow: /
 
 Sitemap: ${SITE_ORIGIN}/sitemap.xml
+Sitemap: ${SITE_ORIGIN}/sitemap-pages.xml
 `
 }
 
@@ -1996,9 +2055,11 @@ function main() {
     fs.writeFileSync(path.join(enWpDir, `${wp.id}.html`), enPage, 'utf8')
   })
 
-  // 5. Generate sitemap.xml (with Image Sitemap), robots.txt, llms.txt, and IndexNow verification key
-  const { xml: sitemapXml, urlList } = generateSitemapXml(catalog)
-  fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf8')
+  // 5. Generate split Sitemap Index (sitemap.xml -> sitemap-pages.xml + sitemap-images.xml), robots.txt, llms.txt & IndexNow key
+  const { indexXml, pagesXml, imagesXml, urlList } = generateSitemapXml(catalog)
+  fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), indexXml, 'utf8')
+  fs.writeFileSync(path.join(DIST_DIR, 'sitemap-pages.xml'), pagesXml, 'utf8')
+  fs.writeFileSync(path.join(DIST_DIR, 'sitemap-images.xml'), imagesXml, 'utf8')
   fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), generateRobotsTxt(), 'utf8')
   fs.writeFileSync(path.join(DIST_DIR, 'llms.txt'), generateLlmsTxt(catalog, appVersion, dmgUrl), 'utf8')
   fs.writeFileSync(path.join(DIST_DIR, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY + '\n', 'utf8')
